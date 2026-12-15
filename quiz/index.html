@@ -158,6 +158,22 @@ main{max-width:1040px;margin:0 auto;padding:18px 22px 120px}
 .exp{font-size:16px;line-height:2;color:var(--ink2)}
 .exp .lab{font:600 12px/1 "Noto Sans SC",sans-serif;color:var(--sub);letter-spacing:1px;display:block;margin-bottom:6px}
 
+/* ---------- 深入解析 · 知识点导航 ---------- */
+.deepana{margin-top:16px;border-top:1px dashed var(--line);padding-top:14px}
+.deepana-hd{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:10px}
+.deepana-hd .lab{font:600 12px/1 "Noto Sans SC",sans-serif;color:var(--sub);letter-spacing:1px}
+.kp-nav{display:inline-flex;align-items:center;gap:6px;font:600 13px/1.4 "Noto Sans SC",sans-serif;color:#fff;
+  background:var(--teal);border:0;border-radius:8px;padding:7px 13px;cursor:pointer;transition:.15s}
+.kp-nav:hover{background:var(--teal2);transform:translateY(-1px);box-shadow:0 3px 10px rgba(13,92,86,.25)}
+.kp-nav .arrow{font-size:15px;line-height:1}
+.kp-summary{background:#f7f4ea;border-radius:10px;padding:11px 15px;margin:0;font-size:15px;line-height:1.85}
+.kp-summary dt{font:700 12px/1 "Noto Sans SC",sans-serif;color:var(--sub);letter-spacing:.5px;margin-top:7px}
+.kp-summary dt:first-child{margin-top:0}
+.kp-summary dd{margin:2px 0 0;color:var(--ink2)}
+.ansbox .kpdetail{margin-top:12px}
+.kpc.flash{animation:kpflash 1.8s ease;border-radius:14px}
+@keyframes kpflash{0%,100%{background:#fff}15%,55%{background:#fff6e2;box-shadow:0 0 0 3px #e0a458,0 8px 22px rgba(0,0,0,.12)}}
+
 .navbar{
   position:fixed;left:0;right:0;bottom:0;z-index:25;background:rgba(250,247,240,.96);
   border-top:1px solid var(--line);backdrop-filter:blur(8px);
@@ -318,7 +334,7 @@ h3.sec:first-child{margin-top:0}
     <div class="brand">
       <h1>流行病学 · <em>刷题机</em></h1>
       <p class="sub"><b>🏆 老师66题母题 + 11 份课件 + 3 份老师作业为主导</b>｜<span id="subCount"></span> 道题库辅助题仅作课件覆盖范围内的练习｜全库 <b id="subTotal"></b> 题（原 <span id="subOrig"></span> 题，已精简 <span id="subCut"></span> 道重复/低质/超纲题）｜课件没讲的 34 题按不考已剔除</p>
-      <a class="doclink" href="handbook.docx" download>📄 配套《期末整合复习手册》.docx</a>
+      <a class="doclink" href="流行病学-期末整合复习手册.docx" download>📄 配套《期末整合复习手册》.docx</a>
     </div>
     <div class="stats" id="stats"></div>
   </div>
@@ -751,7 +767,7 @@ rebuildAll();
 const TYPES=['单选','多选','名解','简答','计算'];
 const TYPEFULL={'单选':'单项选择题','多选':'多项选择题','名解':'名词解释','简答':'简答题','计算':'计算题'};
 
-const state={tab:'quiz',ch:'all',tch:'all',type:'all',mode:'all',sort:'order',kp:null,kpq:null,kpqName:'',idx:0,list:[],revealed:{},picked:{},seed:Date.now()%100000};
+const state={tab:'quiz',ch:'all',tch:'all',type:'all',mode:'all',sort:'order',kp:null,kpq:null,kpqName:'',kpFocus:null,idx:0,list:[],revealed:{},picked:{},seed:Date.now()%100000};
 
 function $(s,r){ return (r||document).querySelector(s); }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
@@ -915,6 +931,23 @@ function kpAnno(q){
 function kpAnnoCard(k){
   const i=CARDS.indexOf(k); const a=KPMAP['c'+i]; return a?kpBox(a):'';
 }
+/* 答案区 · 深入解析：把考点精讲接到每一道题下面 */
+function deepAnalysisHTML(q){
+  const code = q.custom
+    ? ((kpGuess((q.stem||'')+' '+(q.opts||[]).map(o=>o.text||o).join(' '))||{}).k)
+    : (q.kpCode || (KPMAP['b'+q.id]||{}).k);
+  if(!code) return '';
+  const d=KPDEF[code]; if(!d) return '';
+  const a={k:code,p:d.p,g:d.g||'常考',c:d.c,t:d.t,d:d.d,e:d.e,x:d.x,low:false};
+  return `<div class="deepana">
+    <div class="deepana-hd"><span class="lab">📚 深入解析 · 知识点定位</span>
+      <button class="kp-nav" data-goto-kp="${esc(code)}">去考点速查背这个考点 · ${esc(code)} ${esc(d.p||'')} <span class="arrow">→</span></button>
+    </div>
+    <p class="hint" style="margin:0 0 10px;font-size:12.5px;line-height:1.7">想认真搞懂这题，就看下面对应考点的系统精讲 —— 已为你展开。若原题另配了文字解析，见上方「解析」栏。</p>
+    <dl class="kp-summary"><dt>考什么</dt><dd>${rich(d.c)}</dd><dt>讲什么</dt><dd>${rich(d.t)}</dd></dl>
+    ${kpDetailHTML(a,true)}
+  </div>`;
+}
 /*__KPDATA__*/
 
 function renderQuiz(){
@@ -974,10 +1007,12 @@ function renderQuiz(){
     }
     const ansBody=(q.ans||'').trim();
     const expBody=(q.exp||'').trim();
+    const deep=deepAnalysisHTML(q);
     ansHtml=`<div class="ansbox">
       ${verdict}
       <div class="ansline"><span class="lab">${isChoice?'正确答案':'参考答案 / 答题要点'}</span>${ansBody||'（本题暂无参考答案）'}</div>
       ${(expBody&&expBody!==ansBody)?`<div class="exp"><span class="lab">解析</span>${expBody}</div>`:''}
+      ${deep}
       <div class="actions">
         ${!isChoice?`<button class="btn" id="selfOk">会了，下一题</button><button class="btn" id="selfNo">不会，记为错题</button>`:''}
         <button class="btn" id="btnTryAgain" title="清除本题记录，重新作答">↻ 重做</button>
@@ -1038,6 +1073,10 @@ function renderQuiz(){
     FAV.has(q.uid)?FAV.delete(q.uid):FAV.add(q.uid); saveFav(); renderQuiz(); renderStats(); renderFilters();
   });
   const n2=$('#btnNext2'); if(n2) n2.addEventListener('click',()=>go(1));
+  // 「深入解析」里的考点导航：切到考点速查页并定位高亮该考点
+  view.querySelectorAll('[data-goto-kp]').forEach(b=>b.addEventListener('click',()=>{
+    state.kpFocus=b.dataset.gotoKp; state.tab='kp'; render();
+  }));
   const again=$('#btnTryAgain'); if(again) again.addEventListener('click',()=>{
     delete PROG[q.uid]; delete state.revealed[q.uid]; delete state.picked[q.uid];
     saveProg(); renderQuiz(); renderStats(); renderFilters();
@@ -1107,19 +1146,27 @@ function kpCardCounts(){
 }
 function renderKP(){
   const view=$('#view');
+  const focus=state.kpFocus;
   const cnt=kpQuestionCounts();
   const cntCard=kpCardCounts();
   const all=Object.keys(KPDEF);
-  const kw=kpKw.trim().toLowerCase();
-  const hit=all.filter(c=>{ const d=KPDEF[c]; return !kw || (c+' '+d.p+' '+d.c+' '+d.t+' '+(d.d||'')+' '+(d.e||'')).toLowerCase().indexOf(kw)>=0; });
+  // 从题目跳转来时：清掉搜索词，保证目标考点一定可见；并把它排在最前
+  const kw=(focus?'':kpKw.trim().toLowerCase());
+  let hit=all.filter(c=>{ const d=KPDEF[c]; return !kw || (c+' '+d.p+' '+d.c+' '+d.t+' '+(d.d||'')+' '+(d.e||'')).toLowerCase().indexOf(kw)>=0; });
+  if(focus&&KPDEF[focus]&&hit.indexOf(focus)>=0){ hit=hit.filter(c=>c!==focus); hit.unshift(focus); }
   /* 搜索时自动展开 */
   const nB=all.filter(c=>KPDEF[c].g==='必背').length;
   const nC=all.filter(c=>KPDEF[c].g==='常考').length;
   const nHit=all.filter(c=>(cnt[c]||0)>0).length;
   const relN={}; all.forEach(c=>{ if(!(cnt[c]||0)) relN[c]=kpRelated(c).length; });
   const nRel=all.filter(c=>!(cnt[c]||0)&&(relN[c]||0)>0).length;
-  const defFold=!kw;
-  let html=`<div class="card" style="padding:22px 26px">
+  const defFold=!kw && !focus;
+  const focusBanner = focus && KPDEF[focus] ? `<div class="kpback" style="background:#e2f0ea;border:1px solid var(--teal);border-radius:12px;padding:12px 18px;margin-bottom:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <span style="font-size:15px">📌 已从题目定位到考点 <b style="color:var(--teal)">${esc(focus)} ${esc((KPDEF[focus]||{}).p||'')}</b> —— 下方已高亮并展开，认真背完这个考点再回去做题</span>
+      <span class="spacer"></span>
+      <button class="btn sm primary" id="kpBackQuiz">← 返回刚才那道题</button>
+    </div>` : '';
+  let html=focusBanner+`<div class="card" style="padding:22px 26px">
       <div class="frow" style="margin-bottom:8px"><span class="flabel">📌 考点</span>
         <span style="font-size:15px;color:var(--ink2)">共 <b style="color:var(--teal);font-size:18px">${all.length}</b> 个考点：必背 ${nB} · 常考 ${nC}　按老师大纲逐条批注，「讲什么」一句话讲透<br><span style="font-size:13px;color:var(--ink3)">${nHit} 个考点已有题库直接命中题${nHit===all.length?"（全部考点覆盖，每个考点 ≥2 题）":""}${nRel?`，另 ${nRel} 个可按关键词找到相近题`:""}</span></span></div>
       <div class="frow" style="margin-bottom:0"><span class="flabel">搜索</span>
@@ -1133,7 +1180,7 @@ function renderKP(){
     html+=`<div class="kpgroup${defFold?' fold':''}" data-g="${esc(g)}"><div class="kpgroup-hd">${esc(KPCH[g])}<span>${items.length} 个考点</span></div>`;
     for(const c of items){
       const d=KPDEF[c]; const n=cnt[c]||0; const nc=cntCard[c]||0; const m=n?0:(relN[c]||0);
-      html+=`<div class="kpc" data-kp="${esc(c)}">
+      html+=`<div class="kpc${focus===c?' flash':''}" data-kp="${esc(c)}">
         <div class="kpc-hd">
           <span class="kpc-code">${esc(c)}</span>
           <span class="kpc-p">${esc(d.p)}</span>
@@ -1143,7 +1190,7 @@ function renderKP(){
           ${n?`<button class="btn sm kpc-go" data-go="${esc(c)}">本库 ${n} 题 →</button>`:(m?`<button class="btn sm kpc-go" data-rel="${esc(c)}">相近 ${m} 题 →</button>`:`<span class="kpc-none">暂无题 · 仍要背</span>`)}
         </div>
         <dl class="kpc-dl"><dt>考什么</dt><dd>${rich(d.c)}</dd><dt class="k2">讲什么</dt><dd>${rich(d.t)}</dd></dl>
-        ${kpDetailHTML(d,false)}
+        ${kpDetailHTML(d, focus===c)}
       </div>`;
     }
     html+='</div>';
@@ -1160,7 +1207,13 @@ function renderKP(){
       fb.textContent=foldAll?'全部展开':'全部收起';
     });
     const si=$('#kpSearch');
-    if(si) si.addEventListener('input',()=>{ kpKw=si.value; renderKP(); const n=$('#kpSearch'); if(n){ n.focus(); n.setSelectionRange(n.value.length,n.value.length); } });
+    if(si) si.addEventListener('input',()=>{ kpKw=si.value; state.kpFocus=null; renderKP(); const n=$('#kpSearch'); if(n){ n.focus(); n.setSelectionRange(n.value.length,n.value.length); } });
+    const bq=$('#kpBackQuiz');
+    if(bq) bq.addEventListener('click',()=>{ state.kpFocus=null; state.tab='quiz'; render(); window.scrollTo({top:0,behavior:'smooth'}); });
+    if(focus){
+      const el=view.querySelector('[data-kp="'+CSS.escape(focus)+'"]');
+      if(el) setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'center'}),80);
+    }
     view.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{
       state.kp=b.dataset.go; state.kpq=null; state.tab='quiz'; state.mode='all'; state.ch='all'; state.type='all'; state.idx=0;
       buildList(); render(); window.scrollTo({top:0,behavior:'smooth'});
@@ -1494,7 +1547,9 @@ function render(){
 }
 (function(){const m={subCount:META.courseCount,subTotal:META.total,subOrig:META.originalTotal,subCut:META.cutCount};for(const k in m){const el=document.getElementById(k);if(el)el.textContent=m[k];}})();
 document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>{
-  state.tab=b.dataset.tab; state.idx=0; render();
+  state.tab=b.dataset.tab; state.idx=0;
+  if(b.dataset.tab!=='kp') state.kpFocus=null; // 离开考点页就清掉定位态
+  render();
 }));
 
 /* ---------- 键盘 ---------- */
