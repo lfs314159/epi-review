@@ -282,6 +282,7 @@ h3.sec:first-child{margin-top:0}
 .kpsec p:last-child{margin-bottom:0}
 .kpsec u{text-decoration:underline;text-decoration-color:#e0a458;text-underline-offset:3px}
 
+/* 窄屏（手机） */
 @media(max-width:720px){
   .card{padding:22px 18px}
   .stem{font-size:17.5px}
@@ -315,8 +316,54 @@ h3.sec:first-child{margin-top:0}
 .kp .cbt .cbt-kp{background:#f6edcf;color:#8a6a13}
 @media print{.cbt{break-inside:avoid}}
 
+/* ---------- 平板/宽屏：左侧固定侧栏（仿《流行病学复习网页》） ---------- */
+:root{ --qbar:270px; }
+body{ padding-left:var(--qbar); }
+aside.qbar{
+  position:fixed;z-index:60;top:0;left:0;bottom:0;width:var(--qbar);
+  background:var(--paper);border-right:1px solid var(--line);
+  display:flex;flex-direction:column;overflow-y:auto;padding:22px 0 16px;
+}
+.qbar .qbrand{padding:0 20px 16px;border-bottom:1px solid var(--line)}
+.qbar .eyebrow{font:600 10px/1 "Noto Sans SC",sans-serif;letter-spacing:.22em;color:var(--amber);margin-bottom:9px}
+.qbar .qbrand h1{font-family:"Noto Serif SC",serif;font-size:21px;line-height:1.3;margin:0;color:var(--teal);font-weight:700}
+.qbar .qbrand h1 em{font-style:normal;color:var(--amber)}
+.qbar .qbrand p{margin:7px 0 0;font-size:11.5px;color:var(--sub);line-height:1.7}
+.qbar .nav{flex:1;padding:10px 0}
+.qbar .nav-label{font:600 10px/1 "Noto Sans SC",sans-serif;letter-spacing:.2em;color:var(--sub);padding:10px 20px 7px}
+.qbar .nav a{display:flex;align-items:baseline;gap:9px;padding:7px 18px 7px 20px;border-left:3px solid transparent;
+  font:400 14px/1.4 "Noto Sans SC",sans-serif;color:var(--ink2);cursor:pointer}
+.qbar .nav a .n{font:600 10px/1 "Noto Sans SC",sans-serif;color:var(--sub);min-width:26px}
+.qbar .nav a:hover{background:#f0f5f2;color:var(--teal)}
+.qbar .nav a.active{border-left-color:var(--amber);background:#fff;color:var(--teal);font-weight:600}
+.qbar .nav a.active .n{color:var(--amber)}
+.qbar .side-foot{padding:12px 18px 0;border-top:1px solid var(--line);
+  font:400 11.5px/1.7 "Noto Sans SC",sans-serif;color:var(--sub)}
+.qbar .side-foot b{color:var(--teal)}
+.qbar .prog-row{display:flex;justify-content:space-between;font-size:10px;margin-bottom:5px}
+.qbar .prog-bar{height:5px;background:#e8e2d2;overflow:hidden;border-radius:99px}
+.qbar .prog-bar i{display:block;height:100%;width:0;background:var(--amber);transition:width .35s ease}
+.qbar .side-foot .btn{margin-top:9px;width:100%}
+.qbar .kpbox{padding:12px 18px 0;border-top:1px solid var(--line);margin-top:10px}
+.qbar .kpbox .nav-label{padding:0 0 6px}
+.qbar .kpbox a{padding:5px 18px 5px 20px;font-size:12px}
+.qbar .kpbox a .n{min-width:22px}
+.qbar .kpbox .kp-more{font-size:11px;color:var(--sub);padding:5px 20px 0;display:block}
+.menu-btn{display:none}
+
+/* 中等屏（平板竖屏 ~820px）：侧栏收起为抽屉 —— 必须放在侧栏基础样式之后才能覆盖 */
+@media(max-width:900px){
+  :root{ --qbar:0px; }
+  aside.qbar{transform:translateX(-100%);transition:transform .28s ease;width:270px;box-shadow:none}
+  aside.qbar.open{transform:none;box-shadow:0 0 50px rgba(0,0,0,.22)}
+  .menu-btn{display:inline-block}
+  .top-in{padding-left:16px;padding-right:16px}
+}
+
 /* ---------- 打印 ---------- */
 @media print{
+  body{padding-left:0}
+  aside.qbar,.menu-btn{display:none!important}
   .top,nav.tabs,.filters,.navbar,.actions,#stats{display:none!important}
   body{background:#fff}
   main{padding:0}
@@ -329,12 +376,40 @@ h3.sec:first-child{margin-top:0}
 </head>
 <body>
 
+<aside class="qbar" id="qbar">
+  <div class="qbrand">
+    <div class="eyebrow">EPIDEMIOLOGY · 刷题机</div>
+    <h1>流行病学<br><em>刷题 + 考点</em></h1>
+    <p>大纲章节 × 题型 × 知识点<br>把考点留在手边</p>
+  </div>
+  <nav class="nav" id="qbarNav">
+    <div class="nav-label">刷题 / QUIZ</div>
+    <a data-tab="quiz"><span class="n">01</span>刷题</a>
+    <a data-tab="kp"><span class="n">02</span>考点速查</a>
+    <a data-tab="tn"><span class="n">03</span>录音划重点</a>
+    <a data-tab="cards"><span class="n">04</span>知识卡</a>
+    <a data-tab="make"><span class="n">05</span>自造题</a>
+    <a data-tab="data"><span class="n">06</span>分布与数据</a>
+  </nav>
+  <div class="kpbox" id="qbarKp">
+    <div class="nav-label">知识点 / 大纲章节</div>
+    <div id="qbarKpList"></div>
+    <a class="kp-more" data-tab="kp">查看全部 94 个考点 →</a>
+  </div>
+  <div class="side-foot">
+    <div class="prog-row"><span>刷题进度</span><span id="qbarProgText">0 / 0</span></div>
+    <div class="prog-bar"><i id="qbarProgBar"></i></div>
+    <button class="btn sm" id="qbarReset">清空做题记录</button>
+  </div>
+</aside>
+
 <header class="top">
   <div class="top-in">
     <div class="brand">
+      <button class="btn sm menu-btn" id="menuBtn" aria-label="打开目录">☰ 目录</button>
       <h1>流行病学 · <em>刷题机</em></h1>
       <p class="sub"><b>🏆 老师66题母题 + 11 份课件 + 3 份老师作业为主导</b>｜<span id="subCount"></span> 道题库辅助题仅作课件覆盖范围内的练习｜全库 <b id="subTotal"></b> 题（原 <span id="subOrig"></span> 题，已精简 <span id="subCut"></span> 道重复/低质/超纲题）｜课件没讲的 34 题按不考已剔除</p>
-      <a class="doclink" href="流行病学-期末整合复习手册.docx" download>📄 配套《期末整合复习手册》.docx</a>
+      <a class="doclink" href="handbook.docx" download>📄 配套《期末整合复习手册》.docx</a>
     </div>
     <div class="stats" id="stats"></div>
   </div>
@@ -864,6 +939,9 @@ function renderStats(){
   const wrong=Object.keys(PROG).filter(k=>PROG[k]&&PROG[k].ok===false).length;
   const right=done-wrong;
   const rate=done?Math.round(right*100/done):0;
+  const pt=$('#qbarProgText'), pb=$('#qbarProgBar');
+  if(pt) pt.textContent=done+' / '+total;
+  if(pb) pb.style.width=(total?Math.round(done*100/total):0)+'%';
   $('#stats').innerHTML=`
     <div><span>题库</span><b>${total}</b> 题</div>
     <div><span>已做</span><b>${done}</b> 题</div>
@@ -1533,10 +1611,40 @@ function download(name,text){
   document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href); a.remove();},1000);
 }
 
+/* ---------- 左侧固定侧栏（平板/宽屏） ---------- */
+const TABLAB={quiz:'刷题',kp:'考点速查',tn:'录音划重点',cards:'知识卡',make:'自造题',data:'分布与数据'};
+function renderSidebar(){
+  // 顶部导航：与主 tabs 同步高亮
+  document.querySelectorAll('#qbarNav a[data-tab], #qbarKp a[data-tab]').forEach(a=>{
+    a.classList.toggle('active', a.dataset.tab===state.tab);
+  });
+  // 刷题进度
+  const total=ALL.length;
+  const done=Object.keys(PROG).filter(k=>PROG[k]&&PROG[k].ok!==undefined).length;
+  const pt=$('#qbarProgText'), pb=$('#qbarProgBar');
+  if(pt) pt.textContent=done+' / '+total;
+  if(pb) pb.style.width=(total?Math.round(done*100/total):0)+'%';
+  // 知识点（大纲章节）快捷入口：只在刷题 tab 下显示，点按章节筛选
+  const box=$('#qbarKpList');
+  if(!box) return;
+  if(state.tab!=='quiz'){ box.innerHTML=''; return; }
+  const chCountAll={}; ALL.forEach(q=>{ chCountAll[q.ch]=(chCountAll[q.ch]||0)+1; });
+  const items=CHORDER.filter(c=>(chCountAll[c]||0)>0 && c!=='misc').map(c=>
+    `<a data-ch="${esc(c)}" class="${state.ch===c?'active':''}"><span class="n">${esc(c)}</span>${esc(CHNAME[c]||c)}<span style="margin-left:auto;font-size:10px;opacity:.6">${chCountAll[c]}</span></a>`).join('');
+  box.innerHTML=`<a data-ch="all" class="${state.ch==='all'?'active':''}"><span class="n">◈</span>全部章节<span style="margin-left:auto;font-size:10px;opacity:.6">${ALL.length}</span></a>`+items;
+  box.querySelectorAll('a[data-ch]').forEach(a=>a.addEventListener('click',()=>{
+    state.ch=a.dataset.ch; state.tch='all'; state.mode='all'; state.idx=0;
+    buildList(); renderFilters(); renderQuiz(); renderSidebar(); closeQbar();
+  }));
+}
+function openQbar(){ const q=$('#qbar'); if(q) q.classList.add('open'); }
+function closeQbar(){ const q=$('#qbar'); if(q) q.classList.remove('open'); }
+
 /* ---------- 切换 ---------- */
 function render(){
   $('#filters').style.display=state.tab==='quiz'?'':'none';
   document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===state.tab));
+  renderSidebar();
   if(state.tab==='quiz'){ buildList(); renderFilters(); renderQuiz(); renderNavbar(); }
   else if(state.tab==='kp'){ renderKP(); renderNavbar(); }
   else if(state.tab==='tn'){ renderTN(); renderNavbar(); }
@@ -1551,6 +1659,26 @@ document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',
   if(b.dataset.tab!=='kp') state.kpFocus=null; // 离开考点页就清掉定位态
   render();
 }));
+// 侧栏标签入口：与主 tabs 走同一套切换
+document.querySelectorAll('#qbar [data-tab]').forEach(a=>a.addEventListener('click',()=>{
+  state.tab=a.dataset.tab; state.idx=0;
+  if(a.dataset.tab!=='kp') state.kpFocus=null;
+  render(); closeQbar(); window.scrollTo({top:0,behavior:'smooth'});
+}));
+// 平板/手机：汉堡菜单开合侧栏
+const menuBtn=$('#menuBtn');
+if(menuBtn) menuBtn.addEventListener('click',()=>{
+  $('#qbar').classList.toggle('open');
+});
+// 点主内容区时收起抽屉（仅窄屏）
+$('#view').addEventListener('click',()=>{ if(window.innerWidth<=900) closeQbar(); });
+// 侧栏清空进度
+const qbReset=$('#qbarReset');
+if(qbReset) qbReset.addEventListener('click',()=>{
+  if(confirm('清空所有做题记录与错题？（自造题不受影响）')){
+    PROG={}; state.revealed={}; state.picked={}; saveProg(); render();
+  }
+});
 
 /* ---------- 键盘 ---------- */
 document.addEventListener('keydown',e=>{
