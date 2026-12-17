@@ -998,7 +998,21 @@ function renderFilters(){
   box.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{
     if(b.dataset.ch!==undefined) state.ch=b.dataset.ch;
     if(b.dataset.tch!==undefined) state.tch=b.dataset.tch;
-    if(b.dataset.type!==undefined){ state.type=b.dataset.type; if(state.mode!=='all') state.mode='all'; }
+    if(b.dataset.type!==undefined){
+      state.type=b.dataset.type;
+      if(state.ch!=='all' && !ALL.some(q=>q.type===state.type && q.ch===state.ch)) state.ch='all';
+      if(state.mode!=='all'){
+        const m=state.mode;
+        const has=ALL.some(q=>q.type===state.type && (
+          (m==='hw'&&q.hw)||(m==='sprint'&&q.sprint)||
+          (m==='course'&&!q.hw&&!q.sprint&&!['misc','gz1','gz2','gz3'].includes(q.ch))||
+          (m==='star'&&q.hot)||
+          (m==='wrong'&&PROG[q.uid]&&PROG[q.uid].ok===false)||
+          (m==='undone'&&!PROG[q.uid])||(m==='fav'&&FAV.has(q.uid))
+        ));
+        if(!has) state.mode='all';
+      }
+    }
     if(b.dataset.mode!==undefined) state.mode=b.dataset.mode;
     if(b.dataset.sort!==undefined){ state.sort=b.dataset.sort; state.seed=Date.now()%100000; }
     state.idx=0; buildList(); renderFilters(); renderQuiz();
