@@ -998,7 +998,7 @@ function renderFilters(){
   box.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{
     if(b.dataset.ch!==undefined) state.ch=b.dataset.ch;
     if(b.dataset.tch!==undefined) state.tch=b.dataset.tch;
-    if(b.dataset.type!==undefined) state.type=b.dataset.type;
+    if(b.dataset.type!==undefined){ state.type=b.dataset.type; if(state.mode!=='all') state.mode='all'; }
     if(b.dataset.mode!==undefined) state.mode=b.dataset.mode;
     if(b.dataset.sort!==undefined){ state.sort=b.dataset.sort; state.seed=Date.now()%100000; }
     state.idx=0; buildList(); renderFilters(); renderQuiz();
@@ -1044,7 +1044,7 @@ function kpDetailHTML(a, open){
   body+='</div>';
   return `<details class="kpdetail"${open?' open':''}><summary>📖 考点精讲 · 完整讲解（点开背诵）</summary>${body}</details>`;
 }
-function kpBox(a, open){
+function kpBox(a, open, compact){
   const g=a.g||'常考';
   const low=a.low?`<span class="cbt-low">推测对应</span>`:'';
   return `<div class="cbt">
@@ -1056,7 +1056,7 @@ function kpBox(a, open){
       <dt>考什么</dt><dd>${rich(a.c)}</dd>
       <dt class="k2">讲什么</dt><dd>${rich(a.t)}</dd>
     </dl>
-    ${kpDetailHTML(a, !!open)}
+    ${compact?'':kpDetailHTML(a, !!open)}
   </div>`;
 }
 function kpGuess(txt){
@@ -1080,7 +1080,7 @@ function kpAnno(q){
   }
   const code=q.kpCode||(KPMAP['b'+q.id]||{}).k; const d=code?KPDEF[code]:null;
   if(!d) return '';
-  return kpBox({k:code,p:d.p,g:d.g||'常考',c:d.c,t:d.t,d:d.d,e:d.e,x:d.x,plain:d.plain});
+  return kpBox({k:code,p:d.p,g:d.g||'常考',c:d.c,t:d.t,d:d.d,e:d.e,x:d.x,plain:d.plain}, false, true);
 }
 function kpAnnoCard(k){
   const i=CARDS.indexOf(k); const a=KPMAP['c'+i]; return a?kpBox(a):'';
