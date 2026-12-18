@@ -1152,7 +1152,6 @@ function explainHTML(q){
   const stepHtml=(e.steps&&e.steps.length)?`<div class="ex-steps"><b>🧮 手把手算一遍（零基础版）</b><ol>${e.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`:'';
   return `<div class="explainbox">
     <div class="explain-hd"><span class="lab">💡 逐题解析 · ${isChoice?'为什么选这个、其他选项错在哪':'答题思路与给分点'}</span></div>
-    ${calcTableHTML(q)}
     <div class="ex-why"><b>${isChoice?('为什么选 '+esc(q.ans)):'答题要点'}</b><p>${why}</p></div>
     ${stepHtml}
     ${rej}
@@ -1281,6 +1280,7 @@ function renderQuiz(){
     <div class="qmeta">${metaBits}</div>
     ${q.topic?`<div class="qtopic">📖 ${esc(q.topic)}</div>`:''}
     <div class="stem">${q.stem}</div>
+    ${calcTableHTML(q)}
     ${kpAnno(q)}
     ${multiTip}
     ${optsHtml}
