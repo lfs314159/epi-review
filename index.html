@@ -667,6 +667,110 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   .kp-plain p,.kp-sec p,.kp-t,.kp-e,.kp-x{font-size:10.5pt;line-height:1.55}
   .kp-body strong{background:none}
 }
+
+/* ===== 计算题零基础图解课 ===== */
+.calc-visual{margin:30px 0 34px;padding:0 0 6px;border-top:2px solid var(--forest)}
+.cv-head{padding:22px 0 8px}
+.cv-badge{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--brick);border:1px solid var(--brick);padding:2px 8px;margin-bottom:8px}
+.cv-head h3{font-family:var(--serif);font-size:25px;line-height:1.35;margin:3px 0 8px;color:var(--forest-deep)}
+.cv-head p{margin:0;max-width:900px;color:var(--ink-2);font-size:14.5px}
+.cv-step{position:relative;margin:26px 0 0;padding:20px 22px 20px 26px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--forest)}
+.cv-step-no{position:absolute;top:0;right:0;background:var(--forest);color:var(--paper);font-family:var(--mono);font-size:11px;letter-spacing:.1em;padding:4px 10px}
+.cv-step h4{font-family:var(--serif);font-size:19px;line-height:1.4;margin:0 0 7px;color:var(--forest-deep);padding-right:70px}
+.cv-lead{margin:0 0 15px;font-size:14px;color:var(--ink-2)}
+.cv-tip{margin-top:14px;padding:11px 14px;background:var(--ochre-soft);border-left:3px solid var(--ochre);font-size:13.5px;line-height:1.75;color:var(--ink)}
+.cv-tip b{color:var(--brick)}
+
+.cv-table-wrap{overflow-x:auto}
+.cv-2x2{display:grid;grid-template-columns:1.25fr 1fr 1fr .8fr;min-width:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.cv-2x2>div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 9px;text-align:center;font-size:12.5px;line-height:1.45}
+.cv-corner,.cv-colhead,.cv-rowhead{background:var(--forest-soft);font-weight:700;color:var(--forest-deep);display:flex;align-items:center;justify-content:center}
+.cv-colhead{font-size:12px;letter-spacing:.04em}
+.cv-total{background:var(--paper-2)}
+.cv-cell b{display:block;font-family:var(--mono);font-size:16px;color:var(--ink)}
+.cv-cell span{display:block;color:var(--muted);font-size:11px;margin-top:1px}
+.cv-a{background:#f6ded8}.cv-b{background:#f3ead7}.cv-c{background:#e3ece5}.cv-d{background:#edf3ec}
+.cv-sum{background:var(--paper-2)}
+.cv-n{background:var(--forest);color:var(--paper)}
+.cv-n b,.cv-n span{color:var(--paper)}
+.cv-legend{display:flex;flex-wrap:wrap;gap:7px 18px;margin-top:10px;font-size:12px;color:var(--ink-2)}
+.cv-legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{display:inline-block;width:10px;height:10px;border:1px solid rgba(0,0,0,.15)}
+.dot-a{background:#f6ded8}.dot-b{background:#f3ead7}.dot-c{background:#e3ece5}.dot-d{background:#edf3ec}
+
+.cv-frac-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:6px 0 2px}
+.cv-frac{text-align:center;padding:10px 8px;background:var(--paper);border:1px solid var(--line-soft)}
+.cv-frac-top,.cv-frac-bottom{font-family:var(--mono);font-size:14px;color:var(--ink)}
+.cv-frac-line{height:1px;background:var(--ink);margin:4px 18%}
+.cv-frac b{display:block;font-family:var(--mono);font-size:19px;color:var(--brick);margin-top:8px}
+.cv-frac small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
+
+.cv-bars{height:150px;display:flex;align-items:flex-end;justify-content:center;gap:54px;padding:0 20px;border-bottom:2px solid var(--ink);margin:8px 0 18px;background:linear-gradient(180deg,transparent 49.7%,var(--line-soft) 50%,transparent 50.3%),linear-gradient(180deg,transparent 24.7%,var(--line-soft) 25%,transparent 25.3%)}
+.cv-bar-col{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;width:74px}
+.cv-bar{width:100%;background:var(--forest);position:relative;min-height:4px}
+.cv-bar span{position:absolute;top:-19px;left:0;right:0;text-align:center;font-family:var(--mono);font-size:11px;color:var(--ink)}
+.cv-bar-ie{background:var(--brick)}.cv-bar-it{background:var(--forest)}.cv-bar-i0{background:var(--ochre)}
+.cv-bar-col b{font-family:var(--mono);font-size:13px}.cv-bar-col small{font-size:10.5px;color:var(--muted)}
+
+.cv-five{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.cv-five-three{grid-template-columns:repeat(3,1fr)}
+.cv-q{border:1px solid var(--line);background:var(--paper);padding:11px 10px}
+.cv-q-tag{font-family:var(--mono);font-size:9.5px;letter-spacing:.05em;color:var(--brick);margin-bottom:5px}
+.cv-q b{display:block;font-size:12px;line-height:1.55;color:var(--forest-deep)}
+.cv-q code{display:block;font-family:var(--mono);font-size:12.5px;background:var(--card);border:1px dashed var(--line);padding:4px 5px;margin:7px 0;color:var(--ink)}
+.cv-q p{margin:0;font-size:12px;line-height:1.65;color:var(--ink-2)}
+
+.cv-or-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cv-or-card{border:1px solid var(--line);padding:12px 14px;background:var(--paper)}
+.cv-or-title{font-family:var(--serif);font-weight:700;font-size:14px;color:var(--forest-deep);margin-bottom:7px}
+.cv-or-note{font-size:12.5px;color:var(--ink-2);margin:0 0 8px}
+.cv-mini{width:100%;border-collapse:collapse;font-size:12px;margin:4px 0 8px}
+.cv-mini th,.cv-mini td{border:1px solid var(--line);padding:5px 6px;text-align:center}
+.cv-mini th{background:var(--forest-soft);color:var(--forest-deep)}
+.cv-mini .hit{background:var(--brick-soft);font-weight:700;font-family:var(--mono)}
+.cv-formula-line{font-size:14px;font-family:var(--mono);color:var(--ink);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:12.5px;line-height:1.25}
+.frac i{font-style:normal;border-bottom:1px solid var(--ink);padding:0 4px}
+.frac em{font-style:normal;padding:0 4px}
+
+.cv-screen-wrap{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}
+.cv-screen{min-width:0}
+.cv-screen-notes{display:flex;flex-direction:column;gap:7px}
+.cv-note-row{display:grid;grid-template-columns:1fr auto;gap:1px 8px;padding:8px 10px;background:var(--paper);border-left:3px solid var(--forest-soft);font-size:12px}
+.cv-note-row b{color:var(--forest-deep)}
+.cv-note-row code{font-family:var(--mono);color:var(--brick);justify-self:end}
+.cv-note-row span{grid-column:1/-1;color:var(--muted);font-size:11px}
+
+.cv-flow{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:14px 10px;background:var(--paper);border:1px dashed var(--line);margin-bottom:14px}
+.cv-flow-node{border:1px solid var(--forest);background:var(--card);padding:7px 10px;font-size:12px;font-weight:700;color:var(--forest-deep)}
+.cv-flow-branch{display:flex;flex-direction:column;gap:5px}
+.cv-node-a{border-color:var(--brick);color:var(--brick)}
+.cv-node-b{border-color:var(--forest)}
+.cv-node-c{background:var(--forest);color:var(--paper)}
+.cv-node-d{background:var(--ochre);border-color:var(--ochre);color:#fff}
+.cv-node-e{background:var(--brick);border-color:var(--brick);color:#fff}
+.cv-arrow{font-size:20px;color:var(--forest);font-weight:700}
+.cv-plus{font-size:16px;color:var(--muted)}
+
+.cv-map{margin:30px 0 0;padding:18px 0 0;border-top:2px solid var(--forest)}
+.cv-map h4{font-family:var(--serif);font-size:19px;margin:0 0 12px;color:var(--forest-deep)}
+.cv-map-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+.cv-map-item{background:var(--paper);border:1px solid var(--line);padding:10px;font-size:11.5px;line-height:1.6}
+.cv-map-item b{display:block;color:var(--ink);min-height:34px}
+.cv-map-item span{display:inline-block;background:var(--forest-soft);color:var(--forest-deep);font-weight:700;padding:1px 6px;margin:3px 0}
+.cv-map-item em{display:block;color:var(--muted);font-style:normal;font-size:11px}
+
+@media(max-width:900px){
+  .cv-five,.cv-map-grid{grid-template-columns:repeat(2,1fr)}
+  .cv-five-three{grid-template-columns:1fr}
+  .cv-or-grid,.cv-screen-wrap{grid-template-columns:1fr}
+  .cv-frac-row{grid-template-columns:1fr}
+  .cv-map-item b{min-height:0}
+}
+@media(max-width:520px){
+  .cv-five,.cv-map-grid{grid-template-columns:1fr}
+  .cv-step{padding:16px 12px 16px 16px}
+}
 </style>
 </head>
 <body>
@@ -3233,6 +3337,181 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
         <thead><tr><th>字母 / 指标</th><th>一句话人话</th><th>怎么算（把数字代进去）</th></tr></thead>
         <tbody><tr><td><b>a / b / c / d</b></td><td>四格表的四个格子</td><td>a＝暴露且发病；b＝暴露未发病；c＝未暴露发病；d＝未暴露未发病；n＝a+b+c+d</td></tr><tr><td><b>Ie</b></td><td>暴露组发病率</td><td>Ie＝a÷(a+b)，先分暴露组，再等发病</td></tr><tr><td><b>I0</b></td><td>非暴露组发病率</td><td>I0＝c÷(c+d)，先分非暴露组，再等发病</td></tr><tr><td><b>It</b></td><td>全人群发病率</td><td>It＝(a+c)÷n，暴露与非暴露合在一起算</td></tr><tr><td><b>RR</b></td><td>相对危险度</td><td>RR＝Ie÷I0；是几倍，无单位；&gt;1 危险因素，&lt;1 保护因素</td></tr><tr><td><b>AR</b></td><td>归因危险度（危险度差）</td><td>AR＝Ie−I0；暴露组多出来的发病，有单位</td></tr><tr><td><b>AR%</b></td><td>归因危险度百分比</td><td>AR%＝(Ie−I0)÷Ie×100%；暴露组病人中归因于暴露的比例</td></tr><tr><td><b>PAR</b></td><td>人群归因危险度</td><td>PAR＝It−I0；全人群多出来的发病，有单位</td></tr><tr><td><b>PAR%</b></td><td>人群归因危险度百分比</td><td>PAR%＝(It−I0)÷It×100%；全人群发病中归因于暴露的比例</td></tr><tr><td><b>OR</b></td><td>比值比</td><td>成组：OR＝ad÷bc；1:1 配对：OR＝b÷c（b＝病例暴露、对照不暴露；c＝对照暴露、病例不暴露）</td></tr><tr><td><b>χ²</b></td><td>卡方值</td><td>χ²＝n(ad−bc)²÷(m₁m₀n₁n₀)；理论频数&lt;5 用校正公式</td></tr><tr><td><b>Se / Sp</b></td><td>灵敏度 / 特异度</td><td>Se＝a÷(a+c)；Sp＝d÷(b+d)；都是「试验本身」的真实性，不随患病率变</td></tr><tr><td><b>PPV / NPV</b></td><td>阳性 / 阴性预测值</td><td>PPV＝a÷(a+b)；NPV＝d÷(c+d)；会随患病率变，患病率越低 PPV 越低</td></tr><tr><td><b>LR+ / LR−</b></td><td>阳性 / 阴性似然比</td><td>LR+＝Se÷(1−Sp)；LR−＝(1−Se)÷Sp；不受患病率影响</td></tr><tr><td><b>约登指数</b></td><td>Youden index</td><td>YI＝Se+Sp−1；越大越好，用来选最佳截断值</td></tr><tr><td><b>RRR / ARR / NNT</b></td><td>相对 / 绝对危险度降低 / 需治疗人数</td><td>RRR＝(I0−Ie)÷I0；ARR＝I0−Ie；NNT＝1÷ARR</td></tr><tr><td><b>保护率 / 效果指数</b></td><td>疫苗或预防措施效果</td><td>保护率＝(I0−Ie)÷I0×100%；效果指数＝I0÷Ie</td></tr><tr><td><b>HWE</b></td><td>遗传平衡定律</td><td>p+q＝1；AA＝p²、Aa＝2pq、aa＝q²；条件：群体大、随机交配、无突变、无选择、无迁移</td></tr><tr><td><b>D′ / r²</b></td><td>连锁不平衡强度</td><td>D′＝D÷Dmax；r²＝D²÷(pAqApBqB)；两者都在 0～1 之间，越大连锁越强</td></tr><tr><td><b>95%CI（均数）</b></td><td>均数的置信区间</td><td>x̄±1.96×s÷√n；小样本用 t 值代替 1.96</td></tr><tr><td><b>95%CI（率）</b></td><td>率/比例的置信区间</td><td>p±1.96×√[p(1−p)÷n]；p 代小数</td></tr><tr><td><b>95%CI（RR）</b></td><td>RR 的置信区间</td><td>exp[lnRR±1.96×√(1/a−1/(a+b)+1/c−1/(c+d))]；不含 1 有统计学意义</td></tr><tr><td><b>95%CI（OR）</b></td><td>OR 的置信区间</td><td>exp[lnOR±1.96×√(1/a+1/b+1/c+1/d)]；不含 1 有统计学意义</td></tr><tr><td><b>95%CI（AR）</b></td><td>危险度差的置信区间</td><td>AR±1.96×√[Ie(1−Ie)/n1+I0(1−I0)/n0]；不含 0 有统计学意义</td></tr></tbody>
       </table></div>
+      
+<div class="calc-visual" id="calc-visual">
+  <div class="cv-head">
+    <span class="cv-badge">零基础图解课</span>
+    <h3>计算题到底在算什么？先看懂这 6 张图，再动笔</h3>
+    <p>不会算，通常不是公式没背熟，而是<b>不知道题目在问哪一个“率”</b>。下面每一张图都用同一组最小数字，把“表怎么填、率怎么来、公式为什么长这样”连起来。</p>
+  </div>
+
+  <section class="cv-step">
+    <div class="cv-step-no">图 1</div>
+    <h4>所有计算题，第一步都是把题目填进这张 2×2 表</h4>
+    <p class="cv-lead">把人群按「有没有暴露」和「有没有发病」交叉分成四格。<b>队列研究</b>先分暴露组/非暴露组，再等发病；<b>病例对照</b>先分病例/对照，再回头问过去暴露。表填对了，后面只是取数做除法。</p>
+    <div class="cv-table-wrap">
+      <div class="cv-2x2">
+        <div class="cv-corner">暴露 ＼ 结局</div>
+        <div class="cv-colhead">发病</div>
+        <div class="cv-colhead">未发病</div>
+        <div class="cv-colhead cv-total">合计</div>
+
+        <div class="cv-rowhead">暴露组</div>
+        <div class="cv-cell cv-a"><b>a = 20</b><span>暴露且发病</span></div>
+        <div class="cv-cell cv-b"><b>b = 80</b><span>暴露但没发病</span></div>
+        <div class="cv-cell cv-sum"><b>100</b><span>a+b</span></div>
+
+        <div class="cv-rowhead">非暴露组</div>
+        <div class="cv-cell cv-c"><b>c = 10</b><span>没暴露但发病</span></div>
+        <div class="cv-cell cv-d"><b>d = 190</b><span>没暴露也没发病</span></div>
+        <div class="cv-cell cv-sum"><b>200</b><span>c+d</span></div>
+
+        <div class="cv-rowhead cv-total">合计</div>
+        <div class="cv-cell cv-sum"><b>30</b><span>a+c</span></div>
+        <div class="cv-cell cv-sum"><b>270</b><span>b+d</span></div>
+        <div class="cv-cell cv-n"><b>300</b><span>n</span></div>
+      </div>
+      <div class="cv-legend">
+        <span><i class="dot dot-a"></i><b>a</b> 暴露+发病：真正的“危险人群里发病的人”</span>
+        <span><i class="dot dot-b"></i><b>b</b> 暴露+未发病：暴露了但侥幸没病</span>
+        <span><i class="dot dot-c"></i><b>c</b> 未暴露+发病：没暴露也病了</span>
+        <span><i class="dot dot-d"></i><b>d</b> 未暴露+未发病：健康对照</span>
+      </div>
+    </div>
+    <div class="cv-tip"><b>填表口诀：</b>先问“这人暴露了吗？”再问“他发病了吗？”——两个问题交叉，四个格子就出来了。四个数相加必须等于总人数 n。</div>
+  </section>
+
+  <section class="cv-step">
+    <div class="cv-step-no">图 2</div>
+    <h4>三个“率”只是三个不同的分母，不要混</h4>
+    <p class="cv-lead">发病率是“新发/可能发病的人”，患病率是“所有病人/平均人口”。队列题里最常考的是 Ie、I0、It 这三个发病率。</p>
+    <div class="cv-frac-row">
+      <div class="cv-frac">
+        <div class="cv-frac-top">a = 20</div><div class="cv-frac-line"></div><div class="cv-frac-bottom">a+b = 100</div>
+        <b>Ie = 20%</b><small>暴露组发病率</small>
+      </div>
+      <div class="cv-frac">
+        <div class="cv-frac-top">c = 10</div><div class="cv-frac-line"></div><div class="cv-frac-bottom">c+d = 200</div>
+        <b>I0 = 5%</b><small>非暴露组发病率</small>
+      </div>
+      <div class="cv-frac">
+        <div class="cv-frac-top">a+c = 30</div><div class="cv-frac-line"></div><div class="cv-frac-bottom">n = 300</div>
+        <b>It = 10%</b><small>全人群发病率</small>
+      </div>
+    </div>
+    <div class="cv-tip"><b>一眼检查：</b>Ie 20% &gt; It 10% &gt; I0 5%，说明暴露组风险最高、全人群居中、非暴露组最低——顺序错了，说明表填错了。</div>
+  </section>
+
+  <section class="cv-step">
+    <div class="cv-step-no">图 3</div>
+    <h4>RR、AR、AR%、PAR、PAR%：五个指标其实在回答五个不同问题</h4>
+    <p class="cv-lead">同一组数字：Ie=20%、I0=5%、It=10%。先把“是几倍”和“多出多少”分开，这是考试最常挖坑的地方。</p>
+    <div class="cv-bars">
+      <div class="cv-bar-col"><div class="cv-bar cv-bar-ie" style="height:20%"><span>20%</span></div><b>Ie</b><small>暴露组</small></div>
+      <div class="cv-bar-col"><div class="cv-bar cv-bar-it" style="height:10%"><span>10%</span></div><b>It</b><small>全人群</small></div>
+      <div class="cv-bar-col"><div class="cv-bar cv-bar-i0" style="height:5%"><span>5%</span></div><b>I0</b><small>非暴露</small></div>
+    </div>
+    <div class="cv-five">
+      <div class="cv-q"><div class="cv-q-tag">问题 1 · 强度</div><b>RR = Ie ÷ I0</b><code>20% ÷ 5% = 4</code><p>暴露者的发病风险是<b>非暴露者的 4 倍</b>。无单位。</p></div>
+      <div class="cv-q"><div class="cv-q-tag">问题 2 · 绝对超额</div><b>AR = Ie − I0</b><code>20% − 5% = 15%</code><p>每 100 个暴露者多出 <b>15 例</b>。有单位。</p></div>
+      <div class="cv-q"><div class="cv-q-tag">问题 3 · 暴露者的病因占比</div><b>AR% = (Ie−I0) ÷ Ie</b><code>15 ÷ 20 = 75%</code><p>暴露组病人里 <b>75% 是暴露害的</b>。</p></div>
+      <div class="cv-q"><div class="cv-q-tag">问题 4 · 全人群绝对超额</div><b>PAR = It − I0</b><code>10% − 5% = 5%</code><p>全人群每 100 人多出 <b>5 例</b>。有单位。</p></div>
+      <div class="cv-q"><div class="cv-q-tag">问题 5 · 全人群的病因占比</div><b>PAR% = (It−I0) ÷ It</b><code>5 ÷ 10 = 50%</code><p>全人群发病里 <b>50% 归因于该暴露</b>。</p></div>
+    </div>
+    <div class="cv-tip"><b>最容易错：</b>AR% 分母是 <b>Ie</b>，PAR% 分母是 <b>It</b>；AR 和 PAR 都减 <b>I0</b>，但一个用 Ie、一个用 It。写题时先把“分母是谁”圈出来。</div>
+  </section>
+
+  <section class="cv-step">
+    <div class="cv-step-no">图 4</div>
+    <h4>病例对照为什么只能算 OR：因为分母被“人为固定”了</h4>
+    <p class="cv-lead">病例对照是先选好病人和对照，再问过去暴露。你手里的“病例数/对照数”是研究者定的，不是人群真实发病数，所以<b>算不出发病率</b>，只能算“暴露 odds 的比值” OR。</p>
+    <div class="cv-or-grid">
+      <div class="cv-or-card">
+        <div class="cv-or-title">② 成组（非匹配）OR</div>
+        <table class="cv-mini"><thead><tr><th></th><th>病例</th><th>对照</th></tr></thead><tbody>
+          <tr><th>暴露</th><td class="hit">a=40</td><td>b=10</td></tr>
+          <tr><th>未暴露</th><td>c=20</td><td class="hit">d=30</td></tr>
+        </tbody></table>
+        <div class="cv-formula-line">OR = <span class="frac"><i>a×d</i><em>b×c</em></span> = <span class="frac"><i>40×30</i><em>10×20</em></span> = <b>6</b></div>
+      </div>
+      <div class="cv-or-card">
+        <div class="cv-or-title">① 1:1 配对 OR</div>
+        <p class="cv-or-note">只看“不一致对子”：<b>b</b>＝病例暴露、对照不暴露；<b>c</b>＝对照暴露、病例不暴露。一致对子（都暴露/都不暴露）不提供信息。</p>
+        <div class="cv-formula-line">OR = <span class="frac"><i>c</i><em>b</em></span> = <span class="frac"><i>29</i><em>3</em></span> ≈ <b>9.67</b></div>
+      </div>
+    </div>
+    <div class="cv-tip"><b>说人话：</b>OR=6 不是“发病风险 6 倍”，而是“病例组暴露的 odds 是对照组的 6 倍”；当疾病很罕见时，OR 才近似 RR。</div>
+  </section>
+
+  <section class="cv-step">
+    <div class="cv-step-no">图 5</div>
+    <h4>筛检题：先分清“真实有没有病”和“试验阳不阳性”</h4>
+    <p class="cv-lead">筛检题也有一张 2×2 表，但行列换成了「金标准：有病/无病」和「试验：阳性/阴性」。先填表，再按箭头取数。</p>
+    <div class="cv-screen-wrap">
+      <div class="cv-2x2 cv-screen">
+        <div class="cv-corner">试验 ＼ 金标准</div>
+        <div class="cv-colhead">真有病</div>
+        <div class="cv-colhead">真无病</div>
+        <div class="cv-colhead cv-total">合计</div>
+
+        <div class="cv-rowhead">试验阳性</div>
+        <div class="cv-cell cv-a"><b>a</b><span>真阳性 TP</span></div>
+        <div class="cv-cell cv-b"><b>b</b><span>假阳性 FP</span></div>
+        <div class="cv-cell cv-sum"><b>a+b</b><span>阳性总数</span></div>
+
+        <div class="cv-rowhead">试验阴性</div>
+        <div class="cv-cell cv-c"><b>c</b><span>假阴性 FN</span></div>
+        <div class="cv-cell cv-d"><b>d</b><span>真阴性 TN</span></div>
+        <div class="cv-cell cv-sum"><b>c+d</b><span>阴性总数</span></div>
+
+        <div class="cv-rowhead cv-total">合计</div>
+        <div class="cv-cell cv-sum"><b>a+c</b><span>真病人</span></div>
+        <div class="cv-cell cv-sum"><b>b+d</b><span>真无病</span></div>
+        <div class="cv-cell cv-n"><b>n</b><span>总受检</span></div>
+      </div>
+      <div class="cv-screen-notes">
+        <div class="cv-note-row"><b>灵敏度 Se</b><span>真病人里查出阳性的比例</span><code>a ÷ (a+c)</code></div>
+        <div class="cv-note-row"><b>特异度 Sp</b><span>真无病里判成阴性的比例</span><code>d ÷ (b+d)</code></div>
+        <div class="cv-note-row"><b>阳性预测值 PPV</b><span>阳性的人里真病的比例</span><code>a ÷ (a+b)</code></div>
+        <div class="cv-note-row"><b>阴性预测值 NPV</b><span>阴性的人里真无病的比例</span><code>d ÷ (c+d)</code></div>
+      </div>
+    </div>
+    <div class="cv-tip"><b>看图记：</b>Se、Sp 是“竖着看”（按真实有病/无病分组）；PPV、NPV 是“横着看”（按试验阳性/阴性分组）。方向一换，分母就换。</div>
+  </section>
+
+  <section class="cv-step">
+    <div class="cv-step-no">图 6</div>
+    <h4>实验题：先认“三种人”，再算 RRR / ARR / NNT</h4>
+    <p class="cv-lead">RCT 题最容易在这里丢分：ITT、PP、AT 分析的是三拨不同的人。先看流程图，再套公式。</p>
+    <div class="cv-flow">
+      <div class="cv-flow-node">随机分组</div><span class="cv-arrow">→</span>
+      <div class="cv-flow-branch"><div class="cv-flow-node cv-node-a">试验组</div><div class="cv-flow-node cv-node-b">对照组</div></div>
+      <span class="cv-arrow">→</span>
+      <div class="cv-flow-node cv-node-c">ITT：所有随机化的人</div>
+      <span class="cv-plus">＋</span>
+      <div class="cv-flow-node cv-node-d">PP：完成方案的人</div>
+      <span class="cv-plus">＋</span>
+      <div class="cv-flow-node cv-node-e">AT：实际接受治疗的人</div>
+    </div>
+    <div class="cv-five cv-five-three">
+      <div class="cv-q"><div class="cv-q-tag">相对下降</div><b>RRR = (I0−Ie) ÷ I0</b><code>(20%−12%) ÷ 20% = 40%</code><p>发病率相对下降 <b>40%</b>。</p></div>
+      <div class="cv-q"><div class="cv-q-tag">绝对下降</div><b>ARR = I0 − Ie</b><code>20% − 12% = 8%</code><p>每 100 人少发 <b>8 例</b>。</p></div>
+      <div class="cv-q"><div class="cv-q-tag">要治多少人</div><b>NNT = 1 ÷ ARR</b><code>1 ÷ 0.08 ≈ 13</code><p>治疗 <b>13 人</b>可避免 1 例。</p></div>
+    </div>
+    <div class="cv-tip"><b>为什么 ITT 是主分析：</b>ITT 保留最初随机分组，不因退出/不依从破坏可比性；PP 只看“听话的人”，容易把疗效算高；AT 按实际治疗分组，最容易引入选择偏倚。</div>
+  </section>
+
+  <div class="cv-map">
+    <h4>看到题目关键词，3 秒选对公式</h4>
+    <div class="cv-map-grid">
+      <div class="cv-map-item"><b>“随访、暴露组/非暴露组、发病”</b><span>→ 队列</span><em>先 Ie/I0，再 RR→AR→AR%→PAR→PAR%</em></div>
+      <div class="cv-map-item"><b>“病例/对照、过去暴露、OR”</b><span>→ 病例对照</span><em>成组 ad/bc；配对 c/b</em></div>
+      <div class="cv-map-item"><b>“筛检、金标准、阳性/阴性”</b><span>→ 筛检</span><em>竖看 Se/Sp，横看 PPV/NPV</em></div>
+      <div class="cv-map-item"><b>“随机、安慰剂、依从性”</b><span>→ 实验</span><em>ITT/PP/AT，再 RRR/ARR/NNT</em></div>
+      <div class="cv-map-item"><b>“基因频率、携带者、单倍型”</b><span>→ 遗传</span><em>HWE p²/2pq/q²；LD D′/r²</em></div>
+    </div>
+  </div>
+</div>
       <div class="zero-demo">
         <h4>手把手示范：用一道最小例题走完 5 步</h4>
         <p class="zd-question">假设：暴露组 100 人，5 年内 20 人发病；非暴露组 200 人，5 年内 10 人发病。求 Ie、I0、It、RR、AR、AR%、PAR、PAR%。</p>
