@@ -631,6 +631,42 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
 @media(max-width:760px){.drawer>summary{grid-template-columns:22px 1fr}.drawer>summary small{grid-column:2}.drawer.outline-panel .outline-list{columns:1}}
 
 .drawer>summary .d-ico{color:#7d5a12;}
+
+/* ===== 2026-12-20 核心考点阅读增强：更大字号、更强层级、重点加粗 ===== */
+.kp{border-bottom:1px solid var(--line-soft);margin:10px 0}
+.kp[open]{background:linear-gradient(180deg,#fffdf7 0%,#fbf5e8 100%);border:1px solid #d8c8a8;border-left:6px solid var(--brick);border-radius:14px;box-shadow:0 8px 22px rgba(29,75,63,.09);padding:0 26px 6px;margin:16px 0}
+.kp summary{padding:18px 4px 16px;grid-template-columns:70px 1fr auto;gap:16px;align-items:center}
+.kp-code{font-family:var(--mono);font-size:13px;font-weight:700;color:#fff;background:var(--brick);border-radius:999px;padding:4px 8px;text-align:center;justify-self:start;letter-spacing:.02em}
+.kp-title{font-size:18px;line-height:1.55;font-weight:700;color:var(--forest-deep);letter-spacing:.01em}
+.kp-title small{font-size:13.5px;line-height:1.7;color:#6b5c45;margin-top:5px;font-weight:400}
+.kp-body{padding:4px 2px 24px;max-width:90ch}
+.kp-plain{background:#fdf3d8;border:1px solid #e8cd90;border-left:5px solid var(--ochre);border-radius:10px;padding:14px 18px;margin:4px 0 18px}
+.kp-plain b{font-size:12px;letter-spacing:.12em;color:#7a4f00;margin-bottom:6px}
+.kp-plain p{font-size:17px;line-height:1.9;color:#2f2412;font-weight:500}
+.kp-t{font-size:16.5px;line-height:1.85;padding:27px 18px 15px;border-left:5px solid var(--forest);border-radius:0 8px 8px 0;background:#e7efe8;color:#153b30;font-weight:500}
+.kp-t-label{font-size:10px;top:11px;left:18px}
+.kp-sec{margin:20px 0 18px;padding:0 4px}
+.kp-sec h4{display:inline-block;font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:#fff;background:var(--forest);border-radius:4px;padding:4px 11px;margin:0 0 10px}
+.kp-sec p{font-size:16.5px;line-height:1.9;color:#26342e}
+.kp-e,.kp-x{font-size:16px;line-height:1.85;padding:14px 18px;margin-top:16px;border-radius:8px}
+.kp-e{background:#fbe9e5;border-left:5px solid var(--brick);color:#4a211b}
+.kp-x{background:#eaf1f4;border-left:5px solid #3c6e82;color:#1f3d48}
+.kp-e b,.kp-x b{font-size:12px;letter-spacing:.1em;color:var(--brick);margin-bottom:6px}
+.kp-body strong,.kp-t strong,.kp-plain strong{color:#8f2f22;font-weight:800;background:linear-gradient(transparent 62%,#ffe08a 62%);padding:0 2px;border-radius:2px}
+.kp summary .badge{font-size:11px;padding:3px 8px;border-radius:4px}
+@media(max-width:760px){
+  .kp summary{grid-template-columns:auto 1fr!important;gap:10px}
+  .kp summary .badge{grid-column:2;justify-self:start}
+  .kp[open]{padding:0 16px 4px}
+  .kp-title{font-size:16.5px}
+  .kp-plain p,.kp-sec p,.kp-t{font-size:15.8px}
+  .kp-e,.kp-x{font-size:15.2px}
+}
+@media print{
+  .kp[open]{box-shadow:none;background:#fff;border-left:3px solid #999}
+  .kp-plain p,.kp-sec p,.kp-t,.kp-e,.kp-x{font-size:10.5pt;line-height:1.55}
+  .kp-body strong{background:none}
+}
 </style>
 </head>
 <body>
@@ -698,7 +734,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
       <p class="sub">以下是老师录音里亲口说的结构，以及这份手册的内容来源。先把方向搞对，再开始背。</p>
     </div>
     <div class="brief-grid">
-      <div class="teacher" style="margin:0"><h3>考试情报 · 老师原话整理</h3><ul><li>考试结构=30 道单选 + 5 道多选 + 5 个名词解释 + 4 道简答 + 2 道计算题。</li><li>老师原话大意：不出原题，但会出“相近题”，作业里的题必须会做、会改条件。</li><li>老师说：看 PPT 和教材，不要用 AI 整理——“AI 给的好多都是错的，有的概念根本就不存在”。</li><li>PPT 是老师自己做的：先给英文、后面配中文解释；复习以 PPT 框架为准。</li><li>66 题是老师给的范围母题；3 次作业（作业1/2/3）是计算与综合题的出处。</li></ul></div>
+      <div class="teacher" style="margin:0"><h3>考试情报 · 老师原话整理</h3><ul><li>考试结构=30 道单选 + 5 道多选 + 5 个名词解释 + 4 道简答 + 2 道计算题。</li><li>老师原话大意：不出原题，但会出“相近题”，作业里的题必须会做、会改条件。</li><li>老师说：看 PPT 和教材，不要用 AI 整理——“AI 给的好多都是错的，有的概念根本就不存在”。</li><li>PPT 是老师自己做的：先给英文、后面配中文解释；复习以 PPT 框架为准。</li><li>66 题是老师给的范围母题；3 次作业（作业1/2/3）是计算与综合题的出处。</li><li>2026-12-18 的 1h30m 录音专门讲三次作业与 67 道母题：要跟着算、跟着解释，不要只背结论。</li><li>老师反复提醒：点估计值不能直接说“显著/有统计学意义”，必须结合 95%CI 和 P 值判断。</li></ul></div>
       <div class="source-grid"><div class="source-card"><span class="no">01</span><h4>16 页老师复习大纲</h4><p>最权威的边界：每章考什么、考到什么程度，以这 16 张照片为准。</p></div><div class="source-card"><span class="no">02</span><h4>11 份 PPT 课件</h4><p>老师自己做的框架：先英文、后中文；图、表、定义都以 PPT 为准。</p></div><div class="source-card"><span class="no">03</span><h4>3 次作业的计算题</h4><p>9 道大题、31 个计算小问，期末计算题和简答题的题型来源。</p></div><div class="source-card"><span class="no">04</span><h4>录音逐字稿 + 66 题母题</h4><p>老师亲口强调的考点与“相近题”思路；66 题用于查漏补缺。</p></div></div>
     </div>
     <div class="block-title" style="margin-top:42px"><h3>这份手册怎么用</h3><span>三步走，不贪多</span></div>
@@ -882,11 +918,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>发病率看的是「新发生」的人有多少，像统计一个班里这学期新近视的人数；分母是这学期有发病风险的人。暴发时短时间局部人群的新发病例比例叫罹患率；一个病人传给身边易感者的比例叫续发率。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>发病率＝新发病例÷同期暴露人口×k；罹患率用于短期小范围暴发；续发率＝易感接触者中续发÷易感接触者，原发病例不计入。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>发病率（incidence rate）：一定期间内，特定人群中新发病例出现的频率。<br>公式：发病率＝（某期间新发病例数÷同期暴露人口数）×k，k 常用 10 万/10 万、1000‰。<br>要点：①分子必须是新发病例（首次诊断）；②分母是"暴露人口"（观察期内有发病风险的人），已患该病者、免疫者不能计入；③单位时间通常 1 年。<br>罹患率（attack rate）：发病率的一种，观察期短（日/周/旬）、范围小（暴发/流行），分子分母都是小范围人群。<br>续发率（secondary attack rate）：在潜伏期内，易感接触者中因接触原发病例而发病的比例；分子=续发病例，分母=易感接触者总数（原发病例不计入）。<br>区别记忆：发病率"一年看新发"，罹患率"一时一地暴发"，续发率"一人传一圈"。</p></div>
-    <div class="kp-e"><b>易错点</b>分母陷阱：发病率分母不是"总人口"而是"暴露人口"；现患病人不能进分母。</div>
-    <div class="kp-x"><b>考法示例</b>计算：某地 10 万人口，一年新发结核 200 例，其中原已患病 50 例——发病率应为 200/(100000−50)。</div>
+    <div class="kp-plain"><b>白话解释</b><p><strong>发病率</strong>看的是「新发生」的人有多少，像统计一个班里这学期新近视的人数；分母是这学期有发病风险的人。暴发时短时间局部人群的新发病例比例叫罹患率；一个病人传给身边易感者的比例叫续发率。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>发病率</strong>＝新发病例÷同期暴露人口×k；罹患率用于短期小范围暴发；续发率＝易感接触者中续发÷易感接触者，原发病例不计入。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p><strong>发病率</strong>（incidence rate）：一定期间内，特定人群中新发病例出现的频率。<br>公式：<strong>发病率</strong>＝（某期间新发病例数÷同期暴露人口数）×k，k 常用 10 万/10 万、<strong>1000‰</strong>。<br>要点：①分子必须是新发病例（首次诊断）；②分母是"暴露人口"（观察期内有发病风险的人），已患该病者、免疫者不能计入；③单位时间通常 1 年。<br>罹患率（attack rate）：<strong>发病率</strong>的一种，观察期短（日/周/旬）、范围小（暴发/流行），分子分母都是小范围人群。<br>续发率（secondary attack rate）：在潜伏期内，易感接触者中因接触原发病例而发病的比例；分子=续发病例，分母=易感接触者总数（原发病例不计入）。<br>区别记忆：<strong>发病率</strong>"一年看新发"，罹患率"一时一地暴发"，续发率"一人传一圈"。</p></div>
+    <div class="kp-e"><b>易错点</b>分母陷阱：<strong>发病率</strong>分母不是"总人口"而是"暴露人口"；现患病人不能进分母。</div>
+    <div class="kp-x"><b>考法示例</b>计算：某地 10 万人口，一年新发结核 200 例，其中原已患病 50 例——<strong>发病率</strong>应为 200/(100000−50)。</div>
     
   </div>
 </details>
@@ -903,11 +939,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>患病率看的是「当前一共有多少病人」，不管是新得的还是以前就有的，像体检时拍一张快照。观察期≤1个月叫时点患病率。稳定时患病率≈发病率×病程（病拖得越久，患病率越高）。感染率还包括隐性感染和既往感染的人。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>患病率＝新旧病例÷同期平均人口，观察≤1个月为时点患病率；患病率≈发病率×病程；感染率分子含现症与既往感染。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>患病率（prevalence，现患率）：特定时间内总人口中现患新旧病例所占比例。<br>时点患病率：某一时点（观察时间≤1 个月）的现患情况；<br>期间患病率：某一段时间（通常&gt;1 个月）内的现患情况。<br>公式：患病率＝（某时点新旧病例数÷同期平均人口数）×k。<br>与发病率关系：患病率≈发病率×病程（病程=从发病到痊愈/死亡的时间）。因此：治疗水平提高使病程延长→患病率升高；病死率高→患病率降低。<br>感染率（infection rate）：受检者中感染该病原体的人数比例，分子含现症感染与既往感染（血清学阳性），反映人群感染面。<br>应用：患病率用于描述慢性病负担、规划卫生资源；发病率用于评价防治效果、研究病因。</p></div>
-    <div class="kp-e"><b>易错点</b>时点 vs 期间：观察时间是否超过 1 个月是分界；"患病率升高"不能直接说明发病率升高（可能是病程延长）。</div>
-    <div class="kp-x"><b>考法示例</b>单选：某病患病率升高而发病率下降，最可能原因是（治疗进步使病程延长）。</div>
+    <div class="kp-plain"><b>白话解释</b><p><strong>患病率</strong>看的是「当前一共有多少病人」，不管是新得的还是以前就有的，像体检时拍一张快照。观察期≤1个月叫时点<strong>患病率</strong>。稳定时<strong>患病率</strong>≈<strong>发病率</strong>×病程（病拖得越久，<strong>患病率</strong>越高）。感染率还包括隐性感染和既往感染的人。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>患病率</strong>＝新旧病例÷同期平均人口，观察≤1个月为时点<strong>患病率</strong>；<strong>患病率</strong>≈<strong>发病率</strong>×病程；感染率分子含现症与既往感染。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p><strong>患病率</strong>（prevalence，现患率）：特定时间内总人口中现患新旧病例所占比例。<br>时点<strong>患病率</strong>：某一时点（观察时间≤1 个月）的现患情况；<br>期间<strong>患病率</strong>：某一段时间（通常&gt;1 个月）内的现患情况。<br>公式：<strong>患病率</strong>＝（某时点新旧病例数÷同期平均人口数）×k。<br>与<strong>发病率</strong>关系：<strong>患病率</strong>≈<strong>发病率</strong>×病程（病程=从发病到痊愈/死亡的时间）。因此：治疗水平提高使病程延长→<strong>患病率</strong>升高；<strong>病死率</strong>高→<strong>患病率</strong>降低。<br>感染率（infection rate）：受检者中感染该病原体的人数比例，分子含现症感染与既往感染（血清学阳性），反映人群感染面。<br>应用：<strong>患病率</strong>用于描述慢性病负担、规划卫生资源；<strong>发病率</strong>用于评价防治效果、研究病因。</p></div>
+    <div class="kp-e"><b>易错点</b>时点 vs 期间：观察时间是否超过 1 个月是分界；"<strong>患病率</strong>升高"不能直接说明<strong>发病率</strong>升高（可能是病程延长）。</div>
+    <div class="kp-x"><b>考法示例</b>单选：某病<strong>患病率</strong>升高而<strong>发病率</strong>下降，最可能原因是（治疗进步使病程延长）。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：患病率、发病率与病程的关系：患病率≈发病率×病程"><img class="zoomable" loading="lazy" src="assets/ppt/ch2a_s027.jpg" data-src="assets/ppt/ch2a_s027.jpg" data-cap="患病率、发病率与病程的关系：患病率≈发病率×病程" alt="患病率、发病率与病程的关系：患病率≈发病率×病程"></button><figcaption><b>FIG. 01</b>患病率、发病率与病程的关系：患病率≈发病率×病程</figcaption></figure></div>
   </div>
 </details>
@@ -922,11 +958,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>三个指标分母不同：死亡率分母是一般人群；病死率分母是患该病的人（看这病有多凶险）；生存率分母是随访满一定时间的人（看能活多久）。记口诀：分子差不多，分母看是谁。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>死亡率分母是人口，反映死亡水平；病死率分母是该病病人，反映严重程度与救治水平；生存率分母须随访满 n 年。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>死亡率（mortality rate）：某人群某年死亡总数÷该人群同年平均人口数×k，反映人群死亡水平。<br>病死率（case fatality rate）：某时期内因某病死亡人数÷同期该病患者总数×100%，反映疾病严重程度与医疗救治水平。<br>生存率（survival rate）：接受某种治疗/诊断后生存满 n 年的病例数÷随访满 n 年的病例总数×100%，常用于肿瘤等慢性病。<br>婴儿死亡率：某年未满 1 岁婴儿死亡数÷同年活产总数×1000‰，是衡量社会经济与卫生服务水平的敏感指标。<br>记忆："分母不同"是核心：死亡率分母是人口，病死率分母是病人，生存率分母是随访满 n 年者。</p></div>
-    <div class="kp-e"><b>易错点</b>病死率高的病不一定死亡率高（如狂犬病病死率近 100%，但发病人数少）。</div>
-    <div class="kp-x"><b>考法示例</b>计算：某病 500 例，死亡 25 例，病死率=5%。</div>
+    <div class="kp-plain"><b>白话解释</b><p>三个指标分母不同：<strong>死亡率</strong>分母是一般人群；<strong>病死率</strong>分母是患该病的人（看这病有多凶险）；生存率分母是随访满一定时间的人（看能活多久）。记口诀：分子差不多，分母看是谁。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>死亡率</strong>分母是人口，反映死亡水平；<strong>病死率</strong>分母是该病病人，反映严重程度与救治水平；生存率分母须随访满 n 年。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p><strong>死亡率</strong>（mortality rate）：某人群某年死亡总数÷该人群同年平均人口数×k，反映人群死亡水平。<br><strong>病死率</strong>（case fatality rate）：某时期内因某病死亡人数÷同期该病患者总数×<strong>100%</strong>，反映疾病严重程度与医疗救治水平。<br>生存率（survival rate）：接受某种治疗/诊断后生存满 n 年的病例数÷随访满 n 年的病例总数×<strong>100%</strong>，常用于肿瘤等慢性病。<br>婴儿<strong>死亡率</strong>：某年未满 1 岁婴儿死亡数÷同年活产总数×<strong>1000‰</strong>，是衡量社会经济与卫生服务水平的敏感指标。<br>记忆："分母不同"是核心：<strong>死亡率</strong>分母是人口，<strong>病死率</strong>分母是病人，生存率分母是随访满 n 年者。</p></div>
+    <div class="kp-e"><b>易错点</b><strong>病死率</strong>高的病不一定<strong>死亡率</strong>高（如狂犬病<strong>病死率</strong>近 <strong>100%</strong>，但发病人数少）。</div>
+    <div class="kp-x"><b>考法示例</b>计算：某病 500 例，死亡 25 例，<strong>病死率</strong>=<strong>5%</strong>。</div>
     
   </div>
 </details>
@@ -962,11 +998,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>流行强度描述疾病在人群里闹得多厉害：散发＝平时一般水平；暴发＝局部地方短时间内集中出现很多病例；流行＝发病率明显超过往年水平；大流行＝跨省、跨国甚至跨洲传播。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>流行强度描述疾病在人群里闹得多厉害：散发＝平时一般水平；暴发＝局部地方短时间内集中出现很多病例；流行＝<strong>发病率</strong>明显超过往年水平；大流行＝跨省、跨国甚至跨洲传播。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>散发＝历年一般水平；暴发＝局部短时间集中；流行＝显著超过历年水平；大流行＝跨省跨国跨洲。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>疾病流行强度四词（场景辨析）：<br>① 散发（sporadic）：某病发病率维持历年一般水平，病例散在发生，各病例间无明显联系。<br>② 暴发（outbreak）：局部地区或集体单位，短时间内突然出现大量同种病例（如食物中毒、流感在学校）。<br>③ 流行（epidemic）：某地区某病发病率显著超过历年同期正常水平（一般&gt;3~10 倍）。<br>④ 大流行（pandemic）：流行范围超过国界、洲界（如流感大流行、新冠）。<br>辨析顺序：先看"范围"（局部/地区/跨国），再看"时间"（短时间集中），再看"是否超过历年水平"。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>疾病流行强度四词（场景辨析）：<br>① 散发（sporadic）：某病<strong>发病率</strong>维持历年一般水平，病例散在发生，各病例间无明显联系。<br>② 暴发（outbreak）：局部地区或集体单位，短时间内突然出现大量同种病例（如食物中毒、流感在学校）。<br>③ 流行（epidemic）：某地区某病<strong>发病率</strong>显著超过历年同期正常水平（一般&gt;3~<strong>10 倍</strong>）。<br>④ 大流行（pandemic）：流行范围超过国界、洲界（如流感大流行、新冠）。<br>辨析顺序：先看"范围"（局部/地区/跨国），再看"时间"（短时间集中），再看"是否超过历年水平"。</p></div>
     <div class="kp-e"><b>易错点</b>暴发一定短暂集中，但不一定"少见病"；流行强调"显著超过历年水平"，不是"有病例"。</div>
-    <div class="kp-x"><b>考法示例</b>给某校 3 天 200 人腹泻→暴发；某市流感发病率超历年 5 倍→流行。</div>
+    <div class="kp-x"><b>考法示例</b>给某校 3 天 200 人腹泻→暴发；某市流感<strong>发病率</strong>超历年 <strong>5 倍</strong>→流行。</div>
     
   </div>
 </details>
@@ -983,9 +1019,9 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>三间分布就是描述疾病在「谁身上（人群）、在哪里（地区）、什么时候（时间）」发生。移民研究能判断疾病主要跟环境还是遗传有关：移民到新地方后发病率趋近当地水平→环境影响大；保持原籍水平→遗传影响大。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>人群（年龄性别职业种族，年龄用出生队列分析）、地区（国家间/城乡/聚集性/地方性——<b>地方性判断依据：该病在当地发病率显著高于其他地区且原因可解释</b>）、时间（短期波动、季节性、周期性、长期趋势）。移民患病率趋近移居地→环境为主；保持原籍水平→遗传为主。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>疾病分布：疾病在人群、时间和地区上的分布现象（又称"三间分布"）。<br>三间分布（描述疾病的人群、地区、时间分布）：<br>1. 人群分布：年龄（横断面 vs 出生队列分析——出生队列可区分年龄效应与时代效应）、性别、职业、种族民族、婚姻家庭、行为生活方式、流动人口、宗教。<br>2. 地区分布：国家间/国内地区间、城乡、地区聚集性、地方性疾病。<br>识别"地方性"的依据：①该病在当地各年龄组均可见（甚至儿童即发病）；②当地居民发病率显著高于其他地区；③外来人口（移民）到该地后发病率也升高；④当地动物/媒介可患病；⑤原因可解释（环境/生活方式）。<br>3. 时间分布：短期波动（同源暴发）、季节性、周期性、长期趋势（secular trend）。<br>4. 移民流行病学：比较移民、原籍居民、移居地居民三组人群的疾病频率。移民患病率趋近移居地→环境因素为主；保持原籍水平→遗传因素为主。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>三间分布就是描述疾病在「谁身上（人群）、在哪里（地区）、什么时候（时间）」发生。移民研究能判断疾病主要跟环境还是遗传有关：移民到新地方后<strong>发病率</strong>趋近当地水平→环境影响大；保持原籍水平→遗传影响大。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>人群（年龄性别职业种族，年龄用出生队列分析）、地区（国家间/城乡/聚集性/地方性——<b>地方性判断依据：该病在当地发病率显著高于其他地区且原因可解释</b>）、时间（短期波动、季节性、周期性、长期趋势）。移民<strong>患病率</strong>趋近移居地→环境为主；保持原籍水平→遗传为主。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>疾病分布：疾病在人群、时间和地区上的分布现象（又称"三间分布"）。<br>三间分布（描述疾病的人群、地区、时间分布）：<br>1. 人群分布：年龄（横断面 vs 出生队列分析——出生队列可区分年龄效应与时代效应）、性别、职业、种族民族、婚姻家庭、行为生活方式、流动人口、宗教。<br>2. 地区分布：国家间/国内地区间、城乡、地区聚集性、地方性疾病。<br>识别"地方性"的依据：①该病在当地各年龄组均可见（甚至儿童即发病）；②当地居民<strong>发病率</strong>显著高于其他地区；③外来人口（移民）到该地后<strong>发病率</strong>也升高；④当地动物/媒介可患病；⑤原因可解释（环境/生活方式）。<br>3. 时间分布：短期波动（同源暴发）、季节性、周期性、长期趋势（secular trend）。<br>4. 移民流行病学：比较移民、原籍居民、移居地居民三组人群的疾病频率。移民<strong>患病率</strong>趋近移居地→环境因素为主；保持原籍水平→遗传因素为主。</p></div>
     <div class="kp-e"><b>易错点</b>出生队列分析用于区分"年龄效应"与"出生年代效应"，不是单纯按年龄分组。</div>
     <div class="kp-x"><b>考法示例</b>简答：地方性疾病的判断依据（5 条）；移民研究如何区分遗传与环境。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：年龄分布与出生队列分析"><img class="zoomable" loading="lazy" src="assets/ppt/ch2a_s134.jpg" data-src="assets/ppt/ch2a_s134.jpg" data-cap="年龄分布与出生队列分析" alt="年龄分布与出生队列分析"></button><figcaption><b>FIG. 01</b>年龄分布与出生队列分析</figcaption></figure><figure class="fig"><button type="button" aria-label="放大查看：三间分布的综合描述：移民研究判环境或遗传"><img class="zoomable" loading="lazy" src="assets/ppt/ch2a_s155.jpg" data-src="assets/ppt/ch2a_s155.jpg" data-cap="三间分布的综合描述：移民研究判环境或遗传" alt="三间分布的综合描述：移民研究判环境或遗传"></button><figcaption><b>FIG. 02</b>三间分布的综合描述：移民研究判环境或遗传</figcaption></figure></div>
@@ -1004,7 +1040,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>移民流行病学是「三间分布综合描述」里的一个独立概念：把移居某地的人、原来家乡的人、当地本地人三组放在一起比较。人搬了家，基因没变、环境变了，所以这是一个天然实验，用来判断这个病主要是环境造成的还是遗传造成的。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>移民流行病学＝比较移民、原籍居民、移居地居民三组人群的某病频率，利用人群迁移而基因相对固定、环境改变这一自然实验，判断疾病主要由环境因素还是遗传因素决定。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>移民流行病学（migrant epidemiology）：研究人群从一地迁移到另一地后，疾病频率发生的改变，用于区分环境因素与遗传因素的作用。<br>基本比较：① 移民人群；② 原籍人群（来源地）；③ 移居地人群（当地出生/长期居住者）。<br>原理：移民的基因背景相对稳定，而生活环境、饮食、行为方式发生改变，相当于一次"自然实验"。<br>用途：判断某病以环境因素为主还是遗传因素为主；评价环境暴露改变对疾病风险的影响；研究慢性病、肿瘤等。<br>注意：迁移时间、迁移年龄、移民代数、移居地居住时间都会影响结果；还需考虑选择偏倚（健康移民效应）与登记资料可比性。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>移民流行病学（migrant epidemiology）：研究人群从一地迁移到另一地后，疾病频率发生的改变，用于区分环境因素与遗传因素的作用。<br>基本比较：① 移民人群；② 原籍人群（来源地）；③ 移居地人群（当地出生/长期居住者）。<br>原理：移民的基因背景相对稳定，而生活环境、饮食、行为方式发生改变，相当于一次"自然实验"。<br>用途：判断某病以环境因素为主还是遗传因素为主；评价环境暴露改变对疾病风险的影响；研究慢性病、肿瘤等。<br>注意：迁移时间、迁移年龄、移民代数、移居地居住时间都会影响结果；还需考虑<strong>选择偏倚</strong>（健康移民效应）与登记资料可比性。</p></div>
     <div class="kp-e"><b>易错点</b>移民研究的关键是“三组比较”：移民 vs 原籍 vs 移居地；只比较移民与当地人会漏掉遗传背景的作用。</div>
     <div class="kp-x"><b>考法示例</b>简答：简述移民流行病学的基本原理和用途；给数据判断环境/遗传因素。</div>
     
@@ -1024,10 +1060,10 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>判断口诀看移民的发病率靠向谁：如果移民得病的水平变得跟「移居地」当地人差不多，说明换环境起了作用→环境因素为主；如果移民仍保持「原籍」老家的水平，说明基因改不了→遗传因素为主。老师原话，选择题照这句判。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>比较移民、原籍居民、移居地居民的疾病频率：移民发病率趋近移居地居民→环境因素为主；移民保持原籍水平→遗传因素为主。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>移民流行病学的研究原则与判断：<br>① 比较三组人群：移民、原籍居民、移居地居民的同一种疾病频率（发病率/死亡率）。<br>② 若移民的疾病频率逐渐接近移居地居民→环境因素为主（饮食、生活方式、职业暴露等）。<br>③ 若移民仍保持原籍居民的水平→遗传因素为主（基因背景决定）。<br>④ 若移民频率介于两者之间→环境与遗传共同作用，或环境改变程度/时间不足。<br>⑤ 剂量-时间关系：移居时间越长、移民代数越多，越接近移居地水平，支持环境作用。<br>⑥ 常见偏倚：健康移民效应（移民本身更健康）、登记不全、诊断标准差异、年龄结构不同（需标化）。<br>记忆：趋近移居地=环境；保持原籍=遗传；中间=共同作用。</p></div>
-    <div class="kp-e"><b>易错点</b>最容易错：把“移民发病率接近移居地”误判为遗传为主——正好相反，环境变了而基因没变，趋近当地说明环境主导。</div>
+    <div class="kp-plain"><b>白话解释</b><p>判断口诀看移民的<strong>发病率</strong>靠向谁：如果移民得病的水平变得跟「移居地」当地人差不多，说明换环境起了作用→环境因素为主；如果移民仍保持「原籍」老家的水平，说明基因改不了→遗传因素为主。老师原话，选择题照这句判。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>比较移民、原籍居民、移居地居民的疾病频率：移民<strong>发病率</strong>趋近移居地居民→环境因素为主；移民保持原籍水平→遗传因素为主。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>移民流行病学的研究原则与判断：<br>① 比较三组人群：移民、原籍居民、移居地居民的同一种疾病频率（<strong>发病率</strong>/<strong>死亡率</strong>）。<br>② 若移民的疾病频率逐渐接近移居地居民→环境因素为主（饮食、生活方式、职业暴露等）。<br>③ 若移民仍保持原籍居民的水平→遗传因素为主（基因背景决定）。<br>④ 若移民频率介于两者之间→环境与遗传共同作用，或环境改变程度/时间不足。<br>⑤ 剂量-时间关系：移居时间越长、移民代数越多，越接近移居地水平，支持环境作用。<br>⑥ 常见偏倚：健康移民效应（移民本身更健康）、登记不全、诊断标准差异、年龄结构不同（需标化）。<br>记忆：趋近移居地=环境；保持原籍=遗传；中间=共同作用。</p></div>
+    <div class="kp-e"><b>易错点</b>最容易错：把“移民<strong>发病率</strong>接近移居地”误判为遗传为主——正好相反，环境变了而基因没变，趋近当地说明环境主导。</div>
     <div class="kp-x"><b>考法示例</b>给一段移民研究数据，判断以环境为主还是遗传为主，并说明依据。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：疾病时间分布的四种常见曲线"><img class="zoomable" loading="lazy" src="assets/ppt/ch2a_s111.jpg" data-src="assets/ppt/ch2a_s111.jpg" data-cap="疾病时间分布的四种常见曲线" alt="疾病时间分布的四种常见曲线"></button><figcaption><b>FIG. 01</b>疾病时间分布的四种常见曲线</figcaption></figure></div>
   </div>
@@ -1103,10 +1139,10 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>看到两件事有关系（比如喝咖啡和胰腺癌），不能马上说咖啡致癌。要先排除偶然、测量错误和混杂因素（比如吸烟），再看原因是否发生在结果之前。表面关系有两种假象：虚假关联（研究/测量问题造成的假关联）和继发关联（共同原因导致的关联），都不是因果。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>观察到关联先排除偶然、偏倚（选择、信息、混杂），再看时间顺序；虚假关联、继发关联均非因果。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>暴露与关联的解释（单选、多选常考）：<br>① 暴露（exposure）：研究对象接触过某种待研究的因素（或具有某种特征/行为）。<br>② 关联（association）：两事件/变量之间的统计学联系，不等于因果。<br>补充概念：结局（outcome）是暴露后产生的各种结果（发病、死亡、残疾等）；效应（effect）是某因素使结局发生概率改变的程度，常用 RR、OR、AR 等效应指标衡量。<br>③ 误差与偏倚：随机误差（抽样误差，可增大样本量减小）与系统误差（偏倚：选择偏倚、信息偏倚、混杂偏倚）。<br>④ 虚假关联（spurious association）：表面有关联，实为假象（如抽样偏倚、测量错误造成）。<br>⑤ 继发关联（secondary association）：两因素本身无因果，因共同暴露于第三因素（混杂）而产生的关联。例如"喝咖啡→胰腺癌"，实为吸烟混杂。<br>⑥ 因果关联：排除偏倚与混杂后，时间顺序正确、符合 Hill 准则的关联。<br>判断流程：统计学关联→排除偶然→排除偏倚/混杂→时间顺序→Hill 准则→因果关联。</p></div>
-    <div class="kp-e"><b>易错点</b>继发关联的核心是"混杂因素"；虚假关联的核心是"研究设计/测量缺陷"。两者都不等于因果。</div>
+    <div class="kp-plain"><b>白话解释</b><p>看到两件事有关系（比如喝咖啡和胰腺癌），不能马上说咖啡致癌。要先排除偶然、测量错误和<strong>混杂</strong>因素（比如吸烟），再看原因是否发生在结果之前。表面关系有两种假象：虚假关联（研究/测量问题造成的假关联）和继发关联（共同原因导致的关联），都不是因果。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>观察到关联先排除偶然、偏倚（选择、信息、<strong>混杂</strong>），再看<strong>时间顺序</strong>；虚假关联、继发关联均非因果。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>暴露与关联的解释（单选、多选常考）：<br>① 暴露（exposure）：研究对象接触过某种待研究的因素（或具有某种特征/行为）。<br>② 关联（association）：两事件/变量之间的统计学联系，不等于因果。<br>补充概念：结局（outcome）是暴露后产生的各种结果（发病、死亡、残疾等）；效应（effect）是某因素使结局发生概率改变的程度，常用 <strong>RR</strong>、<strong>OR</strong>、AR 等效应指标衡量。<br>③ 误差与偏倚：随机误差（抽样误差，可增大样本量减小）与系统误差（偏倚：<strong>选择偏倚</strong>、<strong>信息偏倚</strong>、<strong>混杂偏倚</strong>）。<br>④ 虚假关联（spurious association）：表面有关联，实为假象（如抽样偏倚、测量错误造成）。<br>⑤ 继发关联（secondary association）：两因素本身无因果，因共同暴露于第三因素（<strong>混杂</strong>）而产生的关联。例如"喝咖啡→胰腺癌"，实为吸烟<strong>混杂</strong>。<br>⑥ 因果关联：排除偏倚与<strong>混杂</strong>后，<strong>时间顺序</strong>正确、符合 Hill 准则的关联。<br>判断流程：统计学关联→排除偶然→排除偏倚/<strong>混杂</strong>→<strong>时间顺序</strong>→Hill 准则→因果关联。</p></div>
+    <div class="kp-e"><b>易错点</b>继发关联的核心是"<strong>混杂</strong>因素"；虚假关联的核心是"研究设计/测量缺陷"。两者都不等于因果。</div>
     <div class="kp-x"><b>考法示例</b>简答：观察到某暴露与疾病有关联，如何判断是否为因果关联（步骤）。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：因果推断的步骤：提出假设、检验、排除偶然与偏倚"><img class="zoomable" loading="lazy" src="assets/ppt/ch2b_s109.jpg" data-src="assets/ppt/ch2b_s109.jpg" data-cap="因果推断的步骤：提出假设、检验、排除偶然与偏倚" alt="因果推断的步骤：提出假设、检验、排除偶然与偏倚"></button><figcaption><b>FIG. 01</b>因果推断的步骤：提出假设、检验、排除偶然与偏倚</figcaption></figure></div>
   </div>
@@ -1128,11 +1164,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>Mill 五法是找病因的侦探方法：求同（都有什么共同点）、求异（有没有该因素的区别）、同异并用、共变（剂量越大反应越强）、剩余（排除已知后剩下的）。Hill 九条是判断因果的检查清单，其中只有时间顺序（原因在前、结果在后）必须满足，其余八条是支持证据。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>Mill 五法：求同（共同因素）、求异（有无该因素）、同异并用（最常用）、共变（剂量反应）、剩余（排除已知后余因）。Hill 九条口诀："强度、时间、剂量、重复、特异、合理、连贯、实验、类比"——<b>只有时间顺序是必需条件</b>，其余是支持证据。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>一、Mill 五法（穆勒因果推论法则）：<br>① 求同法：不同场合均发病，共同因素是什么；<br>② 求异法：患病组与不患病组，有无某因素；<br>③ 同异并用法：兼用求同与求异（最常用、结论较可靠）；<br>④ 共变法：因素剂量变化时发病率随之变化（剂量-反应）；<br>⑤ 剩余法：排除已知因素后，剩余因素可能是原因。<br>二、Hill 九条准则（1965，判断因果关联）：<br>① 关联强度（RR/OR 越大越可能因果）；② 时间顺序（暴露在前、结局在后）——唯一必需条件；③ 关联特异性；④ 关联重复性（可重复）；⑤ 剂量-反应关系；⑥ 生物学合理性；⑦ 关联连贯性（与既有知识一致）；⑧ 实验证据；⑨ 相似性（类比）。<br>口诀："强、时、特、重、量、理、连、实、类"。<br>注意：Hill 准则是"支持证据"而非"判定标准"，除时间顺序外没有一条是必需的；满足越多因果可能性越大。<br>三、Mill 法则与研究设计的对应：求同法/求异法→现况研究、病例对照（找线索、筛因素）；同异并用法→病例对照（结论较可靠）；共变法→队列研究（剂量-反应）；剩余法→排除已知因素；实验/干预→验证因果。病因推断常走"描述→病例对照→队列→实验"逐级验证。</p></div>
-    <div class="kp-e"><b>易错点</b>最容易错："Hill 九条必须全部满足才能判定因果"——错，只有时间顺序是必需的。</div>
-    <div class="kp-x"><b>考法示例</b>多选：Hill 病因推断准则包括（九条中任意组合，注意"特异性"与"剂量反应"都在内）。</div>
+    <div class="kp-plain"><b>白话解释</b><p>Mill 五法是找病因的侦探方法：求同（都有什么共同点）、求异（有没有该因素的区别）、同异并用、共变（剂量越大反应越强）、剩余（排除已知后剩下的）。Hill 九条是判断因果的检查清单，其中只有<strong>时间顺序</strong>（原因在前、结果在后）必须满足，其余八条是支持证据。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>Mill 五法：求同（共同因素）、求异（有无该因素）、同异并用（最常用）、共变（<strong>剂量反应</strong>）、剩余（排除已知后余因）。Hill 九条口诀："强度、时间、剂量、重复、特异、合理、连贯、实验、类比"——<b>只有时间顺序是必需条件</b>，其余是支持证据。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>一、Mill 五法（穆勒因果推论法则）：<br>① 求同法：不同场合均发病，共同因素是什么；<br>② 求异法：患病组与不患病组，有无某因素；<br>③ 同异并用法：兼用求同与求异（最常用、结论较可靠）；<br>④ 共变法：因素剂量变化时<strong>发病率</strong>随之变化（剂量-反应）；<br>⑤ 剩余法：排除已知因素后，剩余因素可能是原因。<br>二、Hill 九条准则（1965，判断因果关联）：<br>① <strong>关联强度</strong>（<strong>RR</strong>/<strong>OR</strong> 越大越可能因果）；② <strong>时间顺序</strong>（暴露在前、结局在后）——唯一必需条件；③ 关联特异性；④ 关联重复性（可重复）；⑤ 剂量-反应关系；⑥ 生物学合理性；⑦ 关联连贯性（与既有知识一致）；⑧ 实验证据；⑨ 相似性（类比）。<br>口诀："强、时、特、重、量、理、连、实、类"。<br>注意：Hill 准则是"支持证据"而非"判定标准"，除<strong>时间顺序</strong>外没有一条是必需的；满足越多因果可能性越大。<br>三、Mill 法则与研究设计的对应：求同法/求异法→现况研究、病例对照（找线索、筛因素）；同异并用法→病例对照（结论较可靠）；共变法→队列研究（剂量-反应）；剩余法→排除已知因素；实验/干预→验证因果。病因推断常走"描述→病例对照→队列→实验"逐级验证。</p></div>
+    <div class="kp-e"><b>易错点</b>最容易错："Hill 九条必须全部满足才能判定因果"——错，只有<strong>时间顺序</strong>是必需的。</div>
+    <div class="kp-x"><b>考法示例</b>多选：Hill 病因推断准则包括（九条中任意组合，注意"特异性"与"<strong>剂量反应</strong>"都在内）。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：吸烟量与支气管肺癌死亡率：剂量反应关系"><img class="zoomable" loading="lazy" src="assets/ppt/ch2b_s096.jpg" data-src="assets/ppt/ch2b_s096.jpg" data-cap="吸烟量与支气管肺癌死亡率：剂量反应关系" alt="吸烟量与支气管肺癌死亡率：剂量反应关系"></button><figcaption><b>FIG. 01</b>吸烟量与支气管肺癌死亡率：剂量反应关系</figcaption></figure></div>
   </div>
 </details></div>
@@ -1210,7 +1246,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>七种描述性研究可以用「一个还是多个、有没有对照、看个体还是群体」来区分：病例报告是1例；病例系列是多例同病；个案研究深入追踪1人；历史资料分析用旧记录；随访研究跟踪一组人；生态学研究以群体为单位；现况研究看某个时点。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>病例报告＝1 例；病例系列＝多例同病（无对照）；个案研究＝深入追踪 1 例；历史资料分析＝用已有记录；随访研究＝对一组人长期追踪描述结局；生态学研究＝群体水平。共同点：只描述、不设对照。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>描述性研究七种类型（给情境判断）：<br>① 病例报告（case report）：对 1 例（或极少数）罕见/特殊病例的详细报告，无对照组，只作线索。如"某药致罕见不良反应 1 例"。<br>② 病例系列（case series）：对一组（多例）同种疾病病人的临床特征、治疗与转归进行描述，无对照。如"某医院 30 例重症手足口病分析"。<br>③ 个案研究（case study）：对单个对象（个人、家庭、机构）进行深入、系统的追踪研究，强调"深入"而非数量。<br>④ 历史资料分析（historical data analysis）：利用已有的登记、病历、统计报表等历史资料，描述疾病分布或趋势。<br>⑤ 随访研究（follow-up study / 纵向描述）：对一组人进行长期追踪，描述其结局的发生情况（描述性队列，只描述不分析）。<br>⑥ 生态学研究（ecological study）：以群体（国家、城市、学校、班级）为单位，描述群体暴露与疾病频率的关系，只描述群体、不做个体推断。<br>⑦ 现况研究（cross-sectional survey）：在某一时点或短时间内，调查特定人群中暴露与疾病的分布，可计算患病率。<br>共同点：只描述分布、不设（或未设）专门对照组、一般不能直接推断因果。<br>判断口诀：1 例→病例报告；多例同病无对照→病例系列；深入追踪一个对象→个案研究；用旧记录→历史资料；追踪一组人→随访研究；群体为单位→生态学；某时点查患病→现况。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>描述性研究七种类型（给情境判断）：<br>① 病例报告（case report）：对 1 例（或极少数）罕见/特殊病例的详细报告，无对照组，只作线索。如"某药致罕见不良反应 1 例"。<br>② 病例系列（case series）：对一组（多例）同种疾病病人的临床特征、治疗与转归进行描述，无对照。如"某医院 30 例重症手足口病分析"。<br>③ 个案研究（case study）：对单个对象（个人、家庭、机构）进行深入、系统的追踪研究，强调"深入"而非数量。<br>④ 历史资料分析（historical data analysis）：利用已有的登记、病历、统计报表等历史资料，描述疾病分布或趋势。<br>⑤ 随访研究（follow-up study / 纵向描述）：对一组人进行长期追踪，描述其结局的发生情况（描述性队列，只描述不分析）。<br>⑥ 生态学研究（ecological study）：以群体（国家、城市、学校、班级）为单位，描述群体暴露与疾病频率的关系，只描述群体、不做个体推断。<br>⑦ 现况研究（cross-sectional survey）：在某一时点或短时间内，调查特定人群中暴露与疾病的分布，可计算<strong>患病率</strong>。<br>共同点：只描述分布、不设（或未设）专门对照组、一般不能直接推断因果。<br>判断口诀：1 例→病例报告；多例同病无对照→病例系列；深入追踪一个对象→个案研究；用旧记录→历史资料；追踪一组人→随访研究；群体为单位→生态学；某时点查患病→现况。</p></div>
     <div class="kp-e"><b>易错点</b>病例报告=1 例；病例系列=多例；个案研究强调「深入」而不是「数量」；生态学研究的单位是「群体」不是个体。</div>
     <div class="kp-x"><b>考法示例</b>情景题：某县报告 1 例人感染 H7N9 → 病例报告；某校同班 12 人发热腹泻 → 病例系列（若无对照）/暴发调查；用十年肿瘤登记资料看趋势 → 历史资料分析。</div>
     
@@ -1230,8 +1266,8 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>现况研究像在某个时间点给一群人拍健康快照，查当时谁有病、谁有暴露，但没法知道是先有暴露还是先有病。查全部人叫普查（准但贵），只抽一部分代表总体叫抽样调查。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>某时点特定人群中疾病与暴露的分布，不能确定因果。普查（查全、成本高）、抽样调查（以样本估计总体）。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究（prevalence survey），又称横断面研究（cross-sectional study）或患病率研究：在某一时点或短时间内，调查特定人群中疾病与暴露因素的分布及其相互关系。<br>特征：① 观察性（不干预）；② 时点性（查现患，不查发病）；③ 无对照（可有自然人群作参照）；④ 只能提出线索，不能确定因果（暴露与结局同时测定，难分先后）。<br>类型：<br>① 普查（census）：对特定范围全部人口调查。目的：早发现、早诊断、早治疗；了解患病率；建立生理参考值。优点：查全、无抽样误差；缺点：成本高、工作量大、普查率低易漏查。<br>② 抽样调查（sampling survey）：从总体中随机抽取有代表性样本，以样本估计总体。优点：省时省钱、效率高；缺点：有抽样误差，需正确抽样。<br>应用条件：疾病患病率较高、有简便可靠的检测方法、有足够人力物力。</p></div>
-    <div class="kp-e"><b>易错点</b>现况研究"不能计算发病率"是简答高频错误点；普查"没有抽样误差"但可能有"调查偏倚"。</div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究（prevalence survey），又称横断面研究（cross-sectional study）或<strong>患病率</strong>研究：在某一时点或短时间内，调查特定人群中疾病与暴露因素的分布及其相互关系。<br>特征：① 观察性（不干预）；② 时点性（查现患，不查发病）；③ 无对照（可有自然人群作参照）；④ 只能提出线索，不能确定因果（暴露与结局同时测定，难分先后）。<br>类型：<br>① 普查（census）：对特定范围全部人口调查。目的：早发现、早诊断、早治疗；了解<strong>患病率</strong>；建立生理参考值。优点：查全、无抽样误差；缺点：成本高、工作量大、普查率低易漏查。<br>② 抽样调查（sampling survey）：从总体中随机抽取有代表性样本，以样本估计总体。优点：省时省钱、效率高；缺点：有抽样误差，需正确抽样。<br>应用条件：疾病<strong>患病率</strong>较高、有简便可靠的检测方法、有足够人力物力。</p></div>
+    <div class="kp-e"><b>易错点</b>现况研究"不能计算<strong>发病率</strong>"是简答高频错误点；普查"没有抽样误差"但可能有"调查偏倚"。</div>
     <div class="kp-x"><b>考法示例</b>名解：现况研究；简答：普查与抽样调查的优缺点。</div>
     
   </div>
@@ -1251,7 +1287,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>抽样调查要保证样本能代表总体，常用五种抽样：单纯随机（抽签）、系统（每隔固定人数抽一个）、分层（先按特征分组再随机，误差最小）、整群（整群抽，方便但误差大）、多阶段（分几轮抽）。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>单纯随机、系统（等距）、分层（按特征分层再随机，误差最小）、整群（整群抽取，易实施误差大）、多阶段抽样。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>五种概率抽样方法（给场景选方法）：<br>① 单纯随机抽样（simple random sampling）：对总体编号，用随机数字表/软件抽取。最基础，适用于总体不大。<br>② 系统抽样（机械抽样，systematic sampling）：按一定间隔（抽样间隔=总体/样本）抽取。简便，但总体存在周期性时易偏。<br>③ 分层抽样（stratified sampling）：按重要特征（年龄、性别、地区）先分层，再各层随机抽样。抽样误差最小、可各层分析，最常用。<br>④ 整群抽样（cluster sampling）：以"群"（班级、村、社区）为单位随机抽取，群内全部调查。易组织、成本低，但抽样误差较大（群内相似）。<br>⑤ 多阶段抽样（multistage sampling）：先抽大单位，再从中抽小单位，分阶段完成。大规模调查常用。<br>样本量估算依据：预期患病率 p、允许误差 d、置信水平（α）、抽样方法（设计效应）。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>五种概率抽样方法（给场景选方法）：<br>① 单纯随机抽样（simple random sampling）：对总体编号，用随机数字表/软件抽取。最基础，适用于总体不大。<br>② 系统抽样（机械抽样，systematic sampling）：按一定间隔（抽样间隔=总体/样本）抽取。简便，但总体存在周期性时易偏。<br>③ 分层抽样（stratified sampling）：按重要特征（年龄、性别、地区）先分层，再各层随机抽样。抽样误差最小、可各层分析，最常用。<br>④ 整群抽样（cluster sampling）：以"群"（班级、村、社区）为单位随机抽取，群内全部调查。易组织、成本低，但抽样误差较大（群内相似）。<br>⑤ 多阶段抽样（multistage sampling）：先抽大单位，再从中抽小单位，分阶段完成。大规模调查常用。<br>样本量估算依据：预期<strong>患病率</strong> p、允许误差 d、置信水平（α）、抽样方法（设计效应）。</p></div>
     <div class="kp-e"><b>易错点</b>分层抽样误差最小；整群抽样误差最大但最易实施；系统抽样怕"周期性"。</div>
     <div class="kp-x"><b>考法示例</b>某市先抽 10 个区、每区抽 2 个街道、每街道抽 100 户→多阶段抽样。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：系统抽样：从 1200 户中抽出 12 户"><img class="zoomable" loading="lazy" src="assets/ppt/ch3_s052.jpg" data-src="assets/ppt/ch3_s052.jpg" data-cap="系统抽样：从 1200 户中抽出 12 户" alt="系统抽样：从 1200 户中抽出 12 户"></button><figcaption><b>FIG. 01</b>系统抽样：从 1200 户中抽出 12 户</figcaption></figure><figure class="fig"><button type="button" aria-label="放大查看：分层抽样：层内同质、层间异质"><img class="zoomable" loading="lazy" src="assets/ppt/ch3_s057.jpg" data-src="assets/ppt/ch3_s057.jpg" data-cap="分层抽样：层内同质、层间异质" alt="分层抽样：层内同质、层间异质"></button><figcaption><b>FIG. 02</b>分层抽样：层内同质、层间异质</figcaption></figure></div>
@@ -1274,10 +1310,10 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>现况研究能描述分布、找病因线索、发现高危人群、评价干预效果。要注意无应答、选择性、测量等偏倚；优点是容易做、能同时查多种因素，缺点是只能查患病不能算发病率、难确定因果。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>用途：描述分布、提供病因线索、查高危人群、评价干预、早发现病人。偏倚：无应答、选择性、测量。优点易实施；缺点难定因果、查不到发病率。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究的用途（5 条）：<br>① 描述疾病或健康状态在人群中的分布；<br>② 提供病因线索（发现暴露与疾病的关联）；<br>③ 发现高危人群，为干预提供对象；<br>④ 评价防治措施效果（干预前后比较、生态学比较）；<br>⑤ 早期发现病人（普查/筛查）。<br>常见偏倚：<br>① 选择性偏倚：无应答偏倚（应答者与未应答者特征不同）、幸存者偏倚、志愿者偏倚；<br>② 信息偏倚：调查对象回忆/报告不准、调查员诱导、测量/仪器误差、调查环境干扰；<br>③ 混杂偏倚：年龄、性别等外部因素与暴露、疾病均相关。<br>控制：随机抽样、提高应答率（≥80%）、统一培训与标准化、预调查、双人核查、分层/多因素分析。</p></div>
-    <div class="kp-e"><b>易错点</b>现况研究"不能判断因果"的根本原因：暴露与结局同时测量，无法确定时间顺序。</div>
+    <div class="kp-plain"><b>白话解释</b><p>现况研究能描述分布、找病因线索、发现高危人群、评价干预效果。要注意无应答、选择性、测量等偏倚；优点是容易做、能同时查多种因素，缺点是只能查患病不能算<strong>发病率</strong>、难确定因果。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>用途：描述分布、提供病因线索、查高危人群、评价干预、早发现病人。偏倚：无应答、选择性、测量。优点易实施；缺点难定因果、查不到<strong>发病率</strong>。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究的用途（5 条）：<br>① 描述疾病或健康状态在人群中的分布；<br>② 提供病因线索（发现暴露与疾病的关联）；<br>③ 发现高危人群，为干预提供对象；<br>④ 评价防治措施效果（干预前后比较、生态学比较）；<br>⑤ 早期发现病人（普查/筛查）。<br>常见偏倚：<br>① 选择性偏倚：无应答偏倚（应答者与未应答者特征不同）、幸存者偏倚、志愿者偏倚；<br>② <strong>信息偏倚</strong>：调查对象回忆/报告不准、调查员诱导、测量/仪器误差、调查环境干扰；<br>③ <strong>混杂偏倚</strong>：年龄、性别等外部因素与暴露、疾病均相关。<br>控制：随机抽样、提高应答率（≥<strong>80%</strong>）、统一培训与标准化、预调查、双人核查、分层/多因素分析。</p></div>
+    <div class="kp-e"><b>易错点</b>现况研究"不能判断因果"的根本原因：暴露与结局同时测量，无法确定<strong>时间顺序</strong>。</div>
     <div class="kp-x"><b>考法示例</b>简答：现况研究常见偏倚及控制方法。</div>
     
   </div>
@@ -1296,9 +1332,9 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>做现况研究像做一次大型调查：定目的→定对象和抽样框→设计调查表→预调查→培训调查员→现场调查→整理分析。应答率一般要≥80%，太低要分析没应答的人。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>步骤：明确目的→划定对象与抽样框→设计调查表→预调查→现场调查（统一培训、质量控制）→整理分析。应答率低会产生无应答偏倚，一般要求≥80%。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究设计与实施步骤：<br>① 明确研究目的（描述分布？找线索？查高危？）；<br>② 确定研究对象与抽样框（目标人群→抽样人群→实际调查人群）；<br>③ 设计调查表（问题明确、封闭为主、逻辑跳转、预调查修订）；<br>④ 确定样本量（按患病率与允许误差估算，考虑失访/无应答）；<br>⑤ 现场调查：统一培训调查员、统一标准、质量控制（复查 5%~10%）；<br>⑥ 资料整理与分析：应答率、分布描述、关联分析。<br>应答率要求：一般≥80%（低于则结果代表性差，需分析无应答者特征）。调查表信度/效度：重测信度、Cronbach's α、内容/结构效度。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>做现况研究像做一次大型调查：定目的→定对象和抽样框→设计调查表→预调查→培训调查员→现场调查→整理分析。应答率一般要≥<strong>80%</strong>，太低要分析没应答的人。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>步骤：明确目的→划定对象与抽样框→设计调查表→预调查→现场调查（统一培训、质量控制）→整理分析。应答率低会产生无应答偏倚，一般要求≥<strong>80%</strong>。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究设计与实施步骤：<br>① 明确研究目的（描述分布？找线索？查高危？）；<br>② 确定研究对象与抽样框（目标人群→抽样人群→实际调查人群）；<br>③ 设计调查表（问题明确、封闭为主、逻辑跳转、预调查修订）；<br>④ 确定样本量（按<strong>患病率</strong>与允许误差估算，考虑失访/无应答）；<br>⑤ 现场调查：统一培训调查员、统一标准、质量控制（复查 <strong>5%</strong>~<strong>10%</strong>）；<br>⑥ 资料整理与分析：应答率、分布描述、关联分析。<br>应答率要求：一般≥<strong>80%</strong>（低于则结果代表性差，需分析无应答者特征）。调查表信度/效度：重测信度、Cronbach's α、内容/结构效度。</p></div>
     <div class="kp-e"><b>易错点</b>抽样框（sampling frame）是"抽样时实际可用的名单"，与目标人群不是一回事。</div>
     <div class="kp-x"><b>考法示例</b>简答：现况研究的设计与实施步骤。</div>
     
@@ -1321,10 +1357,10 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>现况研究优点：样本大、有代表性、能同时查多种因素、成本较低；缺点：只能得到现患率而不是发病率、暴露和结局同时测量难定因果、不适合罕见病、容易有信息偏倚。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>优点：样本大、结果有代表性、可同时查多种因素、可摸清本底、成本低。缺点：只能查现患不能查发病、难定因果（先有暴露还是先有结局说不清）、不能查罕见病、易有信息偏倚。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究优点（4 条）：<br>① 样本量大、结果有代表性（抽样调查）；<br>② 可同时调查多种疾病与多种暴露因素；<br>③ 可摸清疾病本底、提供病因线索、发现高危人群；<br>④ 研究周期短、成本低、易于实施。<br>缺点（4 条）：<br>① 只能获取现患资料，不能计算发病率；<br>② 难以确定暴露与结局的时间顺序，因果论证能力弱；<br>③ 不适合研究罕见病（样本需极大）；<br>④ 易产生信息偏倚（回忆、报告）与无应答偏倚。<br>与队列研究比较：现况快而浅，队列慢而深。</p></div>
-    <div class="kp-e"><b>易错点</b>缺点是"不能计算发病率"，不是"不能计算患病率"；罕见病不适合是"样本量"问题。</div>
+    <div class="kp-plain"><b>白话解释</b><p>现况研究优点：样本大、有代表性、能同时查多种因素、成本较低；缺点：只能得到现患率而不是<strong>发病率</strong>、暴露和结局同时测量难定因果、不适合罕见病、容易有<strong>信息偏倚</strong>。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>优点：样本大、结果有代表性、可同时查多种因素、可摸清本底、成本低。缺点：只能查现患不能查发病、难定因果（先有暴露还是先有结局说不清）、不能查罕见病、易有<strong>信息偏倚</strong>。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究优点（4 条）：<br>① 样本量大、结果有代表性（抽样调查）；<br>② 可同时调查多种疾病与多种暴露因素；<br>③ 可摸清疾病本底、提供病因线索、发现高危人群；<br>④ 研究周期短、成本低、易于实施。<br>缺点（4 条）：<br>① 只能获取现患资料，不能计算<strong>发病率</strong>；<br>② 难以确定暴露与结局的<strong>时间顺序</strong>，因果论证能力弱；<br>③ 不适合研究罕见病（样本需极大）；<br>④ 易产生<strong>信息偏倚</strong>（回忆、报告）与无应答偏倚。<br>与队列研究比较：现况快而浅，队列慢而深。</p></div>
+    <div class="kp-e"><b>易错点</b>缺点是"不能计算<strong>发病率</strong>"，不是"不能计算<strong>患病率</strong>"；罕见病不适合是"样本量"问题。</div>
     <div class="kp-x"><b>考法示例</b>简答：现况研究的优缺点。</div>
     
   </div>
@@ -1340,11 +1376,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>常见偏倚有三类：选择偏倚（挑人或无应答/幸存者造成，如只调查活着的人）、信息偏倚（问卷/测量不准）、混杂偏倚（第三个因素干扰）。设计阶段用限制、匹配、随机化控制；分析阶段用标准化、分层、多因素分析。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>选择偏倚：选择性偏倚、无应答偏倚、幸存者偏倚；信息偏倚：调查对象、调查人员、测量、调查环境引起；混杂偏倚。控制：设计阶段限制、匹配、随机化；分析阶段标准化、分层分析、多因素分析。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究常见偏倚与控制：<br>① 选择偏倚：选择性偏倚（抽样框不全、任意选择）、无应答偏倚（应答率低，且无应答者特征与应答者不同）、幸存者偏倚（只调查存活者）。<br>② 信息偏倚：调查对象引起的报告偏倚（回忆不准、隐瞒）、调查人员引起的偏倚（诱导性提问）、测量偏倚（仪器未校准）、调查环境引起的偏倚。<br>③ 混杂偏倚：外部因素同时与暴露和结局相关。<br>控制：设计阶段——限制（限定研究对象条件）、匹配、随机化；资料分析阶段——标准化、分层分析、多因素分析。提高应答率、统一培训调查员、预调查、双人核查。</p></div>
-    <div class="kp-e"><b>易错点</b>无应答偏倚属选择偏倚；提高应答率是控制关键。</div>
-    <div class="kp-x"><b>考法示例</b>选择题常问“下列属于选择偏倚的是”→无应答/幸存者；简答：现况研究偏倚及控制。</div>
+    <div class="kp-plain"><b>白话解释</b><p>常见偏倚有三类：<strong>选择偏倚</strong>（挑人或无应答/幸存者造成，如只调查活着的人）、<strong>信息偏倚</strong>（问卷/测量不准）、<strong>混杂偏倚</strong>（第三个因素干扰）。设计阶段用限制、匹配、<strong>随机化</strong>控制；分析阶段用标准化、分层、多因素分析。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>选择偏倚</strong>：选择性偏倚、无应答偏倚、幸存者偏倚；<strong>信息偏倚</strong>：调查对象、调查人员、测量、调查环境引起；<strong>混杂偏倚</strong>。控制：设计阶段限制、匹配、<strong>随机化</strong>；分析阶段标准化、分层分析、多因素分析。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>现况研究常见偏倚与控制：<br>① <strong>选择偏倚</strong>：选择性偏倚（抽样框不全、任意选择）、无应答偏倚（应答率低，且无应答者特征与应答者不同）、幸存者偏倚（只调查存活者）。<br>② <strong>信息偏倚</strong>：调查对象引起的报告偏倚（回忆不准、隐瞒）、调查人员引起的偏倚（诱导性提问）、测量偏倚（仪器未校准）、调查环境引起的偏倚。<br>③ <strong>混杂偏倚</strong>：外部因素同时与暴露和结局相关。<br>控制：设计阶段——限制（限定研究对象条件）、匹配、<strong>随机化</strong>；资料分析阶段——标准化、分层分析、多因素分析。提高应答率、统一培训调查员、预调查、双人核查。</p></div>
+    <div class="kp-e"><b>易错点</b>无应答偏倚属<strong>选择偏倚</strong>；提高应答率是控制关键。</div>
+    <div class="kp-x"><b>考法示例</b>选择题常问“下列属于<strong>选择偏倚</strong>的是”→无应答/幸存者；简答：现况研究偏倚及控制。</div>
     
   </div>
 </details>
@@ -1361,9 +1397,9 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>生态学研究看的是「群体」而不是「个人」，比如比较各省人均饮酒量和肝癌死亡率有没有关系。它的陷阱叫生态学谬误：群体层面有关联，不代表个体也一定有关联。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>生态学研究看的是「群体」而不是「个人」，比如比较各省人均饮酒量和肝癌<strong>死亡率</strong>有没有关系。它的陷阱叫生态学谬误：群体层面有关联，不代表个体也一定有关联。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>以群体为观察单位，比较群体暴露与疾病频率，不能推断个体关联；生态学谬误＝群体结论误推个体。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>生态学研究（ecological study）：以群体（国家、城市、学校、车间）为观察和分析单位，研究人群暴露因素与疾病频率之间的关系。<br>特点：① 观察单位是"群体"而非个体；② 通常利用现成资料（政府统计、监测数据）；③ 只能提供生态学相关，不能推断个体因果。<br>类型：<br>① 生态趋势研究（ecological trend study）：同一群体不同时间暴露与疾病频率的变化趋势（如烟草消费与肺癌死亡率随时间变化）；<br>② 生态比较研究（ecological comparison study）：不同群体间暴露率与疾病率的比较（如各国脂肪摄入与冠心病死亡率）。<br>优点：快速、便宜、适合大规模/宏观因素（政策、环境）；缺点：生态学谬误（ecological fallacy）——群体水平关联不能外推到个体；混杂难控制（如文化、经济）。<br>生态学谬误例子：某省人均啤酒消费高、冠心病死亡率低，不能推出"喝啤酒保护心脏"（个体水平可能有吸烟混杂）。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>生态学研究（ecological study）：以群体（国家、城市、学校、车间）为观察和分析单位，研究人群暴露因素与疾病频率之间的关系。<br>特点：① 观察单位是"群体"而非个体；② 通常利用现成资料（政府统计、监测数据）；③ 只能提供生态学相关，不能推断个体因果。<br>类型：<br>① 生态趋势研究（ecological trend study）：同一群体不同时间暴露与疾病频率的变化趋势（如烟草消费与肺癌<strong>死亡率</strong>随时间变化）；<br>② 生态比较研究（ecological comparison study）：不同群体间暴露率与疾病率的比较（如各国脂肪摄入与冠心病<strong>死亡率</strong>）。<br>优点：快速、便宜、适合大规模/宏观因素（政策、环境）；缺点：生态学谬误（ecological fallacy）——群体水平关联不能外推到个体；<strong>混杂</strong>难控制（如文化、经济）。<br>生态学谬误例子：某省人均啤酒消费高、冠心病<strong>死亡率</strong>低，不能推出"喝啤酒保护心脏"（个体水平可能有吸烟<strong>混杂</strong>）。</p></div>
     <div class="kp-e"><b>易错点</b>生态学谬误是"群体→个体"的误推；与"横断面"混用的干扰项要辨别：生态学单位是群体。</div>
     <div class="kp-x"><b>考法示例</b>名解：生态学研究、生态学谬误；单选：生态学研究能否提供个体暴露与疾病的因果证据？→ 不能（群体水平关联不能直接外推到个体，可能产生生态学谬误）。</div>
     
@@ -1394,7 +1430,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
         </div>
       </div>
     </div>
-    <details class="drawer teacher"><summary><span class="d-ico">🎙</span><b>老师录音里划的重点</b><small>先听老师怎么说 —— 这一章该背什么、会怎么考（点开看）</small></summary><ul><li>队列研究概念：按暴露有无分组、随访观察结局；又称随访研究、前瞻性研究、发病率研究。</li><li>类型：前瞻性、历史性、双向性队列研究；原理、特征、用途要会背。</li><li>设计与实施：暴露定义、结局确定、随访、质量控制——了解即可。</li><li>资料分析重点：累积发病率（CI）、发病密度（ID，人时/人年）、标化发病/死亡比（SMR）。</li><li>五个关联指标：RR（相对危险度）、AR（归因危险度）、AR%（归因危险度百分比）、PAR（人群归因危险度）、PAR%（人群归因危险度百分比）——含义、计算、解释都要会，选择题会算。</li><li>偏倚：失访偏倚最关键；还有选择偏倚、信息偏倚、混杂。</li><li>优缺点：优点能明确因果时序、可计算发病率、可研究多种结局、偏倚少；缺点费时费钱、不适合罕见病、失访多。</li><li>老师强调：队列与病例对照的比较是高频简答题。</li></ul></details>
+    <details class="drawer teacher"><summary><span class="d-ico">🎙</span><b>老师录音里划的重点</b><small>先听老师怎么说 —— 这一章该背什么、会怎么考（点开看）</small></summary><ul><li>队列研究概念：按暴露有无分组、随访观察结局；又称随访研究、前瞻性研究、发病率研究。</li><li>类型：前瞻性、历史性、双向性队列研究；原理、特征、用途要会背。</li><li>设计与实施：暴露定义、结局确定、随访、质量控制——了解即可。</li><li>资料分析重点：累积发病率（CI）、发病密度（ID，人时/人年）、标化发病/死亡比（SMR）。</li><li>五个关联指标：RR（相对危险度）、AR（归因危险度）、AR%（归因危险度百分比）、PAR（人群归因危险度）、PAR%（人群归因危险度百分比）——含义、计算、解释都要会，选择题会算。</li><li>偏倚：失访偏倚最关键；还有选择偏倚、信息偏倚、混杂。</li><li>优缺点：优点能明确因果时序、可计算发病率、可研究多种结局、偏倚少；缺点费时费钱、不适合罕见病、失访多。</li><li>老师强调：队列与病例对照的比较是高频简答题。</li><li>五个指标必须连解释一起背：RR=暴露组风险是非暴露组的几倍；AR=暴露组多出来的绝对风险；AR%=暴露者中归因于该暴露的发病占其全部发病的比例；PAR=全人群比非暴露组多出的风险；PAR%=全人群发病中归因于该暴露的比例。</li><li>发病密度=新发病例数÷观察人年；题目给不同随访年限时，先算人年再算 ID。</li><li>老师原话：RR 只说明关联强度，AR 才有公共卫生意义，两个要一起看。</li></ul></details>
     <details class="drawer outline-panel"><summary><span class="d-ico">📋</span><b>本章大纲条目</b><small>8 个考点 · 按老师 16 张大纲图逐条列，点开可跳转</small></summary><ol class="outline-list"><li><a href="#kp-4.1"><span class="code">4.1</span>队列研究是什么？由因推果，按时间分哪几种</a><span class="badge must">必背</span></li><li><a href="#kp-4.2"><span class="code">4.2</span>前瞻性、历史性、双向性队列研究有什么区别</a><span class="badge must">必背</span></li><li><a href="#kp-4.3"><span class="code">4.3</span>队列研究怎么选人、怎么对照组、怎么随访</a><span class="badge often">常考</span></li><li><a href="#kp-4.4"><span class="code">4.4</span>队列研究怎么设计？失访率多少要警惕</a><span class="badge must">必背</span></li><li><a href="#kp-4.6"><span class="code">4.6</span>队列研究的率怎么算？累积发病率、发病密度、标化死亡比</a><span class="badge must">必背</span></li><li><a href="#kp-4.7"><span class="code">4.7</span>队列研究的关联指标：RR、AR、AR%、PAR、PAR%</a><span class="badge must">必背</span></li><li><a href="#kp-4.8"><span class="code">4.8</span>队列研究的偏倚与优缺点：为什么最怕失访偏倚</a><span class="badge must">必背</span></li><li><a href="#kp-4.9"><span class="code">4.9</span>队列研究常见偏倚：选择偏倚、失访偏倚、信息偏倚、混杂</a><span class="badge must">必背</span></li></ol></details>
     <div class="block-title"><h3>核心考点</h3><span>点击展开详解（含白话解释）· 共 8 个</span>
       <div class="kp-tools"><button class="link-btn" data-act="expand">展开本章全部</button><button class="link-btn" data-act="collapse">收起</button></div>
@@ -1418,7 +1454,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>队列研究像跟踪一批人：先按是否暴露分组，然后随访看哪组发病多，是「由因推果」。按时间分前瞻性（现在分组往后看）、历史性（用已有记录往回查）、双向性（两者结合）。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>按暴露分组、随访、比较结局发生率，由因推果。前瞻性（同步随访）、历史性（用已有记录）、双向性。用途：检验病因假设、评价预防效果、描述自然史。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究（cohort study）：将人群按是否暴露于某因素分为暴露组与非暴露组，随访观察两组疾病结局的发生率，比较差异以判断暴露与疾病的因果关系。<br>基本要素：队列（cohort）=有共同特征的一组人；暴露（exposure）=接触待研究因素或具备某种特征。<br>基本原理：由因推果（先有暴露、后看结局），属前瞻性观察研究。<br>特征：① 观察性（不人为干预）；② 由因推果；③ 设对照（内/外对照）；④ 能计算发病率。<br>类型：<br>① 前瞻性队列（prospective cohort）：现在分组，随访到未来；<br>② 历史性队列（historical/retrospective cohort）：暴露与结局均已发生，利用历史记录分组回溯；<br>③ 双向性队列（ambispective）：历史回顾+前瞻随访。<br>因果论证强度：前瞻性＞双向性＞历史性。<br>用途：检验病因假设、评价预防措施效果、研究疾病自然史、评价暴露-反应关系。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究（cohort study）：将人群按是否暴露于某因素分为暴露组与非暴露组，随访观察两组疾病结局的发生率，比较差异以判断暴露与疾病的因果关系。<br>基本要素：队列（cohort）=有共同特征的一组人；暴露（exposure）=接触待研究因素或具备某种特征。<br>基本原理：由因推果（先有暴露、后看结局），属前瞻性观察研究。<br>特征：① 观察性（不人为干预）；② 由因推果；③ 设对照（内/外对照）；④ 能计算<strong>发病率</strong>。<br>类型：<br>① 前瞻性队列（prospective cohort）：现在分组，随访到未来；<br>② 历史性队列（historical/retrospective cohort）：暴露与结局均已发生，利用历史记录分组回溯；<br>③ 双向性队列（ambispective）：历史回顾+前瞻随访。<br>因果论证强度：前瞻性＞双向性＞历史性。<br>用途：检验病因假设、评价预防措施效果、研究疾病自然史、评价暴露-反应关系。</p></div>
     <div class="kp-e"><b>易错点</b>队列研究不是"回顾性研究"：历史性队列虽用回顾资料，但设计逻辑仍是"由因推果"，与病例对照的"由果推因"相反。</div>
     <div class="kp-x"><b>考法示例</b>名解：队列研究；简答：队列研究的基本原理与类型。</div>
     
@@ -1441,8 +1477,8 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>前瞻性队列是往前看，现在分组将来随访；历史性队列是往回翻，暴露和结局都已经发生；双向性是两者结合。因果论证强度：前瞻性＞双向性＞历史性。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>前瞻性＝现在分组、随访到将来；历史性＝暴露与结局都已发生，靠记录回溯；双向性＝历史＋前瞻。因果论证强度：前瞻＞双向＞历史。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>三种队列类型的区分与证据强度：<br>① 前瞻性队列：研究开始时暴露已确定、结局未发生，随访至结局出现。时间顺序明确、资料可靠，但耗时、费用高、易失访。<br>② 历史性队列：暴露和结局在研究开始前都已发生，研究者利用病历、职业记录、档案等分组并追溯结局。省时省钱，但资料质量受限于历史记录、偏倚多。<br>③ 双向性队列：先回顾历史暴露与结局，再继续前瞻随访至将来。<br>判断技巧：看"研究起点"与"结局时点"的关系——<br>- 结局未发生、需随访→前瞻性；<br>- 结局已发生、靠档案查→历史性；<br>- 两者兼有→双向性。<br>证据强度：前瞻性最强，历史性较弱（易有信息偏倚）。</p></div>
-    <div class="kp-e"><b>易错点</b>历史性队列仍属于"队列研究"（有暴露组与对照组、能算发病率），不要与"病例对照"混淆。</div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>三种队列类型的区分与证据强度：<br>① 前瞻性队列：研究开始时暴露已确定、结局未发生，随访至结局出现。<strong>时间顺序</strong>明确、资料可靠，但耗时、费用高、易失访。<br>② 历史性队列：暴露和结局在研究开始前都已发生，研究者利用病历、职业记录、档案等分组并追溯结局。省时省钱，但资料质量受限于历史记录、偏倚多。<br>③ 双向性队列：先回顾历史暴露与结局，再继续前瞻随访至将来。<br>判断技巧：看"研究起点"与"结局时点"的关系——<br>- 结局未发生、需随访→前瞻性；<br>- 结局已发生、靠档案查→历史性；<br>- 两者兼有→双向性。<br>证据强度：前瞻性最强，历史性较弱（易有<strong>信息偏倚</strong>）。</p></div>
+    <div class="kp-e"><b>易错点</b>历史性队列仍属于"队列研究"（有暴露组与对照组、能算<strong>发病率</strong>），不要与"病例对照"混淆。</div>
     <div class="kp-x"><b>考法示例</b>单选：利用 20 年前职工体检资料分析粉尘暴露与尘肺的关系属于（历史性队列研究）。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：队列研究的类型：前瞻性、历史性、双向性"><img class="zoomable" loading="lazy" src="assets/ppt/ch4_s010.jpg" data-src="assets/ppt/ch4_s010.jpg" data-cap="队列研究的类型：前瞻性、历史性、双向性" alt="队列研究的类型：前瞻性、历史性、双向性"></button><figcaption><b>FIG. 01</b>队列研究的类型：前瞻性、历史性、双向性</figcaption></figure></div>
   </div>
@@ -1461,9 +1497,9 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>做队列要解决「找谁、跟谁比、怎么跟」：暴露人群可选职业暴露、特殊暴露或一般人群；对照组可用内对照（同一人群里的未暴露者）、外对照或总人口对照。随访六要素：对象与方法、内容、终点、终止时间、间隔、随访者；失访率&gt;10%要分析。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>暴露人群：职业暴露、特殊暴露、一般人群。对照：内对照（同群体未暴露）、外对照、总人口对照。随访六要素：对象与方法、内容、观察终点、终止时间、间隔、随访者；失访率＞10% 要做失访分析。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究设计与实施（选人群、随访六要素）：<br>0. 研究现场选择：有足够的目标人群与病例、人口相对稳定、便于长期随访、当地组织协作良好。<br>1. 暴露人群选择：①职业暴露人群（暴露率高、易获取）；②特殊暴露人群（如核事故受照者）；③一般人群（暴露率低、样本需大）。<br>2. 对照人群：①内对照（同一人群中未暴露者，最可比，首选）；②外对照（另一人群的暴露者/非暴露者）；③总人口对照（用当地全人群率作参照，资料易得但可比性差）。<br>3. 确定结局（outcome）：明确、客观、可测量的疾病/死亡事件，统一诊断标准。<br>4. 样本量：取决于预期发病率、相对危险度、α、把握度（1−β）；暴露率越低、RR 越小，样本越大。<br>5. 随访六要素：随访对象与方法、随访内容、观察终点（结局）、观察终止时间、随访间隔、随访者。<br>6. 质量控制：统一培训、统一检测方法、同法同标准、失访率控制（&gt;10% 需做失访分析）。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>做队列要解决「找谁、跟谁比、怎么跟」：暴露人群可选职业暴露、特殊暴露或一般人群；对照组可用内对照（同一人群里的未暴露者）、外对照或总人口对照。随访六要素：对象与方法、内容、终点、终止时间、间隔、随访者；失访率&gt;<strong>10%</strong>要分析。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>暴露人群：职业暴露、特殊暴露、一般人群。对照：内对照（同群体未暴露）、外对照、总人口对照。随访六要素：对象与方法、内容、观察终点、终止时间、间隔、随访者；失访率＞<strong>10%</strong> 要做失访分析。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究设计与实施（选人群、随访六要素）：<br>0. 研究现场选择：有足够的目标人群与病例、人口相对稳定、便于长期随访、当地组织协作良好。<br>1. 暴露人群选择：①职业暴露人群（暴露率高、易获取）；②特殊暴露人群（如核事故受照者）；③一般人群（暴露率低、样本需大）。<br>2. 对照人群：①内对照（同一人群中未暴露者，最可比，首选）；②外对照（另一人群的暴露者/非暴露者）；③总人口对照（用当地全人群率作参照，资料易得但可比性差）。<br>3. 确定结局（outcome）：明确、客观、可测量的疾病/死亡事件，统一诊断标准。<br>4. 样本量：取决于预期<strong>发病率</strong>、<strong>相对危险度</strong>、α、把握度（1−β）；暴露率越低、<strong>RR</strong> 越小，样本越大。<br>5. 随访六要素：随访对象与方法、随访内容、观察终点（结局）、观察终止时间、随访间隔、随访者。<br>6. 质量控制：统一培训、统一检测方法、同法同标准、失访率控制（&gt;<strong>10%</strong> 需做失访分析）。</p></div>
     <div class="kp-e"><b>易错点</b>内对照最可比，是首选；总人口对照资料易得但易有"健康工人效应"等偏倚。</div>
     <div class="kp-x"><b>考法示例</b>简答：队列研究如何选择对照人群？各有何优缺点？</div>
     
@@ -1483,10 +1519,10 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>设计队列研究要选好暴露组和对照组、定好结局指标和样本量，随访时两组用同样的方法和标准。失访率超过10%结果可靠性会受影响。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>选暴露人群与对照（内对照、外对照、总人口对照）；确定结局与样本量；随访要同法同标准，失访率＞10% 影响结果。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究实施关键点（承接设计）：<br>① 明确研究因素（暴露）及其测量方法：定量/定性、分级（剂量-反应）。<br>② 确定结局：疾病发生、死亡、残疾等，必须有统一、客观、可核查的诊断标准。<br>③ 研究现场与研究人群：现场要有足够暴露人群、稳定、医疗条件好；人群要能代表目标人群。<br>④ 样本量：考虑暴露组与非暴露组发病率差异、α、β、失访率。<br>⑤ 资料收集与随访：基线资料（暴露、混杂因素）、定期随访、结局登记；失访率＞10% 会影响结果真实性，需比较失访者与未失访者特征。<br>⑥ 偏倚控制：选择偏倚（健康工人效应、志愿者偏倚）、失访偏倚、信息偏倚（暴露/结局测量）、混杂（设计阶段限制/匹配/随机化，分析阶段分层/多因素）。<br>优点：因果论证强、可算发病率、可研究罕见暴露；缺点：耗时费钱、不适合罕见病、易失访。</p></div>
-    <div class="kp-e"><b>易错点</b>失访率 10% 不是绝对红线，但超过后必须做失访分析并讨论对结果的影响。</div>
+    <div class="kp-plain"><b>白话解释</b><p>设计队列研究要选好暴露组和对照组、定好结局指标和样本量，随访时两组用同样的方法和标准。失访率超过<strong>10%</strong>结果可靠性会受影响。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>选暴露人群与对照（内对照、外对照、总人口对照）；确定结局与样本量；随访要同法同标准，失访率＞<strong>10%</strong> 影响结果。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究实施关键点（承接设计）：<br>① 明确研究因素（暴露）及其测量方法：定量/定性、分级（剂量-反应）。<br>② 确定结局：疾病发生、死亡、残疾等，必须有统一、客观、可核查的诊断标准。<br>③ 研究现场与研究人群：现场要有足够暴露人群、稳定、医疗条件好；人群要能代表目标人群。<br>④ 样本量：考虑暴露组与非暴露组<strong>发病率</strong>差异、α、β、失访率。<br>⑤ 资料收集与随访：基线资料（暴露、<strong>混杂</strong>因素）、定期随访、结局登记；失访率＞<strong>10%</strong> 会影响结果真实性，需比较失访者与未失访者特征。<br>⑥ 偏倚控制：<strong>选择偏倚</strong>（健康工人效应、志愿者偏倚）、<strong>失访偏倚</strong>、<strong>信息偏倚</strong>（暴露/结局测量）、<strong>混杂</strong>（设计阶段限制/匹配/<strong>随机化</strong>，分析阶段分层/多因素）。<br>优点：因果论证强、可算<strong>发病率</strong>、可研究罕见暴露；缺点：耗时费钱、不适合罕见病、易失访。</p></div>
+    <div class="kp-e"><b>易错点</b>失访率 <strong>10%</strong> 不是绝对红线，但超过后必须做失访分析并讨论对结果的影响。</div>
     <div class="kp-x"><b>考法示例</b>简答：队列研究常见偏倚及控制。</div>
     
   </div>
@@ -1504,11 +1540,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>累积发病率：一段时间内新发病例÷开始时人数，适合观察期短、人数稳定；发病密度：新发病例÷人年，适合人数在变化、随访时间不齐；SMR：实际死亡数÷预期死亡数。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>累积发病率＝新发病例÷观察开始时人口（分母固定）；发病密度＝新发病例÷人年（分母变动）；标化比 SMR＝实际死亡÷预期死亡。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究率的计算（计算题常考）：<br>① 累积发病率（cumulative incidence，CI）＝观察期内新发病例数÷观察开始时人口数。分母固定（开始时无病、有风险者），适用于人口稳定、观察期短、失访少。<br>② 发病密度（incidence density，ID）＝新发病例数÷人时（person-time）。分母是"人年/人月"，因人因时变动（失访、死亡、迁出），适用于长随访、人口变动大。<br>   人年计算：每人随访年数相加；如 100 人随访 2 年=200 人年。<br>③ 标化发病/死亡比（SMR）＝实际观察死亡数÷预期死亡数×100（或×1）。预期死亡数按标准人群年龄别死亡率计算；SMR＞1 表示高于标准人群。<br>④ 暴露组与非暴露组分别计算 CI 或 ID，再比较。<br>注意：累积发病率只能用于"封闭队列"；动态队列用发病密度。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p><strong>累积发病率</strong>：一段时间内新发病例÷开始时人数，适合观察期短、人数稳定；<strong>发病密度</strong>：新发病例÷人年，适合人数在变化、随访时间不齐；SMR：实际死亡数÷预期死亡数。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>累积发病率</strong>＝新发病例÷观察开始时人口（分母固定）；<strong>发病密度</strong>＝新发病例÷人年（分母变动）；标化比 SMR＝实际死亡÷预期死亡。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究率的计算（计算题常考）：<br>① <strong>累积发病率</strong>（cumulative incidence，CI）＝观察期内新发病例数÷观察开始时人口数。分母固定（开始时无病、有风险者），适用于人口稳定、观察期短、失访少。<br>② <strong>发病密度</strong>（incidence density，ID）＝新发病例数÷人时（person-time）。分母是"人年/人月"，因人因时变动（失访、死亡、迁出），适用于长随访、人口变动大。<br>   人年计算：每人随访年数相加；如 100 人随访 2 年=200 人年。<br>③ 标化发病/死亡比（SMR）＝实际观察死亡数÷预期死亡数×100（或×1）。预期死亡数按标准人群年龄别<strong>死亡率</strong>计算；SMR＞1 表示高于标准人群。<br>④ 暴露组与非暴露组分别计算 CI 或 ID，再比较。<br>注意：<strong>累积发病率</strong>只能用于"封闭队列"；动态队列用<strong>发病密度</strong>。</p></div>
     <div class="kp-e"><b>易错点</b>人年不是"人数×年数"的简单粗算，要扣除失访/死亡后的实际随访时间；SMR 是"比"不是"率"。</div>
-    <div class="kp-x"><b>考法示例</b>计算：某队列 1000 人随访 5 年，共 4800 人年，新发 48 例，发病密度=48/4800=10/1000 人年。</div>
+    <div class="kp-x"><b>考法示例</b>计算：某队列 1000 人随访 5 年，共 4800 人年，新发 48 例，<strong>发病密度</strong>=48/4800=10/1000 人年。</div>
     
   </div>
 </details>
@@ -1526,11 +1562,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>五个指标记法：RR（相对危险度）＝暴露组发病率÷非暴露组，看危险是几倍；AR（归因危险度）＝两组发病率之差，看多出来的绝对风险；AR%＝AR÷暴露组率；PAR＝全人群率−非暴露组率；PAR%＝PAR÷全人群率。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>RR＝暴露组发病率÷非暴露组（＞1 危险因素）；AR＝Ie−I0（暴露者超额危险）；AR%＝（RR−1）÷RR×100%；PAR＝It−I0；PAR%＝（It−I0）÷It。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>关联强度与效应估计（计算必考，务必分清）：<br>设暴露组发病率 Ie，非暴露组发病率 I0，全人群发病率 It。<br>① 相对危险度 RR＝Ie／I0：暴露组发病是非暴露组的多少倍。RR=1 无关联；＞1 正关联（危险因素）；＜1 负关联（保护因素）。<br>② 归因危险度 AR（特异危险度）＝Ie−I0：暴露者中完全由暴露引起的超额发病率（绝对效应）。<br>③ 归因危险度百分比 AR%（病因分值 EF）＝(Ie−I0)/Ie×100%＝(RR−1)/RR×100%：暴露者中归因于暴露的发病比例。<br>④ 人群归因危险度 PAR＝It−I0：全人群中由该暴露引起的超额发病率。<br>⑤ 人群归因危险度百分比 PAR%（人群病因分值 PEF）＝(It−I0)/It×100%。<br>关系：RR 反映"病因学强度"（个体相对风险），AR 反映"公共卫生意义"（绝对负担）；RR 高但 AR 小（如罕见暴露）公共卫生意义有限。</p></div>
-    <div class="kp-e"><b>易错点</b>RR 与 AR 的单位不同：RR 无量纲，AR 是率（有单位）。PAR 用全人群率 It，不是 Ie。</div>
-    <div class="kp-x"><b>考法示例</b>计算：Ie=0.20，I0=0.05 → RR=4.0，AR=0.15（15%），AR%=75%。</div>
+    <div class="kp-plain"><b>白话解释</b><p>五个指标记法：<strong>RR</strong>（<strong>相对危险度</strong>）＝暴露组<strong>发病率</strong>÷非暴露组，看危险是几倍；AR（归因危险度）＝两组<strong>发病率</strong>之差，看多出来的绝对风险；<strong>AR%</strong>＝AR÷暴露组率；<strong>PAR</strong>＝全人群率−非暴露组率；<strong>PAR%</strong>＝<strong>PAR</strong>÷全人群率。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>RR</strong>＝暴露组<strong>发病率</strong>÷非暴露组（＞1 危险因素）；AR＝Ie−I0（暴露者超额危险）；<strong>AR%</strong>＝（<strong>RR</strong>−1）÷<strong>RR</strong>×<strong>100%</strong>；<strong>PAR</strong>＝It−I0；<strong>PAR%</strong>＝（It−I0）÷It。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p><strong>关联强度</strong>与效应估计（计算必考，务必分清）：<br>设暴露组<strong>发病率</strong> Ie，非暴露组<strong>发病率</strong> I0，全人群<strong>发病率</strong> It。<br>① <strong>相对危险度</strong> <strong>RR</strong>＝Ie／I0：暴露组发病是非暴露组的多少倍。<strong>RR</strong>=1 无关联；＞1 正关联（危险因素）；＜1 负关联（保护因素）。<br>② 归因危险度 AR（特异危险度）＝Ie−I0：暴露者中完全由暴露引起的超额<strong>发病率</strong>（绝对效应）。<br>③ <strong>归因危险度百分比</strong> <strong>AR%</strong>（病因分值 EF）＝(Ie−I0)/Ie×<strong>100%</strong>＝(<strong>RR</strong>−1)/<strong>RR</strong>×<strong>100%</strong>：暴露者中归因于暴露的发病比例。<br>④ <strong>人群归因危险度</strong> <strong>PAR</strong>＝It−I0：全人群中由该暴露引起的超额<strong>发病率</strong>。<br>⑤ <strong>人群归因危险度百分比</strong> <strong>PAR%</strong>（人群病因分值 PEF）＝(It−I0)/It×<strong>100%</strong>。<br>关系：<strong>RR</strong> 反映"病因学强度"（个体相对风险），AR 反映"公共卫生意义"（绝对负担）；<strong>RR</strong> 高但 AR 小（如罕见暴露）公共卫生意义有限。</p></div>
+    <div class="kp-e"><b>易错点</b><strong>RR</strong> 与 AR 的单位不同：<strong>RR</strong> 无量纲，AR 是率（有单位）。<strong>PAR</strong> 用全人群率 It，不是 Ie。</div>
+    <div class="kp-x"><b>考法示例</b>计算：Ie=0.20，I0=0.05 → <strong>RR</strong>=4.0，AR=0.15（<strong>15%</strong>），<strong>AR%</strong>=<strong>75%</strong>。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：队列研究的用途与结果表：暴露组与非暴露组的发病率"><img class="zoomable" loading="lazy" src="assets/ppt/ch4_s027.jpg" data-src="assets/ppt/ch4_s027.jpg" data-cap="队列研究的用途与结果表：暴露组与非暴露组的发病率" alt="队列研究的用途与结果表：暴露组与非暴露组的发病率"></button><figcaption><b>FIG. 01</b>队列研究的用途与结果表：暴露组与非暴露组的发病率</figcaption></figure><figure class="fig"><button type="button" aria-label="放大查看：RR 与 AR 的图示：相对危险度与超额危险"><img class="zoomable" loading="lazy" src="assets/ppt/ch4_s077.jpg" data-src="assets/ppt/ch4_s077.jpg" data-cap="RR 与 AR 的图示：相对危险度与超额危险" alt="RR 与 AR 的图示：相对危险度与超额危险"></button><figcaption><b>FIG. 02</b>RR 与 AR 的图示：相对危险度与超额危险</figcaption></figure><figure class="fig"><button type="button" aria-label="放大查看：PAR 的图示：全人群归因危险度"><img class="zoomable" loading="lazy" src="assets/ppt/ch4_s084.jpg" data-src="assets/ppt/ch4_s084.jpg" data-cap="PAR 的图示：全人群归因危险度" alt="PAR 的图示：全人群归因危险度"></button><figcaption><b>FIG. 03</b>PAR 的图示：全人群归因危险度</figcaption></figure></div>
   </div>
 </details>
@@ -1546,10 +1582,10 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>队列研究的偏倚有选择偏倚（如失访）、信息偏倚和混杂偏倚，其中失访偏倚最重要。优点是因果论证强、能直接算发病率；缺点是费时费钱、不适合研究罕见病。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>偏倚：选择（失访）、信息、混杂，失访偏倚最重要。优点：因果论证强、可算发病率；缺点：耗时长费钱、不适合罕见病。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究偏倚（四类）：<br>① 选择偏倚：研究对象的选择不具代表性——健康工人效应（职业人群比一般人群健康）、志愿者偏倚、参加者偏倚。<br>② 失访偏倚：随访中部分对象失访，若失访与暴露/结局相关则结果偏倚；失访率&gt;10% 要分析失访原因与失访者特征。<br>③ 信息偏倚：暴露测量不准（回忆偏倚、仪器误差）、结局判断标准不一致、调查员偏倚（非盲法）。<br>④ 混杂偏倚：外部因素（年龄、性别、吸烟）同时与暴露和结局相关；设计阶段用限制、匹配、随机化控制，分析阶段用分层、标准化、多因素回归。<br>控制要点：统一培训与标准、盲法判定结局、提高随访率、设计阶段预防为主。</p></div>
-    <div class="kp-e"><b>易错点</b>队列研究中最重要、最特有的偏倚是"失访偏倚"；健康工人效应属于选择偏倚。</div>
+    <div class="kp-plain"><b>白话解释</b><p>队列研究的偏倚有<strong>选择偏倚</strong>（如失访）、<strong>信息偏倚</strong>和<strong>混杂偏倚</strong>，其中<strong>失访偏倚</strong>最重要。优点是因果论证强、能直接算<strong>发病率</strong>；缺点是费时费钱、不适合研究罕见病。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>偏倚：选择（失访）、信息、<strong>混杂</strong>，<strong>失访偏倚</strong>最重要。优点：因果论证强、可算<strong>发病率</strong>；缺点：耗时长费钱、不适合罕见病。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究偏倚（四类）：<br>① <strong>选择偏倚</strong>：研究对象的选择不具代表性——健康工人效应（职业人群比一般人群健康）、志愿者偏倚、参加者偏倚。<br>② <strong>失访偏倚</strong>：随访中部分对象失访，若失访与暴露/结局相关则结果偏倚；失访率&gt;<strong>10%</strong> 要分析失访原因与失访者特征。<br>③ <strong>信息偏倚</strong>：暴露测量不准（<strong>回忆偏倚</strong>、仪器误差）、结局判断标准不一致、调查员偏倚（非<strong>盲法</strong>）。<br>④ <strong>混杂偏倚</strong>：外部因素（年龄、性别、吸烟）同时与暴露和结局相关；设计阶段用限制、匹配、<strong>随机化</strong>控制，分析阶段用分层、标准化、多因素回归。<br>控制要点：统一培训与标准、<strong>盲法</strong>判定结局、提高随访率、设计阶段预防为主。</p></div>
+    <div class="kp-e"><b>易错点</b>队列研究中最重要、最特有的偏倚是"<strong>失访偏倚</strong>"；健康工人效应属于<strong>选择偏倚</strong>。</div>
     <div class="kp-x"><b>考法示例</b>简答：队列研究常见偏倚及控制措施。</div>
     
   </div>
@@ -1564,9 +1600,9 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>队列常见偏倚：选择偏倚（如健康工人效应、志愿者偏倚）、失访偏倚（失访&gt;10%要分析，失访者结局可能更差）、信息偏倚（暴露或结局测量不准）、混杂偏倚（年龄、吸烟等）。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>选择偏倚（健康工人效应、志愿者偏倚）；失访偏倚（失访率＞10% 需分析，失访者结局往往更差）；信息偏倚（暴露测量不准、回忆偏倚）；混杂偏倚（年龄、吸烟等）。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究优缺点：<br>优点：① 暴露在前、结局在后，时间顺序明确，因果论证能力强；② 可直接计算发病率/发病密度；③ 可同时研究一种暴露与多种结局；④ 可研究罕见的暴露；⑤ 可评价暴露-反应关系。<br>缺点：① 随访时间长、费用高、实施难度大；② 不适合研究罕见病（需极大样本）；③ 易发生失访偏倚；④ 只能研究一个/少数暴露因素；⑤ 暴露与结局测量复杂。<br>与病例对照比较：队列"由因推果、能算发病率、适合罕见暴露"；病例对照"由果推因、省时省钱、适合罕见病"。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>队列常见偏倚：<strong>选择偏倚</strong>（如健康工人效应、志愿者偏倚）、<strong>失访偏倚</strong>（失访&gt;<strong>10%</strong>要分析，失访者结局可能更差）、<strong>信息偏倚</strong>（暴露或结局测量不准）、<strong>混杂偏倚</strong>（年龄、吸烟等）。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>选择偏倚</strong>（健康工人效应、志愿者偏倚）；<strong>失访偏倚</strong>（失访率＞<strong>10%</strong> 需分析，失访者结局往往更差）；<strong>信息偏倚</strong>（暴露测量不准、<strong>回忆偏倚</strong>）；<strong>混杂偏倚</strong>（年龄、吸烟等）。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>队列研究优缺点：<br>优点：① 暴露在前、结局在后，<strong>时间顺序</strong>明确，因果论证能力强；② 可直接计算<strong>发病率</strong>/<strong>发病密度</strong>；③ 可同时研究一种暴露与多种结局；④ 可研究罕见的暴露；⑤ 可评价暴露-反应关系。<br>缺点：① 随访时间长、费用高、实施难度大；② 不适合研究罕见病（需极大样本）；③ 易发生<strong>失访偏倚</strong>；④ 只能研究一个/少数暴露因素；⑤ 暴露与结局测量复杂。<br>与病例对照比较：队列"由因推果、能算<strong>发病率</strong>、适合罕见暴露"；病例对照"由果推因、省时省钱、适合罕见病"。</p></div>
     <div class="kp-e"><b>易错点</b>队列研究不适合"罕见病"，但适合"罕见暴露"；病例对照相反。这是最经典的对比考点。</div>
     <div class="kp-x"><b>考法示例</b>简答：队列研究与病例对照研究的优缺点比较。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：剂量反应关系分析：暴露等级与发病风险"><img class="zoomable" loading="lazy" src="assets/ppt/ch4_s090.jpg" data-src="assets/ppt/ch4_s090.jpg" data-cap="剂量反应关系分析：暴露等级与发病风险" alt="剂量反应关系分析：暴露等级与发病风险"></button><figcaption><b>FIG. 01</b>剂量反应关系分析：暴露等级与发病风险</figcaption></figure></div>
@@ -1597,7 +1633,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
         </div>
       </div>
     </div>
-    <details class="drawer teacher"><summary><span class="d-ico">🎙</span><b>老师录音里划的重点</b><small>先听老师怎么说 —— 这一章该背什么、会怎么考（点开看）</small></summary><ul><li>概念：由果溯因；基本特征：有对照组、回顾性；类型：非匹配（成组）、匹配（频数/个体 1:1、1:M）。</li><li>病例来源：医院（易得、代表性差）与社区（代表好、难获得）；对照来源要与病例同源，不能患与研究暴露有关的病。</li><li>OR 计算：非匹配 OR=ad/bc；1:1 配对 OR=仅病例暴露对子数÷仅对照暴露对子数（只看不一致对子，表方向不同时字母会换，认定义）；分层分析要会算 OR_MH。</li><li>回忆偏倚是病例对照最常见偏倚，控制方法：盲法、客观指标、明确诊断、规范问卷。</li><li>优缺点：省时省钱、适合罕见病、可研究多因素；不能确定因果时序、易回忆偏倚、不能算发病率。</li><li>老师强调：病例对照与队列的优缺点比较必考。</li></ul></details>
+    <details class="drawer teacher"><summary><span class="d-ico">🎙</span><b>老师录音里划的重点</b><small>先听老师怎么说 —— 这一章该背什么、会怎么考（点开看）</small></summary><ul><li>概念：由果溯因；基本特征：有对照组、回顾性；类型：非匹配（成组）、匹配（频数/个体 1:1、1:M）。</li><li>病例来源：医院（易得、代表性差）与社区（代表好、难获得）；对照来源要与病例同源，不能患与研究暴露有关的病。</li><li>OR 计算：非匹配 OR=ad/bc；1:1 配对 OR=仅病例暴露对子数÷仅对照暴露对子数（只看不一致对子，表方向不同时字母会换，认定义）；分层分析要会算 OR_MH。</li><li>回忆偏倚是病例对照最常见偏倚，控制方法：盲法、客观指标、明确诊断、规范问卷。</li><li>优缺点：省时省钱、适合罕见病、可研究多因素；不能确定因果时序、易回忆偏倚、不能算发病率。</li><li>老师强调：病例对照与队列的优缺点比较必考。</li><li>课堂例子：职业紧张与颈动脉硬化，OR=(260/240)÷(14/34)=2.63——病例对照只能算比值比，不能直接算发病率。</li><li>对照选择决定 OR 方向：对照若选自与暴露有关的病人群，会高估或低估 OR；对照必须能代表产生病例的源人群。</li><li>1:1 配对只看不一致对子：OR=c/b（b=仅病例暴露对子，c=仅对照暴露对子），一致对子不提供信息。</li></ul></details>
     <details class="drawer outline-panel"><summary><span class="d-ico">📋</span><b>本章大纲条目</b><small>7 个考点 · 按老师 16 张大纲图逐条列，点开可跳转</small></summary><ol class="outline-list"><li><a href="#kp-5.1"><span class="code">5.1</span>病例对照研究是什么？由果推因、适合罕见病</a><span class="badge must">必背</span></li><li><a href="#kp-5.2"><span class="code">5.2</span>病例对照研究怎么设计？样本量受什么影响</a><span class="badge often">常考</span></li><li><a href="#kp-5.3"><span class="code">5.3</span>病例和对照怎么选？什么是匹配和过度匹配</a><span class="badge must">必背</span></li><li><a href="#kp-5.5"><span class="code">5.5</span>非匹配病例对照资料：四格表和 OR 怎么算、怎么解释</a><span class="badge must">必背</span></li><li><a href="#kp-5.6"><span class="code">5.6</span>1:1 配对病例对照资料：McNemar 卡方与配对 OR</a><span class="badge must">必背</span></li><li><a href="#kp-5.7"><span class="code">5.7</span>分层分析与剂量反应：怎么区分混杂和交互作用</a><span class="badge must">必背</span></li><li><a href="#kp-5.9"><span class="code">5.9</span>病例对照研究的偏倚与优缺点（入院率、回忆偏倚）</a><span class="badge must">必背</span></li></ol></details>
     <div class="block-title"><h3>核心考点</h3><span>点击展开详解（含白话解释）· 共 7 个</span>
       <div class="kp-tools"><button class="link-btn" data-act="expand">展开本章全部</button><button class="link-btn" data-act="collapse">收起</button></div>
@@ -1617,8 +1653,8 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>病例对照研究是「由果推因」：先找病人（病例）和没病的人（对照），再回头问他们过去有没有暴露。适合研究罕见病、省钱省时；分非匹配（成组）和匹配（频数匹配/个体匹配）两类。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>按有无疾病分组、回顾暴露，由果推因。类型：非匹配（成组）、匹配（频数/个体）。用途：探索病因、少见病、潜伏期长疾病。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>病例对照研究（case-control study）：以确诊的患某病病人为病例组，以未患该病但有可比性的人为对照组，回顾性调查两组既往暴露因素的比例，比较差异以探索病因。<br>基本原理：由果推因（先有疾病，再回溯暴露）。<br>基本特征：① 观察性；② 由果推因；③ 设对照；④ 不能计算发病率，只能计算比值比（OR）。<br>研究类型：① 非匹配（成组）病例对照；② 匹配（配对）病例对照——频数匹配、个体匹配（1:1、1:2…）。<br>用途：探索病因、研究少见病、研究潜伏期长的疾病、评价疫苗效果（病例对照）、筛检可疑危险因素。<br>优点：省时省钱、样本小、适合罕见病、可同时研究多种暴露；缺点：不能算发病率、易有回忆偏倚、因果论证弱、选择对照难。</p></div>
-    <div class="kp-e"><b>易错点</b>病例对照的关键词是"回顾性暴露调查"，不是"回顾性研究"；时间顺序仍是先病后暴露（回顾）。</div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>病例对照研究（case-control study）：以确诊的患某病病人为病例组，以未患该病但有可比性的人为对照组，回顾性调查两组既往暴露因素的比例，比较差异以探索病因。<br>基本原理：由果推因（先有疾病，再回溯暴露）。<br>基本特征：① 观察性；② 由果推因；③ 设对照；④ 不能计算<strong>发病率</strong>，只能计算比值比（<strong>OR</strong>）。<br>研究类型：① 非匹配（成组）病例对照；② 匹配（配对）病例对照——频数匹配、个体匹配（1:1、1:2…）。<br>用途：探索病因、研究少见病、研究潜伏期长的疾病、评价疫苗效果（病例对照）、筛检可疑危险因素。<br>优点：省时省钱、样本小、适合罕见病、可同时研究多种暴露；缺点：不能算<strong>发病率</strong>、易有<strong>回忆偏倚</strong>、因果论证弱、选择对照难。</p></div>
+    <div class="kp-e"><b>易错点</b>病例对照的关键词是"回顾性暴露调查"，不是"回顾性研究"；<strong>时间顺序</strong>仍是先病后暴露（回顾）。</div>
     <div class="kp-x"><b>考法示例</b>名解：病例对照研究；简答：病例对照研究的基本原理与特点。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：病例对照研究的设计原理：按病分组、回顾暴露"><img class="zoomable" loading="lazy" src="assets/ppt/ch5_s009.jpg" data-src="assets/ppt/ch5_s009.jpg" data-cap="病例对照研究的设计原理：按病分组、回顾暴露" alt="病例对照研究的设计原理：按病分组、回顾暴露"></button><figcaption><b>FIG. 01</b>病例对照研究的设计原理：按病分组、回顾暴露</figcaption></figure></div>
   </div>
@@ -1638,9 +1674,9 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>设计病例对照研究要先定目的，再定匹配与否、选病例和对照、估样本量、确定研究因素和资料收集方法。样本量主要看α、把握度、预期OR和对照组暴露率。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>步骤：定目的→定类型（匹配/非匹配）→选病例与对照→估样本量→定研究因素→资料收集（同法同标准、必要时盲法）。样本量取决于 α、把握度、预期 OR、对照暴露率。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>病例对照研究设计与实施步骤：<br>① 明确研究目的与假设；<br>② 确定研究类型（匹配/非匹配）；<br>③ 选择病例：来源（医院病例、社区病例、死亡病例）；首选新发病例（回忆偏倚小、暴露信息准确），需明确诊断标准（金标准）。<br>④ 选择对照：必须能代表"产生病例的人群"，即若患该病也会被选入；来源：医院对照、社区对照、邻居对照、同胞对照；对照不能患所研究疾病，也不能与病例有相同暴露。<br>⑤ 确定样本量：取决于 α、把握度、预期 OR、对照暴露率、匹配比例。<br>⑥ 确定研究因素：暴露定义、测量方法、问卷设计、盲法调查。<br>⑦ 资料收集：同法同标准、统一培训、必要时盲法、客观记录。<br>⑧ 质量控制：病例与对照的调查方式一致，避免回忆偏倚与调查者偏倚。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>设计病例对照研究要先定目的，再定匹配与否、选病例和对照、估样本量、确定研究因素和资料收集方法。样本量主要看α、把握度、预期<strong>OR</strong>和对照组暴露率。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>步骤：定目的→定类型（匹配/非匹配）→选病例与对照→估样本量→定研究因素→资料收集（同法同标准、必要时<strong>盲法</strong>）。样本量取决于 α、把握度、预期 <strong>OR</strong>、对照暴露率。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>病例对照研究设计与实施步骤：<br>① 明确研究目的与假设；<br>② 确定研究类型（匹配/非匹配）；<br>③ 选择病例：来源（医院病例、社区病例、死亡病例）；首选新发病例（<strong>回忆偏倚</strong>小、暴露信息准确），需明确诊断标准（金标准）。<br>④ 选择对照：必须能代表"产生病例的人群"，即若患该病也会被选入；来源：医院对照、社区对照、邻居对照、同胞对照；对照不能患所研究疾病，也不能与病例有相同暴露。<br>⑤ 确定样本量：取决于 α、把握度、预期 <strong>OR</strong>、对照暴露率、匹配比例。<br>⑥ 确定研究因素：暴露定义、测量方法、问卷设计、<strong>盲法</strong>调查。<br>⑦ 资料收集：同法同标准、统一培训、必要时<strong>盲法</strong>、客观记录。<br>⑧ 质量控制：病例与对照的调查方式一致，避免<strong>回忆偏倚</strong>与调查者偏倚。</p></div>
     <div class="kp-e"><b>易错点</b>对照选择的核心是"代表性"与"可比性"，不是"健康人"；医院对照可能有人院率偏倚。</div>
     <div class="kp-x"><b>考法示例</b>简答：病例对照研究中病例与对照如何选择？</div>
     
@@ -1661,8 +1697,8 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   </summary>
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>病例最好选新发病例（回忆更准），来源可以是医院或社区；对照应该来自产生病例的同一人群，可以选医院对照、社区对照、邻居对照。匹配的变量不能是研究因素，否则会过度匹配。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>病例首选新发病例（回忆偏倚小），来源医院或社区；对照须能代表产生病例的人群，可选医院、社区、邻居对照；匹配变量不能是研究因素，避免过度匹配。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>研究对象选择中的关键问题：<br>1. 病例：来源医院或社区；新发病例优于现患病例（现患病例可能因生存/病程长短偏倚）；诊断必须可靠（金标准）。<br>2. 对照：① 医院对照（易得、但入院率偏倚）；② 社区对照（代表性好、成本高）；③ 邻居对照（社会经济地位相近）；④ 同胞对照（遗传背景相同、过度匹配风险）。<br>3. 匹配（matching）：按混杂因素（年龄、性别）使对照与病例相似，以提高可比性、控制混杂。<br>   - 频数匹配：组间频率分布一致；<br>   - 个体匹配：1:1、1:2 等。<br>   注意：① 匹配变量必须是混杂因素，不能是研究因素（否则会掩盖真实关联）；② 不能匹配过多变量——过度匹配（overmatching）会损失效率、引入选择偏倚；③ 匹配后不能再分析该因素的效应。<br>4. 样本量：匹配设计需按配对资料公式，考虑不一致对的比例。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>病例首选新发病例（<strong>回忆偏倚</strong>小），来源医院或社区；对照须能代表产生病例的人群，可选医院、社区、邻居对照；匹配变量不能是研究因素，避免过度匹配。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>研究对象选择中的关键问题：<br>1. 病例：来源医院或社区；新发病例优于现患病例（现患病例可能因生存/病程长短偏倚）；诊断必须可靠（金标准）。<br>2. 对照：① 医院对照（易得、但入院率偏倚）；② 社区对照（代表性好、成本高）；③ 邻居对照（社会经济地位相近）；④ 同胞对照（遗传背景相同、过度匹配风险）。<br>3. 匹配（matching）：按<strong>混杂</strong>因素（年龄、性别）使对照与病例相似，以提高可比性、控制<strong>混杂</strong>。<br>   - 频数匹配：组间频率分布一致；<br>   - 个体匹配：1:1、1:2 等。<br>   注意：① 匹配变量必须是<strong>混杂</strong>因素，不能是研究因素（否则会掩盖真实关联）；② 不能匹配过多变量——过度匹配（overmatching）会损失效率、引入<strong>选择偏倚</strong>；③ 匹配后不能再分析该因素的效应。<br>4. 样本量：匹配设计需按配对资料公式，考虑不一致对的比例。</p></div>
     <div class="kp-e"><b>易错点</b>匹配的因素"不能是研究因素"；"过度匹配"是把与暴露/结局无关或中间变量纳入匹配。</div>
     <div class="kp-x"><b>考法示例</b>简答：匹配的目的、方法与注意事项；名词解释：过度匹配。</div>
     
@@ -1678,11 +1714,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>非匹配病例对照资料画成四格表：病例暴露a、病例非暴露c、对照暴露b、对照非暴露d。OR＝ad/bc，表示病例组暴露的比值是对照组的多少倍。OR&gt;1提示危险因素，OR&lt;1提示保护因素，OR=1无关联。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>OR＝(a/c)÷(b/d)＝ad/bc；OR 是 RR 的估计值，≈RR（发病率低时）；OR＞1 为正关联。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>非匹配（成组）病例对照资料分析（四格表）：<br>0. 描述性统计：先比较病例组与对照组的年龄、性别、暴露率等分布（均数±标准差、频数/构成比），判断两组可比性；再做推断性分析。<br>             病例组    对照组<br>暴露           a          b<br>非暴露         c          d<br>① 两组暴露率：病例组 a/(a+c)，对照组 b/(b+d)。<br>② 比值比 OR（odds ratio）＝(a/c)÷(b/d)＝ad/bc。<br>③ OR 的含义：病例组暴露的比值是对照组的多少倍；OR=1 无关联；OR&gt;1 暴露增加患病风险；OR&lt;1 暴露为保护因素。<br>④ OR 与 RR 的关系：当疾病发病率很低（&lt;5%~10%）时，OR≈RR，故 OR 可作为 RR 的近似估计；发病率高时 OR 会高估 RR。<br>⑤ OR 的 95% 可信区间：lnOR±1.96×SE(lnOR)，SE=√(1/a+1/b+1/c+1/d)；区间不含 1 则关联有统计学意义。<br>⑥ 匹配资料用 McNemar（见 5.6），分层资料用 M-H 法（见 5.7）。</p></div>
-    <div class="kp-e"><b>易错点</b>OR 的分母是"非暴露的比值"，不是"发病率"；OR 不能直接说"危险度是多少倍"（除非常见病假设成立）。</div>
-    <div class="kp-x"><b>考法示例</b>计算：a=40,b=60,c=20,d=80 → OR=(40×80)/(60×20)=2.67。</div>
+    <div class="kp-plain"><b>白话解释</b><p>非匹配病例对照资料画成四格表：病例暴露a、病例非暴露c、对照暴露b、对照非暴露d。<strong>OR</strong>＝ad/bc，表示病例组暴露的比值是对照组的多少倍。<strong>OR</strong>&gt;1提示危险因素，<strong>OR</strong>&lt;1提示保护因素，<strong>OR</strong>=1无关联。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>OR</strong>＝(a/c)÷(b/d)＝ad/bc；<strong>OR</strong> 是 <strong>RR</strong> 的估计值，≈<strong>RR</strong>（<strong>发病率</strong>低时）；<strong>OR</strong>＞1 为正关联。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>非匹配（成组）病例对照资料分析（四格表）：<br>0. 描述性统计：先比较病例组与对照组的年龄、性别、暴露率等分布（均数±标准差、频数/构成比），判断两组可比性；再做推断性分析。<br>             病例组    对照组<br>暴露           a          b<br>非暴露         c          d<br>① 两组暴露率：病例组 a/(a+c)，对照组 b/(b+d)。<br>② 比值比 <strong>OR</strong>（odds ratio）＝(a/c)÷(b/d)＝ad/bc。<br>③ <strong>OR</strong> 的含义：病例组暴露的比值是对照组的多少倍；<strong>OR</strong>=1 无关联；<strong>OR</strong>&gt;1 暴露增加患病风险；<strong>OR</strong>&lt;1 暴露为保护因素。<br>④ <strong>OR</strong> 与 <strong>RR</strong> 的关系：当疾病<strong>发病率</strong>很低（&lt;<strong>5%</strong>~<strong>10%</strong>）时，<strong>OR</strong>≈<strong>RR</strong>，故 <strong>OR</strong> 可作为 <strong>RR</strong> 的近似估计；<strong>发病率</strong>高时 <strong>OR</strong> 会高估 <strong>RR</strong>。<br>⑤ <strong>OR</strong> 的 <strong>95%</strong> 可信区间：lnOR±1.96×SE(lnOR)，SE=√(1/a+1/b+1/c+1/d)；区间不含 1 则关联有<strong>统计学意义</strong>。<br>⑥ 匹配资料用 McNemar（见 5.6），分层资料用 M-H 法（见 5.7）。</p></div>
+    <div class="kp-e"><b>易错点</b><strong>OR</strong> 的分母是"非暴露的比值"，不是"<strong>发病率</strong>"；<strong>OR</strong> 不能直接说"危险度是多少倍"（除非常见病假设成立）。</div>
+    <div class="kp-x"><b>考法示例</b>计算：a=40,b=60,c=20,d=80 → <strong>OR</strong>=(40×80)/(60×20)=2.67。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：资料整理与分析：OR 的计算与解释"><img class="zoomable" loading="lazy" src="assets/ppt/ch5_s055.jpg" data-src="assets/ppt/ch5_s055.jpg" data-cap="资料整理与分析：OR 的计算与解释" alt="资料整理与分析：OR 的计算与解释"></button><figcaption><b>FIG. 01</b>资料整理与分析：OR 的计算与解释</figcaption></figure></div>
   </div>
 </details>
@@ -1703,11 +1739,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>1:1配对病例对照只比较配对中两人暴露不同的那些对：b对是病例暴露、对照不暴露，c对是病例不暴露、对照暴露。McNemar卡方＝(b−c)²/(b+c)；按配对表行对照、列病例的约定，OR＝c/b，注意看表格方向。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>做 McNemar 卡方（只看不一致对 b、c）：χ²＝(b−c)²/(b+c)；OR＝c/b。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>1:1 匹配（配对）病例对照资料分析：<br>将每一对按暴露情况排列为四格表：<br>        对照暴露   对照非暴露<br>病例暴露    a          b<br>病例非暴露  c          d<br>其中 a=两者均暴露（一致对），d=两者均非暴露（一致对），b、c=不一致对。<br>① 配对卡方（McNemar 检验）：χ²＝(b−c)²/(b+c)（b+c≥40）；校正公式 χ²＝(|b−c|−1)²/(b+c)。<br>② OR（配对）＝c/b（注意方向：病例暴露而对照非暴露的对数 ÷ 病例非暴露而对照暴露的对数）。<br>③ 一致性检验：Kappa 值，衡量病例与对照暴露的一致性。<br>④ 只分析不一致对，因为一致对不提供暴露与疾病关联的信息。<br>注意：配对资料不能用普通四格表 χ²，否则会高估关联。</p></div>
-    <div class="kp-e"><b>易错点</b>配对 OR 是 c/b，不是 ad/bc；McNemar 只看 b、c 两个不一致格。</div>
-    <div class="kp-x"><b>考法示例</b>计算：b=30,c=10 → OR=10/30=0.33（保护因素）；χ²=(30−10)²/40=10。</div>
+    <div class="kp-plain"><b>白话解释</b><p>1:1配对病例对照只比较配对中两人暴露不同的那些对：b对是病例暴露、对照不暴露，c对是病例不暴露、对照暴露。McNemar卡方＝(b−c)²/(b+c)；按配对表行对照、列病例的约定，<strong>OR</strong>＝c/b，注意看表格方向。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>做 McNemar 卡方（只看不一致对 b、c）：χ²＝(b−c)²/(b+c)；<strong>OR</strong>＝c/b。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>1:1 匹配（配对）病例对照资料分析：<br>将每一对按暴露情况排列为四格表：<br>        对照暴露   对照非暴露<br>病例暴露    a          b<br>病例非暴露  c          d<br>其中 a=两者均暴露（一致对），d=两者均非暴露（一致对），b、c=不一致对。<br>① 配对卡方（McNemar 检验）：χ²＝(b−c)²/(b+c)（b+c≥40）；校正公式 χ²＝(|b−c|−1)²/(b+c)。<br>② <strong>OR</strong>（配对）＝c/b（注意方向：病例暴露而对照非暴露的对数 ÷ 病例非暴露而对照暴露的对数）。<br>③ 一致性检验：<strong>Kappa</strong> 值，衡量病例与对照暴露的一致性。<br>④ 只分析不一致对，因为一致对不提供暴露与疾病关联的信息。<br>注意：配对资料不能用普通四格表 χ²，否则会高估关联。</p></div>
+    <div class="kp-e"><b>易错点</b>配对 <strong>OR</strong> 是 c/b，不是 ad/bc；McNemar 只看 b、c 两个不一致格。</div>
+    <div class="kp-x"><b>考法示例</b>计算：b=30,c=10 → <strong>OR</strong>=10/30=0.33（保护因素）；χ²=(30−10)²/40=10。</div>
     
   </div>
 </details>
@@ -1725,11 +1761,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>分层分析是把人群按第三因素（如年龄）再分组，看每层OR是否接近、是否与合并前的OR不同：各层OR接近但与粗OR差别大→混杂；各层OR方向/大小不一致→交互作用。剂量反应是看暴露等级越高OR是否越大。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>分层后各层 OR 接近且与粗 OR 不同→混杂，用 M-H 法合并；各层 OR 方向不一致→交互作用。剂量反应：按暴露分级看 OR 是否递增。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>分层分析与剂量反应：<br>1. 分层分析（Mantel-Haenszel 法）：按可疑混杂因素（如年龄、性别）分层，计算各层 OR；若各层 OR 相近、且与粗 OR 不同→存在混杂，用 M-H 公式合并：<br>   OR_MH＝Σ(a_i d_i / n_i)÷Σ(b_i c_i / n_i)。<br>2. 判断混杂 vs 交互：<br>   - 各层 OR 接近、粗 OR 偏离→混杂；<br>   - 各层 OR 方向/大小明显不同→交互作用（效应修饰），此时不应合并，应分层报告。<br>3. 剂量-反应分析：将暴露按等级（低、中、高）分组，计算各等级 OR；若 OR 随暴露等级递增→支持因果关联（符合 Hill 剂量-反应准则）。<br>4. 多因素分析：logistic 回归可同时控制多个混杂因素，输出调整 OR。</p></div>
-    <div class="kp-e"><b>易错点</b>分层后 OR 变化说明"混杂"，各层 OR 不同说明"交互"；两者处理方式相反（合并 vs 不合并）。</div>
-    <div class="kp-x"><b>考法示例</b>简答：分层分析的目的是什么？如何判断混杂与交互作用？</div>
+    <div class="kp-plain"><b>白话解释</b><p>分层分析是把人群按第三因素（如年龄）再分组，看每层<strong>OR</strong>是否接近、是否与合并前的<strong>OR</strong>不同：各层<strong>OR</strong>接近但与粗<strong>OR</strong>差别大→<strong>混杂</strong>；各层<strong>OR</strong>方向/大小不一致→交互作用。<strong>剂量反应</strong>是看暴露等级越高<strong>OR</strong>是否越大。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>分层后各层 <strong>OR</strong> 接近且与粗 <strong>OR</strong> 不同→<strong>混杂</strong>，用 M-H 法合并；各层 <strong>OR</strong> 方向不一致→交互作用。<strong>剂量反应</strong>：按暴露分级看 <strong>OR</strong> 是否递增。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>分层分析与<strong>剂量反应</strong>：<br>1. 分层分析（Mantel-Haenszel 法）：按可疑<strong>混杂</strong>因素（如年龄、性别）分层，计算各层 <strong>OR</strong>；若各层 <strong>OR</strong> 相近、且与粗 <strong>OR</strong> 不同→存在<strong>混杂</strong>，用 M-H 公式合并：<br>   <strong>OR</strong>_MH＝Σ(a_i d_i / n_i)÷Σ(b_i c_i / n_i)。<br>2. 判断<strong>混杂</strong> vs 交互：<br>   - 各层 <strong>OR</strong> 接近、粗 <strong>OR</strong> 偏离→<strong>混杂</strong>；<br>   - 各层 <strong>OR</strong> 方向/大小明显不同→交互作用（效应修饰），此时不应合并，应分层报告。<br>3. 剂量-反应分析：将暴露按等级（低、中、高）分组，计算各等级 <strong>OR</strong>；若 <strong>OR</strong> 随暴露等级递增→支持因果关联（符合 Hill 剂量-反应准则）。<br>4. 多因素分析：logistic 回归可同时控制多个<strong>混杂</strong>因素，输出调整 <strong>OR</strong>。</p></div>
+    <div class="kp-e"><b>易错点</b>分层后 <strong>OR</strong> 变化说明"<strong>混杂</strong>"，各层 <strong>OR</strong> 不同说明"交互"；两者处理方式相反（合并 vs 不合并）。</div>
+    <div class="kp-x"><b>考法示例</b>简答：分层分析的目的是什么？如何判断<strong>混杂</strong>与交互作用？</div>
     
   </div>
 </details>
@@ -1752,11 +1788,11 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>病例对照常见选择偏倚（入院率偏倚、现患-新发病例偏倚、检出症候群偏倚）、信息偏倚（回忆偏倚、调查者偏倚）和混杂偏倚。优点：省钱省时、适合罕见病；缺点：不能直接算发病率、因果论证弱、易回忆偏倚。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>选择偏倚（入院率 Berkson、现患-新发病例、检出症候群）、信息偏倚（回忆、调查）、混杂。优点省时省钱、适合罕见病；缺点不能算发病率、因果论证弱。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>病例对照研究偏倚（三类，必背例子）：<br>① 选择偏倚：<br>   - 入院率偏倚（Berkson 偏倚）：病例与对照因入院率不同导致暴露分布差异；<br>   - 现患-新发病例偏倚（Neyman 偏倚）：选现患病例而非新发病例，生存时间长者暴露可能不同；<br>   - 检出症候群偏倚：因某症状就诊而被检出早期病，导致暴露与疾病虚假关联；<br>   - 志愿者偏倚、无应答偏倚。<br>② 信息偏倚：<br>   - 回忆偏倚：病例更认真回忆暴露（病例组回忆更充分）；<br>   - 调查偏倚：调查者对病例与对照态度不同、调查环境不同；<br>   - 测量偏倚：仪器/问卷不准确。<br>③ 混杂偏倚：年龄、性别、吸烟等。<br>控制：选择新发病例、对照与病例同源、统一调查方法与盲法、匹配/分层/多因素分析。<br>优点：省时省钱、样本小、适合罕见病、可研究多种暴露；缺点：不能算发病率、回忆偏倚难避免、因果论证弱。</p></div>
-    <div class="kp-e"><b>易错点</b>入院率偏倚（Berkson）是选择偏倚的典型；回忆偏倚是信息偏倚的典型。二者常被互换设置干扰项。</div>
-    <div class="kp-x"><b>考法示例</b>简答：病例对照研究常见偏倚及控制；名解：入院率偏倚、回忆偏倚。</div>
+    <div class="kp-plain"><b>白话解释</b><p>病例对照常见<strong>选择偏倚</strong>（入院率偏倚、现患-新发病例偏倚、检出症候群偏倚）、<strong>信息偏倚</strong>（<strong>回忆偏倚</strong>、调查者偏倚）和<strong>混杂偏倚</strong>。优点：省钱省时、适合罕见病；缺点：不能直接算<strong>发病率</strong>、因果论证弱、易<strong>回忆偏倚</strong>。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>选择偏倚</strong>（入院率 Berkson、现患-新发病例、检出症候群）、<strong>信息偏倚</strong>（回忆、调查）、<strong>混杂</strong>。优点省时省钱、适合罕见病；缺点不能算<strong>发病率</strong>、因果论证弱。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>病例对照研究偏倚（三类，必背例子）：<br>① <strong>选择偏倚</strong>：<br>   - 入院率偏倚（Berkson 偏倚）：病例与对照因入院率不同导致暴露分布差异；<br>   - 现患-新发病例偏倚（Neyman 偏倚）：选现患病例而非新发病例，生存时间长者暴露可能不同；<br>   - 检出症候群偏倚：因某症状就诊而被检出早期病，导致暴露与疾病虚假关联；<br>   - 志愿者偏倚、无应答偏倚。<br>② <strong>信息偏倚</strong>：<br>   - <strong>回忆偏倚</strong>：病例更认真回忆暴露（病例组回忆更充分）；<br>   - 调查偏倚：调查者对病例与对照态度不同、调查环境不同；<br>   - 测量偏倚：仪器/问卷不准确。<br>③ <strong>混杂偏倚</strong>：年龄、性别、吸烟等。<br>控制：选择新发病例、对照与病例同源、统一调查方法与<strong>盲法</strong>、匹配/分层/多因素分析。<br>优点：省时省钱、样本小、适合罕见病、可研究多种暴露；缺点：不能算<strong>发病率</strong>、<strong>回忆偏倚</strong>难避免、因果论证弱。</p></div>
+    <div class="kp-e"><b>易错点</b>入院率偏倚（Berkson）是<strong>选择偏倚</strong>的典型；<strong>回忆偏倚</strong>是<strong>信息偏倚</strong>的典型。二者常被互换设置干扰项。</div>
+    <div class="kp-x"><b>考法示例</b>简答：病例对照研究常见偏倚及控制；名解：入院率偏倚、<strong>回忆偏倚</strong>。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：队列研究与病例对照研究的方向对比"><img class="zoomable" loading="lazy" src="assets/ppt/ch5_s007.jpg" data-src="assets/ppt/ch5_s007.jpg" data-cap="队列研究与病例对照研究的方向对比" alt="队列研究与病例对照研究的方向对比"></button><figcaption><b>FIG. 01</b>队列研究与病例对照研究的方向对比</figcaption></figure><figure class="fig"><button type="button" aria-label="放大查看：入院率偏倚：Berkson&#x27;s bias 的来源"><img class="zoomable" loading="lazy" src="assets/ppt/ch5_s090.jpg" data-src="assets/ppt/ch5_s090.jpg" data-cap="入院率偏倚：Berkson&#x27;s bias 的来源" alt="入院率偏倚：Berkson&#x27;s bias 的来源"></button><figcaption><b>FIG. 02</b>入院率偏倚：Berkson's bias 的来源</figcaption></figure></div>
   </div>
 </details></div>
@@ -1785,7 +1821,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
         </div>
       </div>
     </div>
-    <details class="drawer teacher"><summary><span class="d-ico">🎙</span><b>老师录音里划的重点</b><small>先听老师怎么说 —— 这一章该背什么、会怎么考（点开看）</small></summary><ul><li>概念：干预措施、前瞻随访、有对照、能验证因果；特点：前瞻性、干预性、有对照、随机化、盲法。</li><li>三类型：临床试验（以病人为对象，评价疗效）、现场试验（以未患病者为对象，评价预防效果）、社区试验（以社区为单位）。</li><li>RCT 原则：随机、对照、盲法、重复；样本量影响因素：α、β、效应大小、总体方差、失访率。</li><li>对照形式：安慰剂对照、空白对照、标准对照、自身对照、交叉对照——要会区分，老师问“为什么必须设对照”。</li><li>盲法：单盲、双盲、三盲；作用是减少观察者与受试者偏倚。</li><li>偏倚：失访偏倚、干扰（试验组接受额外措施）、沾染（对照组接受试验措施）、选择偏倚、信息偏倚。</li><li>分析：ITT（意向性分析）、PP（符合方案分析）、AT（接受治疗分析）——老师强调三者区别。</li><li>评价指标：有效率、治愈率、病死率、不良事件发生率、生存率、相对危险度减低（RRR）、绝对危险度减低（ARR）、需治疗人数（NNT）。</li></ul></details>
+    <details class="drawer teacher"><summary><span class="d-ico">🎙</span><b>老师录音里划的重点</b><small>先听老师怎么说 —— 这一章该背什么、会怎么考（点开看）</small></summary><ul><li>概念：干预措施、前瞻随访、有对照、能验证因果；特点：前瞻性、干预性、有对照、随机化、盲法。</li><li>三类型：临床试验（以病人为对象，评价疗效）、现场试验（以未患病者为对象，评价预防效果）、社区试验（以社区为单位）。</li><li>RCT 原则：随机、对照、盲法、重复；样本量影响因素：α、β、效应大小、总体方差、失访率。</li><li>对照形式：安慰剂对照、空白对照、标准对照、自身对照、交叉对照——要会区分，老师问“为什么必须设对照”。</li><li>盲法：单盲、双盲、三盲；作用是减少观察者与受试者偏倚。</li><li>偏倚：失访偏倚、干扰（试验组接受额外措施）、沾染（对照组接受试验措施）、选择偏倚、信息偏倚。</li><li>分析：ITT（意向性分析）、PP（符合方案分析）、AT（接受治疗分析）——老师强调三者区别。</li><li>评价指标：有效率、治愈率、病死率、不良事件发生率、生存率、相对危险度减低（RRR）、绝对危险度减低（ARR）、需治疗人数（NNT）。</li><li>课堂例子：降压药 RCT 的 ITT 用最初随机分组全部分析（208/20 对 300），PP 只分析完成方案者，AT 只分析实际接受治疗者；结果不同时以 ITT 为主，因为它保留随机化。</li><li>RRR=(I0−Ie)/I0；ARR=I0−Ie；NNT=1/ARR，含义是“需要治疗多少人才避免 1 例不良结局”。</li><li>疫苗现场试验：保护率=(I0−Ie)/I0；抗体阳转率只是免疫学指标，不等于保护率。</li></ul></details>
     <details class="drawer outline-panel"><summary><span class="d-ico">📋</span><b>本章大纲条目</b><small>14 个考点 · 按老师 16 张大纲图逐条列，点开可跳转</small></summary><ol class="outline-list"><li><a href="#kp-6.1"><span class="code">6.1</span>实验流行病学是什么？和观察性研究有什么不同</a><span class="badge must">必背</span></li><li><a href="#kp-6.2"><span class="code">6.2</span>临床试验、现场试验、社区试验怎么区分</a><span class="badge must">必背</span></li><li><a href="#kp-6.3"><span class="code">6.3</span>临床试验有什么特点和分类？为什么 RCT 是金标准</a><span class="badge must">必背</span></li><li><a href="#kp-6.4"><span class="code">6.4</span>临床试验四原则：随机、对照、盲法、重复</a><span class="badge must">必背</span></li><li><a href="#kp-6.5"><span class="code">6.5</span>试验对象怎么选、样本量多大、为什么要随机化</a><span class="badge must">必背</span></li><li><a href="#kp-6.6"><span class="code">6.6</span>随机化分组与分组隐匿：四种随机分组方法</a><span class="badge must">必背</span></li><li><a href="#kp-6.7"><span class="code">6.7</span>对照有哪几种形式？单盲、双盲、三盲是什么</a><span class="badge must">必背</span></li><li><a href="#kp-6.8"><span class="code">6.8</span>结局变量怎么选？观察期限怎么定</a><span class="badge often">常考</span></li><li><a href="#kp-6.9"><span class="code">6.9</span>资料整理：排除、退出、失访有什么区别</a><span class="badge must">必背</span></li><li><a href="#kp-6.10"><span class="code">6.10</span>疫苗和预防效果指标：保护率、效果指数怎么算</a><span class="badge must">必背</span></li><li><a href="#kp-6.11"><span class="code">6.11</span>实验研究的偏倚：失访、干扰、沾染；ITT/PP/AT 分析</a><span class="badge must">必背</span></li><li><a href="#kp-6.12"><span class="code">6.12</span>实验研究评价指标：有效率、RRR、ARR、NNT</a><span class="badge must">必背</span></li><li><a href="#kp-6.13"><span class="code">6.13</span>实验研究的优缺点与伦理要求</a><span class="badge often">常考</span></li><li><a href="#kp-6.14"><span class="code">6.14</span>真实世界研究：用日常诊疗数据，和 RCT 有什么不同</a><span class="badge listen">了解</span></li></ol></details>
     <div class="block-title"><h3>核心考点</h3><span>点击展开详解（含白话解释）· 共 14 个</span>
       <div class="kp-tools"><button class="link-btn" data-act="expand">展开本章全部</button><button class="link-btn" data-act="collapse">收起</button></div>
@@ -1807,7 +1843,7 @@ mark.hit{background:#f2d38f;color:var(--ink);padding:0 1px}
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>实验流行病学不像观察性研究那样被动看，而是主动给对象干预（如疫苗、药物），并随机分组看效果。按对象分：临床试验（病人）、现场试验（健康人）、社区试验（社区）；没有随机分组的叫类实验。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>研究者人为施加干预并随机分组。类型：临床试验（病人）、现场试验（健康人）、社区干预试验（社区）；类实验＝无随机分组。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>实验流行病学（experimental epidemiology）：研究者根据研究目的，人为地给予研究对象某种干预措施（治疗、预防、保健），并随机分组、设立对照，观察干预效果。<br>核心特点（与观察性研究的根本区别）：① 研究者主动施加干预；② 随机化分组；③ 设立对照；④ 前瞻性随访。<br>类型：<br>① 临床试验（clinical trial）：以病人为对象，评价治疗/药物效果；<br>② 现场试验（field trial）：以未患病的健康人为对象，评价预防措施（如疫苗）；<br>③ 社区干预试验（community intervention trial）：以整个社区/人群为干预单位，评价群体性干预（如加碘盐、健康教育）。<br>④ 类实验（quasi-experiment）：无随机分组或对照不完善，论证强度弱。<br>用途：检验病因假设、评价干预效果、评价预防措施、评价卫生服务。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>实验流行病学（experimental epidemiology）：研究者根据研究目的，人为地给予研究对象某种干预措施（治疗、预防、保健），并随机分组、设立对照，观察干预效果。<br>核心特点（与观察性研究的根本区别）：① 研究者主动施加干预；② <strong>随机化</strong>分组；③ 设立对照；④ 前瞻性随访。<br>类型：<br>① 临床试验（clinical trial）：以病人为对象，评价治疗/药物效果；<br>② 现场试验（field trial）：以未患病的健康人为对象，评价预防措施（如疫苗）；<br>③ 社区干预试验（community intervention trial）：以整个社区/人群为干预单位，评价群体性干预（如加碘盐、健康教育）。<br>④ 类实验（quasi-experiment）：无随机分组或对照不完善，论证强度弱。<br>用途：检验病因假设、评价干预效果、评价预防措施、评价卫生服务。</p></div>
     <div class="kp-e"><b>易错点</b>实验研究"必须随机"是理想状态；类实验没有随机分组但仍属实验研究。</div>
     <div class="kp-x"><b>考法示例</b>名解：实验流行病学；简答：实验流行病学与观察性研究有何区别？</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：不同研究问题对应的研究类型：从病例报告到随机对照试验"><img class="zoomable" loading="lazy" src="assets/ppt/ch6_s008.jpg" data-src="assets/ppt/ch6_s008.jpg" data-cap="不同研究问题对应的研究类型：从病例报告到随机对照试验" alt="不同研究问题对应的研究类型：从病例报告到随机对照试验"></button><figcaption><b>FIG. 01</b>不同研究问题对应的研究类型：从病例报告到随机对照试验</figcaption></figure><figure class="fig"><button type="button" aria-label="放大查看：VitC 预防感冒的观察性证据：个案、病例系列、队列研究的局限"><img class="zoomable" loading="lazy" src="assets/ppt/ch6_s010.jpg" data-src="assets/ppt/ch6_s010.jpg" data-cap="VitC 预防感冒的观察性证据：个案、病例系列、队列研究的局限" alt="VitC 预防感冒的观察性证据：个案、病例系列、队列研究的局限"></button><figcaption><b>FIG. 02</b>VitC 预防感冒的观察性证据：个案、病例系列、队列研究的局限</figcaption></figure></div>
@@ -1849,9 +1885,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>临床试验的特点：前瞻性、人为干预、随机、设对照。按设计分随机对照试验（RCT，金标准）、非随机对照试验、交叉试验、析因设计等。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>基本特征：前瞻、干预（人为给予措施）、随机、对照。分类：随机对照试验（RCT，金标准）、非随机对照试验、交叉试验、析因设计。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>临床试验的基本特征与分类：<br>基本特征：① 前瞻性；② 干预性（人为给药/措施）；③ 随机分组；④ 设对照；⑤ 盲法；⑥ 以病人为对象。<br>分类：<br>① 随机对照试验（RCT）：随机分组、设对照，是评价干预效果的"金标准"；原则：随机、对照、盲法、重复。<br>② 非随机对照试验：无法随机时使用，论证强度较弱。<br>③ 交叉试验（crossover）：同一对象先后接受试验与对照，自身对照；需洗脱期，适合慢性稳定病。<br>④ 析因设计（factorial）：同时评价两种及以上干预及其交互作用。<br>RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照提供基线、前瞻性保证时间顺序。</p></div>
-    <div class="kp-e"><b>易错点</b>RCT 的"随机"是随机分组，不是"随便"；分组隐匿（allocation concealment）与盲法（blinding）是两回事。</div>
-    <div class="kp-x"><b>考法示例</b>简答：RCT 的基本原则（随机、对照、盲法、重复）及意义。</div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>临床试验的基本特征与分类：<br>基本特征：① 前瞻性；② 干预性（人为给药/措施）；③ 随机分组；④ 设对照；⑤ <strong>盲法</strong>；⑥ 以病人为对象。<br>分类：<br>① 随机对照试验（RCT）：随机分组、设对照，是评价干预效果的"金标准"；原则：随机、对照、<strong>盲法</strong>、重复。<br>② 非随机对照试验：无法随机时使用，论证强度较弱。<br>③ 交叉试验（crossover）：同一对象先后接受试验与对照，自身对照；需洗脱期，适合慢性稳定病。<br>④ 析因设计（factorial）：同时评价两种及以上干预及其交互作用。<br>RCT 为什么是金标准：<strong>随机化</strong>均衡<strong>混杂</strong>、<strong>盲法</strong>减少偏倚、对照提供基线、前瞻性保证<strong>时间顺序</strong>。</p></div>
+    <div class="kp-e"><b>易错点</b>RCT 的"随机"是随机分组，不是"随便"；分组隐匿（allocation concealment）与<strong>盲法</strong>（blinding）是两回事。</div>
+    <div class="kp-x"><b>考法示例</b>简答：RCT 的基本原则（随机、对照、<strong>盲法</strong>、重复）及意义。</div>
     
   </div>
 </details>
@@ -1867,11 +1903,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>临床试验要遵守四原则：随机（公平分组）、对照（有比较）、盲法（减少主观偏倚）、重复（样本量足够，结果可重复）。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>随机、对照、盲法、重复（样本量足够）。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>临床试验四原则（必背）：<br>① 随机（randomization）：使各组基线特征均衡、控制已知与未知混杂；方法：简单随机、区组随机、分层随机、整群随机。<br>② 对照（control）：设立可比对照，区分干预效应与自然转归、安慰剂效应；对照形式：安慰剂对照、空白对照、标准（阳性）对照、自身对照、交叉对照。<br>③ 盲法（blinding）：减少观察者与受试者偏倚。单盲=受试者不知；双盲=受试者+观察者均不知；三盲=再加资料分析者不知；开放试验=不设盲。<br>④ 重复（replication）：足够样本量，保证结果的可靠性与代表性；样本量取决于预期效应量、α、β。<br>补充原则：① 伦理（知情同意、赫尔辛基宣言）；② 预注册；③ 意向性分析（ITT）。</p></div>
-    <div class="kp-e"><b>易错点</b>四原则是"随机、对照、盲法、重复"，常把"均衡"或"伦理"混入做干扰项。</div>
-    <div class="kp-x"><b>考法示例</b>多选：临床试验应遵循的原则包括（随机、对照、盲法、重复）。</div>
+    <div class="kp-plain"><b>白话解释</b><p>临床试验要遵守四原则：随机（公平分组）、对照（有比较）、<strong>盲法</strong>（减少主观偏倚）、重复（样本量足够，结果可重复）。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>随机、对照、<strong>盲法</strong>、重复（样本量足够）。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>临床试验四原则（必背）：<br>① 随机（randomization）：使各组基线特征均衡、控制已知与未知<strong>混杂</strong>；方法：简单随机、区组随机、分层随机、整群随机。<br>② 对照（control）：设立可比对照，区分干预效应与自然转归、安慰剂效应；对照形式：安慰剂对照、空白对照、标准（阳性）对照、自身对照、交叉对照。<br>③ <strong>盲法</strong>（blinding）：减少观察者与受试者偏倚。单盲=受试者不知；双盲=受试者+观察者均不知；三盲=再加资料分析者不知；开放试验=不设盲。<br>④ 重复（replication）：足够样本量，保证结果的可靠性与代表性；样本量取决于预期效应量、α、β。<br>补充原则：① 伦理（知情同意、赫尔辛基宣言）；② 预注册；③ <strong>意向性分析</strong>（<strong>ITT</strong>）。</p></div>
+    <div class="kp-e"><b>易错点</b>四原则是"随机、对照、<strong>盲法</strong>、重复"，常把"均衡"或"伦理"混入做干扰项。</div>
+    <div class="kp-x"><b>考法示例</b>多选：临床试验应遵循的原则包括（随机、对照、<strong>盲法</strong>、重复）。</div>
     
   </div>
 </details>
@@ -1886,11 +1922,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>试验对象要诊断明确、依从性好、能从中获益。随机化分组用随机序列；分组隐匿是在分配前不让医生/病人知道下一例分到哪组，用来防止选择偏倚（和盲法不同）。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>对象选诊断明确、依从性好、能从试验获益者。随机化分组；分组隐匿＝分配时隐藏分组顺序，防止选择偏倚（与盲法不同）。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>研究对象选择、样本量与随机化：<br>1. 研究对象选择原则：① 诊断明确（符合统一诊断标准）；② 能从试验中获益；③ 依从性好；④ 无禁忌证；⑤ 代表性好（覆盖目标人群）。<br>2. 样本量：取决于①预期效应大小（两组率差）；② α（第一类错误，常 0.05）；③ β（第二类错误，把握度 1−β 常 0.8/0.9）；④ 单/双侧检验；⑤ 失访率（增加 10%~20%）。<br>3. 随机化分组方法：简单随机（抽签/随机数字）、区组随机（每区组例数相等，保证均衡）、分层随机（按预后因素分层后随机）、整群随机（以群为单位）。<br>4. 分组隐匿（allocation concealment）：分配受试者时隐藏下一例将被分到哪组（如中心随机、密封不透光信封），防止研究者选择性入组——与盲法（干预后隐瞒分组）不同，是控制选择偏倚的关键。</p></div>
-    <div class="kp-e"><b>易错点</b>分组隐匿发生在"入组时"，盲法发生在"干预与观察时"；两者常被混淆。</div>
-    <div class="kp-x"><b>考法示例</b>简答：临床试验中随机化与分组隐匿的区别与意义。</div>
+    <div class="kp-plain"><b>白话解释</b><p>试验对象要诊断明确、依从性好、能从中获益。<strong>随机化</strong>分组用随机序列；分组隐匿是在分配前不让医生/病人知道下一例分到哪组，用来防止<strong>选择偏倚</strong>（和<strong>盲法</strong>不同）。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>对象选诊断明确、依从性好、能从试验获益者。<strong>随机化</strong>分组；分组隐匿＝分配时隐藏分组顺序，防止<strong>选择偏倚</strong>（与<strong>盲法</strong>不同）。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>研究对象选择、样本量与<strong>随机化</strong>：<br>1. 研究对象选择原则：① 诊断明确（符合统一诊断标准）；② 能从试验中获益；③ 依从性好；④ 无禁忌证；⑤ 代表性好（覆盖目标人群）。<br>2. 样本量：取决于①预期效应大小（两组率差）；② α（第一类错误，常 0.05）；③ β（第二类错误，把握度 1−β 常 0.8/0.9）；④ 单/双侧检验；⑤ 失访率（增加 <strong>10%</strong>~<strong>20%</strong>）。<br>3. <strong>随机化</strong>分组方法：简单随机（抽签/随机数字）、区组随机（每区组例数相等，保证均衡）、分层随机（按预后因素分层后随机）、整群随机（以群为单位）。<br>4. 分组隐匿（allocation concealment）：分配受试者时隐藏下一例将被分到哪组（如中心随机、密封不透光信封），防止研究者选择性入组——与<strong>盲法</strong>（干预后隐瞒分组）不同，是控制<strong>选择偏倚</strong>的关键。</p></div>
+    <div class="kp-e"><b>易错点</b>分组隐匿发生在"入组时"，<strong>盲法</strong>发生在"干预与观察时"；两者常被混淆。</div>
+    <div class="kp-x"><b>考法示例</b>简答：临床试验中<strong>随机化</strong>与分组隐匿的区别与意义。</div>
     
   </div>
 </details>
@@ -1907,9 +1943,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>随机化分组常用简单随机、区组随机（每组人数均衡）、分层随机（先按预后因素分层再随机）、整群随机（以群为单位随机）。分组隐匿是分配时隐藏下一个分组，避免研究者挑病人；盲法是分配后不让对象/观察者知道分组。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>简单随机、区组随机（每组例数均衡）、分层随机（按预后因素分层后再随机）、整群随机（按群抽）。分组隐匿＝分配时隐藏下一例的分组，防止选择偏倚。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>随机分组方法与分组隐匿（细节）：<br>① 简单随机分组：每个对象独立随机分配，简单但小样本时组间可能不均衡。<br>② 区组随机分组：将对象分成若干区组（如每 4 例一组），每区组内随机分配相等例数，保证过程均衡。<br>③ 分层随机分组：先按重要预后因素（年龄、病情）分层，层内随机，保证各层均衡。<br>④ 整群随机分组：以社区/班级/医院为单位整群随机，适合社区干预。<br>分组隐匿：分配时使研究者无法预知下一例分组（中心随机、药房配药、编号密封信封）；其作用是防止"选择偏倚"（研究者把轻病人分到试验组）。<br>盲法：单盲、双盲、三盲、开放；作用是防止"信息偏倚"（观察/报告偏倚）。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p><strong>随机化</strong>分组常用简单随机、区组随机（每组人数均衡）、分层随机（先按预后因素分层再随机）、整群随机（以群为单位随机）。分组隐匿是分配时隐藏下一个分组，避免研究者挑病人；<strong>盲法</strong>是分配后不让对象/观察者知道分组。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>简单随机、区组随机（每组例数均衡）、分层随机（按预后因素分层后再随机）、整群随机（按群抽）。分组隐匿＝分配时隐藏下一例的分组，防止<strong>选择偏倚</strong>。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>随机分组方法与分组隐匿（细节）：<br>① 简单随机分组：每个对象独立随机分配，简单但小样本时组间可能不均衡。<br>② 区组随机分组：将对象分成若干区组（如每 4 例一组），每区组内随机分配相等例数，保证过程均衡。<br>③ 分层随机分组：先按重要预后因素（年龄、病情）分层，层内随机，保证各层均衡。<br>④ 整群随机分组：以社区/班级/医院为单位整群随机，适合社区干预。<br>分组隐匿：分配时使研究者无法预知下一例分组（中心随机、药房配药、编号密封信封）；其作用是防止"<strong>选择偏倚</strong>"（研究者把轻病人分到试验组）。<br><strong>盲法</strong>：单盲、双盲、三盲、开放；作用是防止"<strong>信息偏倚</strong>"（观察/报告偏倚）。</p></div>
     <div class="kp-e"><b>易错点</b>区组随机解决"随时间变化"的均衡；分层随机解决"预后因素"的均衡。</div>
     <div class="kp-x"><b>考法示例</b>单选：按病情轻重分层后再随机属于（分层随机分组）。</div>
     
@@ -1934,9 +1970,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>对照形式有安慰剂对照、空白对照、标准（有效）对照、自身对照、交叉对照。盲法：单盲指研究对象不知分组，双盲指对象和观察者都不知，三盲再加分析者不知；开放试验不设盲。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>对照：安慰剂、空白、标准（有效）、自身、交叉对照。盲法：单盲（对象不知）、双盲（对象+观察者）、三盲（再加分析者）；开放试验不盲。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>对照形式与盲法：<br>对照形式（5 种）：<br>① 安慰剂对照：给予外观相同但无活性成分的制剂，排除心理效应；<br>② 空白对照：不给任何措施，适用于无法设安慰剂的场合；<br>③ 标准（阳性）对照：以现有有效疗法为对照，适用于不能使用安慰剂的场合（伦理要求）；<br>④ 自身对照：同一对象前后比较（注意时间趋势）；<br>⑤ 交叉对照：同一对象先后接受两种干预，需洗脱期。<br>盲法：<br>① 单盲：受试者不知分组；<br>② 双盲：受试者与观察者均不知；<br>③ 三盲：再加资料分析者不知；<br>④ 开放试验：不设盲，适用于无法设盲（手术、器械）或结局客观的试验。<br>盲法目的：减少观察偏倚、报告偏倚、实施偏倚。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>对照形式有安慰剂对照、空白对照、标准（有效）对照、自身对照、交叉对照。<strong>盲法</strong>：单盲指研究对象不知分组，双盲指对象和观察者都不知，三盲再加分析者不知；开放试验不设盲。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>对照：安慰剂、空白、标准（有效）、自身、交叉对照。<strong>盲法</strong>：单盲（对象不知）、双盲（对象+观察者）、三盲（再加分析者）；开放试验不盲。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>对照形式与<strong>盲法</strong>：<br>对照形式（5 种）：<br>① 安慰剂对照：给予外观相同但无活性成分的制剂，排除心理效应；<br>② 空白对照：不给任何措施，适用于无法设安慰剂的场合；<br>③ 标准（阳性）对照：以现有有效疗法为对照，适用于不能使用安慰剂的场合（伦理要求）；<br>④ 自身对照：同一对象前后比较（注意时间趋势）；<br>⑤ 交叉对照：同一对象先后接受两种干预，需洗脱期。<br><strong>盲法</strong>：<br>① 单盲：受试者不知分组；<br>② 双盲：受试者与观察者均不知；<br>③ 三盲：再加资料分析者不知；<br>④ 开放试验：不设盲，适用于无法设盲（手术、器械）或结局客观的试验。<br><strong>盲法</strong>目的：减少观察偏倚、报告偏倚、实施偏倚。</p></div>
     <div class="kp-e"><b>易错点</b>安慰剂对照与空白对照的区别：安慰剂有"外观"但无活性；空白是什么都不给。</div>
     <div class="kp-x"><b>考法示例</b>多选：临床试验对照的形式包括（安慰剂、空白、标准、自身、交叉）。</div>
     
@@ -1955,7 +1991,7 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>结局变量要客观、可测量、能反映干预效果（如死亡、痊愈、复发、不良事件）。观察期要足够长，能出现足够多的结局事件，但又不能长到失访过多。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>结局变量要客观、可测量、能反映干预效应（死亡、痊愈、复发、不良事件）；观察期限要长到出现足够结局事件，又不能长到失访过多。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>结局变量与观察期限：<br>1. 结局变量（outcome）选择：① 客观、可测量、可核查；② 能反映干预效果（死亡、痊愈、复发、并发症、生活质量）；③ 主要结局与次要结局明确；④ 测量方法统一。<br>2. 观察期限：① 足够长，使足够多的结局事件发生（保证把握度）；② 不能过长，以免失访过多、依从性下降；③ 依疾病自然史与干预起效时间确定。<br>3. 结局测量：统一标准、盲法判定、独立终点委员会（大试验）。<br>4. 随访：定期、同法、同标准；记录失访、退出、不良事件。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>结局变量与观察期限：<br>1. 结局变量（outcome）选择：① 客观、可测量、可核查；② 能反映干预效果（死亡、痊愈、复发、并发症、生活质量）；③ 主要结局与次要结局明确；④ 测量方法统一。<br>2. 观察期限：① 足够长，使足够多的结局事件发生（保证把握度）；② 不能过长，以免失访过多、依从性下降；③ 依疾病自然史与干预起效时间确定。<br>3. 结局测量：统一标准、<strong>盲法</strong>判定、独立终点委员会（大试验）。<br>4. 随访：定期、同法、同标准；记录失访、退出、不良事件。</p></div>
     <div class="kp-e"><b>易错点</b>结局变量不是"越多越好"：主要结局必须事先指定，避免"选择性报告"。</div>
     <div class="kp-x"><b>考法示例</b>简答：临床试验如何确定结局变量与观察期限？</div>
     
@@ -1976,11 +2012,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>排除是在随机分组前把不符合条件的人剔除；退出是分组后因为失访、不依从、不良事件等没完成研究。分析时ITT把所有随机化的人按原分组分析（最保守），PP只分析完成方案的人，AT按实际接受的治疗分析。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>排除＝随机化之前剔除不符合条件者；退出＝随机化之后未完成（失访、依从性差、发生不良事件）；ITT 分析保留全部随机化者，PP 只分析完成方案者。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>资料整理：排除（exclusion）与退出（withdrawal）：<br>① 排除：随机化之前，剔除不符合入选标准者（如有禁忌证、依从性差）；应在随机化前完成，否则破坏随机化。<br>② 退出：随机化之后未完成研究者，包括：失访（无法联系）、依从性差（未按方案）、发生不良事件、主动退出、死亡。<br>③ 失访：退出的一种，需记录原因、比较失访者与未失访者基线特征。<br>分析策略：<br>- ITT（意向性分析，intention-to-treat）：所有随机化对象按原分组分析，不剔除失访/不依从者（缺失值需合理填补）——最保守、最真实，反映"实际效果"。<br>- PP（符合方案分析，per-protocol）：只分析完成方案、依从性好者——反映"生物学效应"，但可能引入选择偏倚。<br>- AT（实际治疗分析，as-treated）：按实际接受的治疗分组分析。<br>优先报告 ITT，PP 作为敏感性分析。</p></div>
-    <div class="kp-e"><b>易错点</b>排除发生在随机化"前"，退出发生在"后"；ITT 保留全部随机化者，PP 只留完成者。</div>
-    <div class="kp-x"><b>考法示例</b>名解：ITT 分析；简答：ITT 与 PP 分析的区别与意义。</div>
+    <div class="kp-plain"><b>白话解释</b><p>排除是在随机分组前把不符合条件的人剔除；退出是分组后因为失访、不依从、不良事件等没完成研究。分析时<strong>ITT</strong>把所有<strong>随机化</strong>的人按原分组分析（最保守），<strong>PP</strong>只分析完成方案的人，AT按实际接受的治疗分析。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>排除＝<strong>随机化</strong>之前剔除不符合条件者；退出＝<strong>随机化</strong>之后未完成（失访、依从性差、发生不良事件）；<strong>ITT</strong> 分析保留全部<strong>随机化</strong>者，<strong>PP</strong> 只分析完成方案者。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>资料整理：排除（exclusion）与退出（withdrawal）：<br>① 排除：<strong>随机化</strong>之前，剔除不符合入选标准者（如有禁忌证、依从性差）；应在<strong>随机化</strong>前完成，否则破坏<strong>随机化</strong>。<br>② 退出：<strong>随机化</strong>之后未完成研究者，包括：失访（无法联系）、依从性差（未按方案）、发生不良事件、主动退出、死亡。<br>③ 失访：退出的一种，需记录原因、比较失访者与未失访者基线特征。<br>分析策略：<br>- <strong>ITT</strong>（<strong>意向性分析</strong>，intention-to-treat）：所有<strong>随机化</strong>对象按原分组分析，不剔除失访/不依从者（缺失值需合理填补）——最保守、最真实，反映"实际效果"。<br>- <strong>PP</strong>（<strong>符合方案分析</strong>，per-protocol）：只分析完成方案、依从性好者——反映"生物学效应"，但可能引入<strong>选择偏倚</strong>。<br>- AT（<strong>实际治疗分析</strong>，as-treated）：按实际接受的治疗分组分析。<br>优先报告 <strong>ITT</strong>，<strong>PP</strong> 作为敏感性分析。</p></div>
+    <div class="kp-e"><b>易错点</b>排除发生在<strong>随机化</strong>"前"，退出发生在"后"；<strong>ITT</strong> 保留全部<strong>随机化</strong>者，<strong>PP</strong> 只留完成者。</div>
+    <div class="kp-x"><b>考法示例</b>名解：<strong>ITT</strong> 分析；简答：<strong>ITT</strong> 与 <strong>PP</strong> 分析的区别与意义。</div>
     
   </div>
 </details>
@@ -1997,11 +2033,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>评价疫苗/预防效果：保护率＝(对照组发病率−试验组发病率)÷对照组发病率；效果指数＝对照组发病率÷试验组发病率；抗体阳转率＝阳转人数÷接种人数。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>保护率＝(对照组发病率−试验组发病率)/对照组发病率×100%；效果指数＝对照组发病率/试验组发病率；抗体阳转率＝阳转人数/接种人数×100%。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>疫苗与预防效果评价指标：<br>① 保护率（protective rate）＝(对照组发病率−试验组发病率)/对照组发病率×100%；<br>② 效果指数（effect index）＝对照组发病率/试验组发病率；<br>③ 抗体阳转率＝抗体阳转人数/接种人数×100%；<br>④ 抗体几何平均滴度（GMT）及其增长倍数。<br>例：对照组发病率 20%，试验组 5% → 保护率=(20−5)/20=75%，效果指数=20/5=4。<br>临床试验常用终点：有效率、治愈率、病死率、不良事件发生率、生存率、RRR、ARR、NNT。</p></div>
-    <div class="kp-e"><b>易错点</b>保护率与效果指数都是"越高越好"，但计算分母不同：保护率用对照组发病率作分母，效果指数是对照组÷试验组。</div>
-    <div class="kp-x"><b>考法示例</b>计算：疫苗组发病率 2%，对照组 10% → 保护率 80%，效果指数 5。</div>
+    <div class="kp-plain"><b>白话解释</b><p>评价疫苗/预防效果：保护率＝(对照组<strong>发病率</strong>−试验组<strong>发病率</strong>)÷对照组<strong>发病率</strong>；效果指数＝对照组<strong>发病率</strong>÷试验组<strong>发病率</strong>；抗体阳转率＝阳转人数÷接种人数。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>保护率＝(对照组<strong>发病率</strong>−试验组<strong>发病率</strong>)/对照组<strong>发病率</strong>×<strong>100%</strong>；效果指数＝对照组<strong>发病率</strong>/试验组<strong>发病率</strong>；抗体阳转率＝阳转人数/接种人数×<strong>100%</strong>。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>疫苗与预防效果评价指标：<br>① 保护率（protective rate）＝(对照组<strong>发病率</strong>−试验组<strong>发病率</strong>)/对照组<strong>发病率</strong>×<strong>100%</strong>；<br>② 效果指数（effect index）＝对照组<strong>发病率</strong>/试验组<strong>发病率</strong>；<br>③ 抗体阳转率＝抗体阳转人数/接种人数×<strong>100%</strong>；<br>④ 抗体几何平均滴度（GMT）及其增长倍数。<br>例：对照组<strong>发病率</strong> <strong>20%</strong>，试验组 <strong>5%</strong> → 保护率=(20−5)/20=<strong>75%</strong>，效果指数=20/5=4。<br>临床试验常用终点：有效率、治愈率、<strong>病死率</strong>、不良事件发生率、生存率、<strong>RRR</strong>、<strong>ARR</strong>、<strong>NNT</strong>。</p></div>
+    <div class="kp-e"><b>易错点</b>保护率与效果指数都是"越高越好"，但计算分母不同：保护率用对照组<strong>发病率</strong>作分母，效果指数是对照组÷试验组。</div>
+    <div class="kp-x"><b>考法示例</b>计算：疫苗组<strong>发病率</strong> <strong>2%</strong>，对照组 <strong>10%</strong> → 保护率 <strong>80%</strong>，效果指数 5。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：Lind 的坏血病试验（1747）：最早的临床对照试验之一"><img class="zoomable" loading="lazy" src="assets/ppt/ch6_s015.jpg" data-src="assets/ppt/ch6_s015.jpg" data-cap="Lind 的坏血病试验（1747）：最早的临床对照试验之一" alt="Lind 的坏血病试验（1747）：最早的临床对照试验之一"></button><figcaption><b>FIG. 01</b>Lind 的坏血病试验（1747）：最早的临床对照试验之一</figcaption></figure></div>
   </div>
 </details>
@@ -2024,9 +2060,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>实验研究偏倚有失访偏倚、干扰（对照组意外接受了干预）、沾染（试验组没按计划接受干预）等。分析时ITT按原随机分组分析全部人，最保守、最接近真实；PP只看完成方案者；AT按实际治疗分组。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>失访偏倚、干扰（对照组接受了干预）、沾染（试验组未接受）。分析：ITT（意向性，按原分组，最保守最真实）、PP（符合方案）、AT（实际治疗）。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>实验研究常见偏倚与分析策略：<br>1. 偏倚：<br>① 失访偏倚：随访中对象退出/失访，若与干预相关则影响结果；<br>② 干扰（contamination）：对照组意外接受了试验干预（如健康教育外溢），使组间差异变小；<br>③ 沾染（co-intervention）：试验组接受了额外干预（非方案措施），使效应被掩盖或夸大；<br>④ 选择偏倚：分组隐匿不当、入组标准不严；<br>⑤ 信息偏倚：结局测量不盲、报告偏倚。<br>2. 控制：排除（随机化前）、提高依从性、降低失访率（随访管理）、盲法、ITT 分析。<br>3. 分析：<br>① ITT：按原随机分组分析全部对象（保守）；<br>② PP：只分析完成方案者（可能高估效应）；<br>③ AT：按实际接受治疗分析。<br>4. 报告：CONSORT 流程图（筛选、随机、分配、随访、分析人数）。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>实验研究偏倚有<strong>失访偏倚</strong>、干扰（对照组意外接受了干预）、沾染（试验组没按计划接受干预）等。分析时<strong>ITT</strong>按原随机分组分析全部人，最保守、最接近真实；<strong>PP</strong>只看完成方案者；AT按实际治疗分组。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>失访偏倚</strong>、干扰（对照组接受了干预）、沾染（试验组未接受）。分析：<strong>ITT</strong>（意向性，按原分组，最保守最真实）、<strong>PP</strong>（符合方案）、AT（实际治疗）。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>实验研究常见偏倚与分析策略：<br>1. 偏倚：<br>① <strong>失访偏倚</strong>：随访中对象退出/失访，若与干预相关则影响结果；<br>② 干扰（contamination）：对照组意外接受了试验干预（如健康教育外溢），使组间差异变小；<br>③ 沾染（co-intervention）：试验组接受了额外干预（非方案措施），使效应被掩盖或夸大；<br>④ <strong>选择偏倚</strong>：分组隐匿不当、入组标准不严；<br>⑤ <strong>信息偏倚</strong>：结局测量不盲、报告偏倚。<br>2. 控制：排除（<strong>随机化</strong>前）、提高依从性、降低失访率（随访管理）、<strong>盲法</strong>、<strong>ITT</strong> 分析。<br>3. 分析：<br>① <strong>ITT</strong>：按原随机分组分析全部对象（保守）；<br>② <strong>PP</strong>：只分析完成方案者（可能高估效应）；<br>③ AT：按实际接受治疗分析。<br>4. 报告：CONSORT 流程图（筛选、随机、分配、随访、分析人数）。</p></div>
     <div class="kp-e"><b>易错点</b>干扰 vs 沾染：干扰是"对照组接受了试验措施"，沾染是"试验组接受了额外措施"，方向相反。</div>
     <div class="kp-x"><b>考法示例</b>简答：实验流行病学常见偏倚及控制方法。</div>
     
@@ -2049,11 +2085,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>常用指标：有效率、治愈率、病死率；RRR（相对危险度降低）＝(I₀−Ie)÷I₀；ARR（绝对危险度降低）＝I₀−Ie；NNT＝1÷ARR，表示需要治疗多少人才能多避免1例不良结局。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>有效率、治愈率、病死率；RRR＝(I0−Ie)/I0；ARR＝I0−Ie；NNT＝1/ARR（需治疗人数）。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>治疗措施效果评价指标（计算题）：<br>① 有效率＝有效人数/治疗人数×100%；<br>② 治愈率＝治愈人数/治疗人数×100%；<br>③ 病死率＝死亡人数/该病治疗人数×100%；<br>④ 不良事件发生率＝发生不良事件人数/治疗人数×100%；<br>⑤ 生存率＝生存满 n 年人数/随访满 n 年人数×100%；<br>⑥ 相对危险度降低 RRR（relative risk reduction）＝(I0−Ie)/I0×100%＝1−RR；<br>⑦ 绝对危险度降低 ARR（absolute risk reduction）＝I0−Ie；<br>⑧ 需治疗人数 NNT（number needed to treat）＝1/ARR（治疗多少人才避免 1 例不良结局）。<br>⑨ 抗体阳转率。<br>例：对照组事件率 20%，试验组 10% → RRR=50%，ARR=10%，NNT=10。</p></div>
-    <div class="kp-e"><b>易错点</b>NNT 越小越好（治疗 10 人即可避免 1 例事件）；RRR 是相对值、ARR 是绝对值，两者常同时报告。</div>
-    <div class="kp-x"><b>考法示例</b>计算：I0=0.15，Ie=0.05 → RRR=66.7%，ARR=0.10，NNT=10。</div>
+    <div class="kp-plain"><b>白话解释</b><p>常用指标：有效率、治愈率、<strong>病死率</strong>；<strong>RRR</strong>（<strong>相对危险度</strong>降低）＝(I₀−Ie)÷I₀；<strong>ARR</strong>（绝对危险度降低）＝I₀−Ie；<strong>NNT</strong>＝1÷<strong>ARR</strong>，表示需要治疗多少人才能多避免1例不良结局。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>有效率、治愈率、<strong>病死率</strong>；<strong>RRR</strong>＝(I0−Ie)/I0；<strong>ARR</strong>＝I0−Ie；<strong>NNT</strong>＝1/<strong>ARR</strong>（需治疗人数）。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>治疗措施效果评价指标（计算题）：<br>① 有效率＝有效人数/治疗人数×<strong>100%</strong>；<br>② 治愈率＝治愈人数/治疗人数×<strong>100%</strong>；<br>③ <strong>病死率</strong>＝死亡人数/该病治疗人数×<strong>100%</strong>；<br>④ 不良事件发生率＝发生不良事件人数/治疗人数×<strong>100%</strong>；<br>⑤ 生存率＝生存满 n 年人数/随访满 n 年人数×<strong>100%</strong>；<br>⑥ <strong>相对危险度</strong>降低 <strong>RRR</strong>（relative risk reduction）＝(I0−Ie)/I0×<strong>100%</strong>＝1−<strong>RR</strong>；<br>⑦ 绝对危险度降低 <strong>ARR</strong>（absolute risk reduction）＝I0−Ie；<br>⑧ 需治疗人数 <strong>NNT</strong>（number needed to treat）＝1/<strong>ARR</strong>（治疗多少人才避免 1 例不良结局）。<br>⑨ 抗体阳转率。<br>例：对照组事件率 <strong>20%</strong>，试验组 <strong>10%</strong> → <strong>RRR</strong>=<strong>50%</strong>，<strong>ARR</strong>=<strong>10%</strong>，<strong>NNT</strong>=10。</p></div>
+    <div class="kp-e"><b>易错点</b><strong>NNT</strong> 越小越好（治疗 10 人即可避免 1 例事件）；<strong>RRR</strong> 是相对值、<strong>ARR</strong> 是绝对值，两者常同时报告。</div>
+    <div class="kp-x"><b>考法示例</b>计算：I0=0.15，Ie=0.05 → <strong>RRR</strong>=<strong>66.7%</strong>，<strong>ARR</strong>=0.10，<strong>NNT</strong>=10。</div>
     
   </div>
 </details>
@@ -2069,10 +2105,10 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>实验研究优点是因果论证最强、能直接算发病率；缺点设计严格、费人力、容易失访。伦理要求遵循赫尔辛基宣言、知情同意、试验注册，安慰剂使用要有限制。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>优点：论证最强、可算发病率。缺点：设计严、费人力、易失访。伦理：赫尔辛基宣言、知情同意、试验注册、安慰剂使用有限制。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>实验流行病学优缺点与伦理：<br>优点：① 论证强度最强（随机+对照+盲法+前瞻），可确定因果；② 可计算发病率与效应指标；③ 可评价干预措施效果。<br>缺点：① 设计实施复杂、费用高；② 随访长、易失访；③ 伦理限制（不能随机分配有害因素）；④ 样本量大；⑤ 外部真实性有限（人群/条件受限）。<br>伦理问题（多选）：① 赫尔辛基宣言（人体试验伦理原则）；② 知情同意；③ 伦理委员会审批；④ 试验注册（如 ClinicalTrials.gov）；⑤ 安慰剂使用限制（有有效疗法时不能只用安慰剂）；⑥ 受试者权益保护、隐私保密；⑦ 结果完整透明报告。<br>类实验（quasi-experiment）：无随机分组（历史对照、前后对照、非随机同期对照等），论证强度低于 RCT；结果报告应完整透明（按 CONSORT 等规范）。<br>与队列研究比较：实验研究有干预与随机，论证更强；队列研究无干预，伦理限制小、更接近真实世界。</p></div>
-    <div class="kp-e"><b>易错点</b>伦理问题常把"随机化"当伦理问题——随机化本身不是伦理问题，未知情同意才是。</div>
+    <div class="kp-plain"><b>白话解释</b><p>实验研究优点是因果论证最强、能直接算<strong>发病率</strong>；缺点设计严格、费人力、容易失访。伦理要求遵循赫尔辛基宣言、知情同意、试验注册，安慰剂使用要有限制。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>优点：论证最强、可算<strong>发病率</strong>。缺点：设计严、费人力、易失访。伦理：赫尔辛基宣言、知情同意、试验注册、安慰剂使用有限制。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>实验流行病学优缺点与伦理：<br>优点：① 论证强度最强（随机+对照+<strong>盲法</strong>+前瞻），可确定因果；② 可计算<strong>发病率</strong>与效应指标；③ 可评价干预措施效果。<br>缺点：① 设计实施复杂、费用高；② 随访长、易失访；③ 伦理限制（不能随机分配有害因素）；④ 样本量大；⑤ 外部真实性有限（人群/条件受限）。<br>伦理问题（多选）：① 赫尔辛基宣言（人体试验伦理原则）；② 知情同意；③ 伦理委员会审批；④ 试验注册（如 ClinicalTrials.gov）；⑤ 安慰剂使用限制（有有效疗法时不能只用安慰剂）；⑥ 受试者权益保护、隐私保密；⑦ 结果完整透明报告。<br>类实验（quasi-experiment）：无随机分组（历史对照、前后对照、非随机同期对照等），论证强度低于 RCT；结果报告应完整透明（按 CONSORT 等规范）。<br>与队列研究比较：实验研究有干预与随机，论证更强；队列研究无干预，伦理限制小、更接近真实世界。</p></div>
+    <div class="kp-e"><b>易错点</b>伦理问题常把"<strong>随机化</strong>"当伦理问题——<strong>随机化</strong>本身不是伦理问题，未知情同意才是。</div>
     <div class="kp-x"><b>考法示例</b>多选：实验流行病学研究应注意的伦理问题包括。</div>
     
   </div>
@@ -2088,9 +2124,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge listen">了解</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>真实世界研究用的是日常诊疗中产生的数据（电子病历、医保数据、登记库），好处是更贴近实际、外部真实性较好，但数据混杂多，需要严谨设计。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>RWS 基于真实诊疗环境数据（电子病历、医保数据库、注册登记），外部真实性较好，但混杂多、需严谨设计。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>真实世界研究（real-world study，RWS）：<br>概念：在真实医疗环境中，基于真实世界数据（电子病历、医保数据库、注册登记、可穿戴设备）开展的临床研究，评价干预措施在实际条件下的效果（effectiveness）。<br>特点：① 外部真实性好（人群、用药、依从性接近实际）；② 样本量大、时间跨度长；③ 混杂因素多、数据质量参差；④ 多为观察性设计，需倾向性评分、工具变量等方法控制混杂。<br>与 RCT 比较：RCT 内部真实性高（efficacy）、外部真实性有限；RWS 外部真实性高、内部真实性较弱。两者互补。<br>常见设计：回顾性队列、前瞻性注册研究、巢式病例对照。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>真实世界研究用的是日常诊疗中产生的数据（电子病历、医保数据、登记库），好处是更贴近实际、外部真实性较好，但数据<strong>混杂</strong>多，需要严谨设计。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>RWS 基于真实诊疗环境数据（电子病历、医保数据库、注册登记），外部真实性较好，但<strong>混杂</strong>多、需严谨设计。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>真实世界研究（real-world study，RWS）：<br>概念：在真实医疗环境中，基于真实世界数据（电子病历、医保数据库、注册登记、可穿戴设备）开展的临床研究，评价干预措施在实际条件下的效果（effectiveness）。<br>特点：① 外部真实性好（人群、用药、依从性接近实际）；② 样本量大、时间跨度长；③ <strong>混杂</strong>因素多、数据质量参差；④ 多为观察性设计，需倾向性评分、工具变量等方法控制<strong>混杂</strong>。<br>与 RCT 比较：RCT 内部真实性高（efficacy）、外部真实性有限；RWS 外部真实性高、内部真实性较弱。两者互补。<br>常见设计：回顾性队列、前瞻性注册研究、巢式病例对照。</p></div>
     <div class="kp-e"><b>易错点</b>RCT 评价"efficacy（效力）"，RWS 评价"effectiveness（效果）"，中文常混。</div>
     <div class="kp-x"><b>考法示例</b>简答：真实世界研究与随机对照试验的区别与联系。</div>
     
@@ -2121,7 +2157,7 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
         </div>
       </div>
     </div>
-    <details class="drawer teacher"><summary><span class="d-ico">🎙</span><b>老师录音里划的重点</b><small>先听老师怎么说 —— 这一章该背什么、会怎么考（点开看）</small></summary><ul><li>筛检与诊断：筛检用于表面健康人群、快速发现可疑者；诊断用于可疑者确诊，必须用金标准。</li><li>筛检应用条件：疾病危害严重、有可检出早期阶段、有有效治疗方法、筛检方法安全便宜可接受、有足够超前时间。</li><li>金标准=当前公认最可靠的确诊方法（病理、手术、随访）。</li><li>界值降低→灵敏度升高、特异度降低；界值升高→反之。</li><li>真实性指标：灵敏度、特异度、假阴性率、假阳性率、似然比、约登指数、符合率——必考计算。</li><li>预测值：阳性预测值=真阳/所有阳性；阴性预测值=真阴/所有阴性；预测值随患病率变化，灵敏度特异度不变。</li><li>提高筛检效率：选择患病率高的人群、并联试验（灵敏度↑）、串联试验（特异度↑）。</li><li>偏倚：领先时间偏倚、病程长短偏倚、过度诊断偏倚、志愿者偏倚。</li></ul></details>
+    <details class="drawer teacher"><summary><span class="d-ico">🎙</span><b>老师录音里划的重点</b><small>先听老师怎么说 —— 这一章该背什么、会怎么考（点开看）</small></summary><ul><li>筛检与诊断：筛检用于表面健康人群、快速发现可疑者；诊断用于可疑者确诊，必须用金标准。</li><li>筛检应用条件：疾病危害严重、有可检出早期阶段、有有效治疗方法、筛检方法安全便宜可接受、有足够超前时间。</li><li>金标准=当前公认最可靠的确诊方法（病理、手术、随访）。</li><li>界值降低→灵敏度升高、特异度降低；界值升高→反之。</li><li>真实性指标：灵敏度、特异度、假阴性率、假阳性率、似然比、约登指数、符合率——必考计算。</li><li>预测值：阳性预测值=真阳/所有阳性；阴性预测值=真阴/所有阴性；预测值随患病率变化，灵敏度特异度不变。</li><li>提高筛检效率：选择患病率高的人群、并联试验（灵敏度↑）、串联试验（特异度↑）。</li><li>偏倚：领先时间偏倚、病程长短偏倚、过度诊断偏倚、志愿者偏倚。</li><li>老师强调：串联试验提高特异度（减少误诊），并联试验提高灵敏度（减少漏诊）；在高危人群筛查可提高阳性预测值。</li><li>Kappa：Pe=(a+c)(a+b)+(b+d)(c+d) / n²，K=(Po−Pe)/(1−Pe)；0.4~0.75 为中度一致，&gt;0.75 为优。</li><li>筛检四格表：灵敏度=a/(a+c)，特异度=d/(b+d)，PPV=a/(a+b)，NPV=d/(c+d)，约登指数=灵敏度+特异度−1。</li></ul></details>
     <details class="drawer outline-panel"><summary><span class="d-ico">📋</span><b>本章大纲条目</b><small>11 个考点 · 按老师 16 张大纲图逐条列，点开可跳转</small></summary><ol class="outline-list"><li><a href="#kp-7.1"><span class="code">7.1</span>筛检和诊断的区别：筛检是干什么的、要满足什么条件</a><span class="badge must">必背</span></li><li><a href="#kp-7.2"><span class="code">7.2</span>筛检的分类、应用条件和实施原则（简答常考）</a><span class="badge must">必背</span></li><li><a href="#kp-7.3"><span class="code">7.3</span>金标准、研究对象和界值：ROC 曲线怎么用</a><span class="badge must">必背</span></li><li><a href="#kp-7.4"><span class="code">7.4</span>筛检研究对象怎么选？样本量怎么估</a><span class="badge often">常考</span></li><li><a href="#kp-7.5"><span class="code">7.5</span>筛检结果的可靠性：Kappa、变异系数等指标</a><span class="badge must">必背</span></li><li><a href="#kp-7.6"><span class="code">7.6</span>真实性评价：灵敏度、特异度、约登指数怎么算</a><span class="badge must">必背</span></li><li><a href="#kp-7.7"><span class="code">7.7</span>筛检的收益：阳性预测值、生物学效果和经济效益</a><span class="badge often">常考</span></li><li><a href="#kp-7.8"><span class="code">7.8</span>预测值是什么？PPV、NPV 和患病率有什么关系</a><span class="badge must">必背</span></li><li><a href="#kp-7.9"><span class="code">7.9</span>怎么提高筛检效率？选择高危人群、并联、串联</a><span class="badge often">常考</span></li><li><a href="#kp-7.10"><span class="code">7.10</span>联合试验：并联提高灵敏度、串联提高特异度</a><span class="badge must">必背</span></li><li><a href="#kp-7.11"><span class="code">7.11</span>筛检常见偏倚：领先时间偏倚、病程长短偏倚等</a><span class="badge must">必背</span></li></ol></details>
     <div class="block-title"><h3>核心考点</h3><span>点击展开详解（含白话解释）· 共 11 个</span>
       <div class="kp-tools"><button class="link-btn" data-act="expand">展开本章全部</button><button class="link-btn" data-act="collapse">收起</button></div>
@@ -2143,8 +2179,8 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>筛检是在看起来健康的人里撒大网找可疑病人，要求快、便宜、安全；诊断是对可疑者用更准确的方法确认。筛检的前提：疾病严重、有可检出的早期阶段、有有效治疗、试验安全可接受。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>筛检：表面健康人群中查出可疑病人（快速、便宜、无创）；诊断：对可疑者确诊。筛检条件：疾病严重、有可检出期、有有效治疗、试验安全廉价可接受。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>筛检（screening）与诊断（diagnosis）：<br>筛检：用快速、简便、经济的试验，从表面健康的人群中查出可疑患病者（阳性者），再进一步确诊。对象=无症状人群；目的=早发现、早诊断、早治疗。<br>诊断：对已有可疑症状/筛检阳性者进行确诊。对象=可疑病人；目的=明确诊断、指导治疗。<br>筛检应用条件（简答常考）：<br>① 疾病：危害严重、患病率较高、有可识别的早期阶段（可检出期）、有有效治疗、自然史清楚；<br>② 试验：灵敏度/特异度较高、安全、简便、快速、廉价、可被接受；<br>③ 卫生服务：阳性者能得到确诊与治疗、有相应资源。<br>原则：知情同意、保密、阳性者随访、避免过度诊断。</p></div>
-    <div class="kp-e"><b>易错点</b>筛检≠诊断：筛检是"粗筛"（高灵敏度、低成本），诊断是"确诊"（高特异度、金标准）。</div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>筛检（screening）与诊断（diagnosis）：<br>筛检：用快速、简便、经济的试验，从表面健康的人群中查出可疑患病者（阳性者），再进一步确诊。对象=无症状人群；目的=早发现、早诊断、早治疗。<br>诊断：对已有可疑症状/筛检阳性者进行确诊。对象=可疑病人；目的=明确诊断、指导治疗。<br>筛检应用条件（简答常考）：<br>① 疾病：危害严重、<strong>患病率</strong>较高、有可识别的早期阶段（可检出期）、有有效治疗、自然史清楚；<br>② 试验：<strong>灵敏度</strong>/<strong>特异度</strong>较高、安全、简便、快速、廉价、可被接受；<br>③ 卫生服务：阳性者能得到确诊与治疗、有相应资源。<br>原则：知情同意、保密、阳性者随访、避免过度诊断。</p></div>
+    <div class="kp-e"><b>易错点</b>筛检≠诊断：筛检是"粗筛"（高<strong>灵敏度</strong>、低成本），诊断是"确诊"（高<strong>特异度</strong>、金标准）。</div>
     <div class="kp-x"><b>考法示例</b>名解：筛检；简答：筛检的应用条件。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：疾病自然史与筛检时机：在临床前期发现疾病"><img class="zoomable" loading="lazy" src="assets/ppt/ch7_s006.jpg" data-src="assets/ppt/ch7_s006.jpg" data-cap="疾病自然史与筛检时机：在临床前期发现疾病" alt="疾病自然史与筛检时机：在临床前期发现疾病"></button><figcaption><b>FIG. 01</b>疾病自然史与筛检时机：在临床前期发现疾病</figcaption></figure><figure class="fig"><button type="button" aria-label="放大查看：筛检可查出早期病变：从易感期到临床期的干预窗口"><img class="zoomable" loading="lazy" src="assets/ppt/ch7_s009.jpg" data-src="assets/ppt/ch7_s009.jpg" data-cap="筛检可查出早期病变：从易感期到临床期的干预窗口" alt="筛检可查出早期病变：从易感期到临床期的干预窗口"></button><figcaption><b>FIG. 02</b>筛检可查出早期病变：从易感期到临床期的干预窗口</figcaption></figure></div>
   </div>
@@ -2165,9 +2201,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>筛检应用条件：疾病危害大、有可治性、有足够超前时间、有可识别的早期标志；试验要灵敏特异、安全便宜、可接受；人群患病率较高。实施原则：知情同意、保密、阳性者能随访确诊。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>疾病：危害大、有可治性、有足够超前时间、有可识别的早期标志；试验：灵敏特异、安全便宜、可接受；人群：患病率较高。原则：知情同意、保密、阳性者能随访确诊。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>筛检与诊断试验的分类、实施原则：<br>分类：① 按目的：治疗性筛检、预防性筛检、科研性筛检；② 按对象：人群筛检、选择性筛检（高危人群）、机会性筛检；③ 按方法：单项筛检、多项筛检、联合试验。<br>实施原则：<br>① 明确筛检目的与目标人群；<br>② 确定金标准与诊断标准；<br>③ 试验方法标准化（仪器、试剂、操作、判读）；<br>④ 培训操作者、质量控制；<br>⑤ 伦理：知情同意、隐私保护、阳性者转诊；<br>⑥ 评价：真实性、可靠性、收益、成本效果。<br>筛检试验与诊断试验的区别：前者对象为无症状人群、后者为可疑病人；但评价指标（灵敏度、特异度、预测值）相同。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>筛检应用条件：疾病危害大、有可治性、有足够超前时间、有可识别的早期标志；试验要灵敏特异、安全便宜、可接受；人群<strong>患病率</strong>较高。实施原则：知情同意、保密、阳性者能随访确诊。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>疾病：危害大、有可治性、有足够超前时间、有可识别的早期标志；试验：灵敏特异、安全便宜、可接受；人群：<strong>患病率</strong>较高。原则：知情同意、保密、阳性者能随访确诊。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>筛检与诊断试验的分类、实施原则：<br>分类：① 按目的：治疗性筛检、预防性筛检、科研性筛检；② 按对象：人群筛检、选择性筛检（高危人群）、机会性筛检；③ 按方法：单项筛检、多项筛检、联合试验。<br>实施原则：<br>① 明确筛检目的与目标人群；<br>② 确定金标准与诊断标准；<br>③ 试验方法标准化（仪器、试剂、操作、判读）；<br>④ 培训操作者、质量控制；<br>⑤ 伦理：知情同意、隐私保护、阳性者转诊；<br>⑥ 评价：真实性、可靠性、收益、成本效果。<br>筛检试验与诊断试验的区别：前者对象为无症状人群、后者为可疑病人；但评价指标（<strong>灵敏度</strong>、<strong>特异度</strong>、预测值）相同。</p></div>
     <div class="kp-e"><b>易错点</b>筛检试验也可以在病人中评价真实性，但"应用对象"不同，不要混淆"评价"与"应用"。</div>
     <div class="kp-x"><b>考法示例</b>简答：筛检与诊断试验的区别。</div>
     
@@ -2189,8 +2225,8 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>金标准是公认最可靠的诊断方法（如病理、手术、长期随访）。确定界值可用正态分布法、百分位数法；ROC曲线越靠左上越好，AUC越大诊断价值越高。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>金标准＝公认最可靠诊断方法。界值：正态分布法、百分位数法；ROC 曲线越靠左上越好，AUC 越大诊断价值越高。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>金标准与界值确定：<br>1. 金标准（gold standard）：当前医学界公认的、诊断某病最可靠的方法（如病理活检、手术探查、病原培养、长期随访确诊）。作用：作为评价筛检/诊断试验的参照，金标准选择不当会产生错误分类偏倚。<br>2. 研究对象选择：病例组应包含各临床类型（轻、中、重）、早期与晚期；对照组应与病例同源、排除相关疾病；样本量按预期灵敏度/特异度与允许误差估算。<br>3. 界值（cut-off）确定：<br>指标分类：① 客观指标（实验室检测值、影像检查）；② 主观指标（症状、体征等）；③ 半客观指标（需检查者判断）；按数据类型分为定性、定量、半定量指标。<br>① 统计学方法：正态分布法（均值±2SD）、百分位数法（如第 95 百分位）、ROC 曲线法（约登指数最大处）；<br>② 依据医学需要：以不漏诊为主→界值调低（灵敏度高）；以减少误诊为主→界值调高（特异度高）。<br>4. ROC 曲线：以灵敏度为纵轴、1−特异度为横轴；曲线越靠左上、AUC 越大（0.5 无价值、0.7~0.9 中等、&gt;0.9 高），诊断价值越高。</p></div>
-    <div class="kp-e"><b>易错点</b>金标准本身也可能不完美，但必须是"当前公认最可靠"；界值高低与灵敏度/特异度是"此消彼长"关系。</div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>金标准与界值确定：<br>1. 金标准（gold standard）：当前医学界公认的、诊断某病最可靠的方法（如病理活检、手术探查、病原培养、长期随访确诊）。作用：作为评价筛检/诊断试验的参照，金标准选择不当会产生错误分类偏倚。<br>2. 研究对象选择：病例组应包含各临床类型（轻、中、重）、早期与晚期；对照组应与病例同源、排除相关疾病；样本量按预期<strong>灵敏度</strong>/<strong>特异度</strong>与允许误差估算。<br>3. 界值（cut-off）确定：<br>指标分类：① 客观指标（实验室检测值、影像检查）；② 主观指标（症状、体征等）；③ 半客观指标（需检查者判断）；按数据类型分为定性、定量、半定量指标。<br>① 统计学方法：正态分布法（均值±2SD）、百分位数法（如第 95 百分位）、ROC 曲线法（<strong>约登指数</strong>最大处）；<br>② 依据医学需要：以不漏诊为主→界值调低（<strong>灵敏度</strong>高）；以减少误诊为主→界值调高（<strong>特异度</strong>高）。<br>4. ROC 曲线：以<strong>灵敏度</strong>为纵轴、1−<strong>特异度</strong>为横轴；曲线越靠左上、AUC 越大（0.5 无价值、0.7~0.9 中等、&gt;0.9 高），诊断价值越高。</p></div>
+    <div class="kp-e"><b>易错点</b>金标准本身也可能不完美，但必须是"当前公认最可靠"；界值高低与<strong>灵敏度</strong>/<strong>特异度</strong>是"此消彼长"关系。</div>
     <div class="kp-x"><b>考法示例</b>简答：如何确定诊断试验的界值？ROC 曲线的意义。</div>
     
   </div>
@@ -2207,10 +2243,10 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>筛检试验的研究对象要有代表性：病例组要包括各临床类型，对照组与病例同源（都用金标准确诊）。样本量按预期灵敏度/特异度和允许误差估算，还要加10%~20%失访。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>研究对象要有代表性：病例组应含各临床型、对照组与病例同源（金标准确诊）。样本量按预期灵敏度/特异度与允许误差估算，另加 10%~20% 失访。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>研究对象与样本量：<br>1. 病例组：① 经金标准确诊；② 包含各临床型与病程（避免只选典型病例）；③ 来源与目标人群一致。<br>2. 对照组：① 应与病例同源（同一医院/社区）；② 排除所研究疾病及干扰疾病（如相关肿瘤）；③ 代表性好。<br>3. 样本量：根据预期灵敏度/特异度、允许误差、显著性水平估算；一般每组不少于 100 例；另加 10%~20% 失访/不合格。<br>4. 偏倚控制：避免"病例选择偏倚"（只选典型病例）、"疾病谱偏倚"（病例轻重构成不同导致灵敏度差异）、"参考试验偏倚"（金标准判读不独立）。<br>5. 盲法：试验结果判读者不知金标准结果（独立判读）。</p></div>
-    <div class="kp-e"><b>易错点</b>疾病谱偏倚（spectrum bias）：病例组疾病严重程度构成不同，灵敏度/特异度会不同。</div>
+    <div class="kp-plain"><b>白话解释</b><p>筛检试验的研究对象要有代表性：病例组要包括各临床类型，对照组与病例同源（都用金标准确诊）。样本量按预期<strong>灵敏度</strong>/<strong>特异度</strong>和允许误差估算，还要加<strong>10%</strong>~<strong>20%</strong>失访。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>研究对象要有代表性：病例组应含各临床型、对照组与病例同源（金标准确诊）。样本量按预期<strong>灵敏度</strong>/<strong>特异度</strong>与允许误差估算，另加 <strong>10%</strong>~<strong>20%</strong> 失访。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>研究对象与样本量：<br>1. 病例组：① 经金标准确诊；② 包含各临床型与病程（避免只选典型病例）；③ 来源与目标人群一致。<br>2. 对照组：① 应与病例同源（同一医院/社区）；② 排除所研究疾病及干扰疾病（如相关肿瘤）；③ 代表性好。<br>3. 样本量：根据预期<strong>灵敏度</strong>/<strong>特异度</strong>、允许误差、显著性水平估算；一般每组不少于 100 例；另加 <strong>10%</strong>~<strong>20%</strong> 失访/不合格。<br>4. 偏倚控制：避免"病例<strong>选择偏倚</strong>"（只选典型病例）、"疾病谱偏倚"（病例轻重构成不同导致<strong>灵敏度</strong>差异）、"参考试验偏倚"（金标准判读不独立）。<br>5. <strong>盲法</strong>：试验结果判读者不知金标准结果（独立判读）。</p></div>
+    <div class="kp-e"><b>易错点</b>疾病谱偏倚（spectrum bias）：病例组疾病严重程度构成不同，<strong>灵敏度</strong>/<strong>特异度</strong>会不同。</div>
     <div class="kp-x"><b>考法示例</b>简答：筛检试验研究对象选择的原则与常见偏倚。</div>
     
   </div>
@@ -2228,9 +2264,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>可靠性是重复测量结果稳不稳定。定量指标用标准差、变异系数、配对t检验；定性指标用符合率、Kappa（&gt;0.75一致性较好）。影响因素有受试者、试剂/仪器、观察者。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>定量：标准差、变异系数、配对 t 检验；定性：符合率、Kappa（＞0.75 一致性较好）。影响因素：受试者、实验因素（试剂/仪器）、观察者。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>可靠性（reliability，信度）评价：<br>定义：同一试验在相同条件下重复测量，获得相同结果的稳定程度（与真实性/效度不同）。<br>指标：<br>① 定量指标：标准差、变异系数（CV=SD/均值×100%）、配对 t 检验（比较两次测量）、组内相关系数 ICC；<br>② 定性指标：符合率（一致率）、Kappa 值（排除机遇后的一致性；按课件 p71 表：0.61–0.80 高度、0.41–0.60 中度、≤0.40 较差；0.64 属高度一致）。<br>影响因素：① 受试者自身变异（生理波动、状态）；② 实验因素（仪器、试剂、温度、操作）；③ 观察者（判读差异、疲劳）。<br>提高可靠性：标准化操作、统一培训、双人独立判读、重复测量、质控品。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>可靠性是重复测量结果稳不稳定。定量指标用标准差、变异系数、配对t检验；定性指标用<strong>符合率</strong>、<strong>Kappa</strong>（&gt;0.75一致性较好）。影响因素有受试者、试剂/仪器、观察者。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>定量：标准差、变异系数、配对 t 检验；定性：<strong>符合率</strong>、<strong>Kappa</strong>（＞0.75 一致性较好）。影响因素：受试者、实验因素（试剂/仪器）、观察者。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>可靠性（reliability，信度）评价：<br>定义：同一试验在相同条件下重复测量，获得相同结果的稳定程度（与真实性/效度不同）。<br>指标：<br>① 定量指标：标准差、变异系数（CV=SD/均值×<strong>100%</strong>）、配对 t 检验（比较两次测量）、组内相关系数 ICC；<br>② 定性指标：<strong>符合率</strong>（一致率）、<strong>Kappa</strong> 值（排除机遇后的一致性；按课件 p71 表：0.61–0.80 高度、0.41–0.60 中度、≤0.40 较差；0.64 属高度一致）。<br>影响因素：① 受试者自身变异（生理波动、状态）；② 实验因素（仪器、试剂、温度、操作）；③ 观察者（判读差异、疲劳）。<br>提高可靠性：标准化操作、统一培训、双人独立判读、重复测量、质控品。</p></div>
     <div class="kp-e"><b>易错点</b>真实性=测得准不准（与金标准比）；可靠性=测得稳不稳（重复测量比）。两者独立，可以"稳而不准"。</div>
     <div class="kp-x"><b>考法示例</b>名解：可靠性；简答：影响诊断试验可靠性的因素。</div>
     
@@ -2254,11 +2290,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>真实性看测得准不准：灵敏度＝真病人中试验阳性的比例（防漏诊），特异度＝没病的人中试验阴性的比例（防误诊），约登指数＝灵敏度+特异度−1；可靠性看测得稳不稳，用Kappa、变异系数。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>灵敏度＝a/(a+c)（真阳性率，防漏诊）；特异度＝d/(b+d)（真阴性率，防误诊）；约登指数＝灵敏度+特异度−1；似然比＝灵敏度/(1−特异度)。可靠性用 Kappa、变异系数。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>真实性（validity）评价——四格表：<br>                金标准(+)<br>         +       -<br>试验 +   a(真阳)  b(假阳)<br>     -   c(假阴)  d(真阴)<br>① 灵敏度（sensitivity，Sen）＝a/(a+c)：实际患病者中试验阳性的比例（真阳性率）；假阴性率（漏诊率）＝c/(a+c)＝1−Sen。<br>② 特异度（specificity，Spe）＝d/(b+d)：实际未患病者中试验阴性的比例（真阴性率）；假阳性率（误诊率）＝b/(b+d)＝1−Spe。<br>③ 约登指数（Youden's index）＝Sen+Spe−1：越大越好，用于选界值。<br>④ 符合率（粗一致率）＝(a+d)/(a+b+c+d)。<br>⑤ 似然比：阳性似然比 LR+＝Sen/(1−Spe)；阴性似然比 LR−＝(1−Sen)/Spe。LR+&gt;10 或 LR−&lt;0.1 诊断价值大。<br>⑥ 比数积＝(a/c)/(b/d)。<br>关系：灵敏度与特异度通常此消彼长（界值移动）；提高灵敏度→漏诊减少、误诊增加。</p></div>
-    <div class="kp-e"><b>易错点</b>灵敏度分母是"真病人"（a+c），特异度分母是"真非病人"（b+d）；预测值分母才是"试验阳性/阴性者"。</div>
-    <div class="kp-x"><b>考法示例</b>计算：a=80,b=20,c=10,d=90 → Sen=88.9%，Spe=81.8%，Youden=0.707。</div>
+    <div class="kp-plain"><b>白话解释</b><p>真实性看测得准不准：<strong>灵敏度</strong>＝真病人中试验阳性的比例（防漏诊），<strong>特异度</strong>＝没病的人中试验阴性的比例（防误诊），<strong>约登指数</strong>＝<strong>灵敏度</strong>+<strong>特异度</strong>−1；可靠性看测得稳不稳，用<strong>Kappa</strong>、变异系数。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>灵敏度</strong>＝a/(a+c)（真阳性率，防漏诊）；<strong>特异度</strong>＝d/(b+d)（真阴性率，防误诊）；<strong>约登指数</strong>＝<strong>灵敏度</strong>+<strong>特异度</strong>−1；<strong>似然比</strong>＝<strong>灵敏度</strong>/(1−<strong>特异度</strong>)。可靠性用 <strong>Kappa</strong>、变异系数。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>真实性（validity）评价——四格表：<br>                金标准(+)<br>         +       -<br>试验 +   a(真阳)  b(假阳)<br>     -   c(假阴)  d(真阴)<br>① <strong>灵敏度</strong>（sensitivity，Sen）＝a/(a+c)：实际患病者中试验阳性的比例（真阳性率）；假阴性率（漏诊率）＝c/(a+c)＝1−Sen。<br>② <strong>特异度</strong>（specificity，Spe）＝d/(b+d)：实际未患病者中试验阴性的比例（真阴性率）；假阳性率（误诊率）＝b/(b+d)＝1−Spe。<br>③ <strong>约登指数</strong>（Youden's index）＝Sen+Spe−1：越大越好，用于选界值。<br>④ <strong>符合率</strong>（粗一致率）＝(a+d)/(a+b+c+d)。<br>⑤ <strong>似然比</strong>：阳性<strong>似然比</strong> LR+＝Sen/(1−Spe)；阴性<strong>似然比</strong> LR−＝(1−Sen)/Spe。LR+&gt;10 或 LR−&lt;0.1 诊断价值大。<br>⑥ 比数积＝(a/c)/(b/d)。<br>关系：<strong>灵敏度</strong>与<strong>特异度</strong>通常此消彼长（界值移动）；提高<strong>灵敏度</strong>→漏诊减少、误诊增加。</p></div>
+    <div class="kp-e"><b>易错点</b><strong>灵敏度</strong>分母是"真病人"（a+c），<strong>特异度</strong>分母是"真非病人"（b+d）；预测值分母才是"试验阳性/阴性者"。</div>
+    <div class="kp-x"><b>考法示例</b>计算：a=80,b=20,c=10,d=90 → Sen=<strong>88.9%</strong>，Spe=<strong>81.8%</strong>，Youden=0.707。</div>
     
   </div>
 </details>
@@ -2277,9 +2313,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>收益是筛检给人群带来的实际好处：阳性预测值（患病率越高越高）、发现病例数、早期发现带来的寿命延长、成本-效果比等。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>收益＝筛检给人群带来的实际好处：阳性预测值（患病率越高越高）、发现病例数、早期发现带来的寿命延长、成本-效果比。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>收益（yield）评价：<br>定义：筛检试验给人群带来的实际利益，包括发现病例、早期治疗、延长寿命、改善生活质量及成本效果。<br>指标：<br>① 阳性预测值（PPV）与阴性预测值（NPV）——见 7.8；<br>② 发现病例数（检出率）；<br>③ 早期发现带来的生存期延长（需校正领先时间偏倚）；<br>④ 生物学效果（发病率、死亡率下降）；<br>⑤ 卫生经济学效果：成本-效果比（每发现 1 例成本、每延长 1 个生命年成本）、成本-效益比。<br>影响因素：患病率、灵敏度、特异度、人群依从性、随访治疗质量。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>收益是筛检给人群带来的实际好处：<strong>阳性预测值</strong>（<strong>患病率</strong>越高越高）、发现病例数、早期发现带来的寿命延长、成本-效果比等。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>收益＝筛检给人群带来的实际好处：<strong>阳性预测值</strong>（<strong>患病率</strong>越高越高）、发现病例数、早期发现带来的寿命延长、成本-效果比。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>收益（yield）评价：<br>定义：筛检试验给人群带来的实际利益，包括发现病例、早期治疗、延长寿命、改善生活质量及成本效果。<br>指标：<br>① <strong>阳性预测值</strong>（PPV）与<strong>阴性预测值</strong>（NPV）——见 7.8；<br>② 发现病例数（检出率）；<br>③ 早期发现带来的生存期延长（需校正领先时间偏倚）；<br>④ 生物学效果（<strong>发病率</strong>、<strong>死亡率</strong>下降）；<br>⑤ 卫生经济学效果：成本-效果比（每发现 1 例成本、每延长 1 个生命年成本）、成本-效益比。<br>影响因素：<strong>患病率</strong>、<strong>灵敏度</strong>、<strong>特异度</strong>、人群依从性、随访治疗质量。</p></div>
     <div class="kp-e"><b>易错点</b>收益≠真实性：真实性高不一定收益大（如罕见病、无有效治疗）。</div>
     <div class="kp-x"><b>考法示例</b>简答：筛检试验收益评价包括哪些内容？</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：筛检试验流程图：阳性者进入诊断，阴性者定期复查"><img class="zoomable" loading="lazy" src="assets/ppt/ch7_s010.jpg" data-src="assets/ppt/ch7_s010.jpg" data-cap="筛检试验流程图：阳性者进入诊断，阴性者定期复查" alt="筛检试验流程图：阳性者进入诊断，阴性者定期复查"></button><figcaption><b>FIG. 01</b>筛检试验流程图：阳性者进入诊断，阴性者定期复查</figcaption></figure></div>
@@ -2300,11 +2336,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>预测值回答这个结果到底准不准：阳性预测值＝阳性者中真病人比例，阴性预测值＝阴性者中真没病比例。患病率越高，PPV越高、NPV越低；灵敏度高利于排除，特异度高利于确诊。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>阳性预测值＝a/(a+b)，阴性预测值＝d/(c+d)。患病率升高→PPV 升高、NPV 降低；灵敏度高利于排除，特异度高利于确诊。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>预测值（predictive value）：<br>① 阳性预测值 PPV＝a/(a+b)：试验阳性者中真正患病的比例。<br>② 阴性预测值 NPV＝d/(c+d)：试验阴性者中真正未患病的比例。<br>③ 与患病率的关系（必考）：<br>   - 患病率升高 → PPV 升高、NPV 降低；<br>   - 患病率降低 → PPV 降低、NPV 升高。<br>④ 与灵敏度/特异度的关系：灵敏度↑→NPV↑（减少漏诊）；特异度↑→PPV↑（减少误诊）。<br>⑤ 记忆口诀："阳性看特异，阴性看灵敏；患病率越高，阳性越可信。"<br>⑥ 临床意义：预测值是临床医生最关心的"这个阳性结果到底是不是病"。</p></div>
-    <div class="kp-e"><b>易错点</b>PPV 的分母是"所有试验阳性者"，不是"所有病人"；同一试验在不同患病率人群的 PPV 完全不同。</div>
-    <div class="kp-x"><b>考法示例</b>计算：a=80,b=20,c=10,d=90 → PPV=80%，NPV=90%。若患病率降至 1%，PPV 会大幅下降。</div>
+    <div class="kp-plain"><b>白话解释</b><p>预测值回答这个结果到底准不准：<strong>阳性预测值</strong>＝阳性者中真病人比例，<strong>阴性预测值</strong>＝阴性者中真没病比例。<strong>患病率</strong>越高，PPV越高、NPV越低；<strong>灵敏度</strong>高利于排除，<strong>特异度</strong>高利于确诊。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>阳性预测值</strong>＝a/(a+b)，<strong>阴性预测值</strong>＝d/(c+d)。<strong>患病率</strong>升高→PPV 升高、NPV 降低；<strong>灵敏度</strong>高利于排除，<strong>特异度</strong>高利于确诊。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>预测值（predictive value）：<br>① <strong>阳性预测值</strong> PPV＝a/(a+b)：试验阳性者中真正患病的比例。<br>② <strong>阴性预测值</strong> NPV＝d/(c+d)：试验阴性者中真正未患病的比例。<br>③ 与<strong>患病率</strong>的关系（必考）：<br>   - <strong>患病率</strong>升高 → PPV 升高、NPV 降低；<br>   - <strong>患病率</strong>降低 → PPV 降低、NPV 升高。<br>④ 与<strong>灵敏度</strong>/<strong>特异度</strong>的关系：<strong>灵敏度</strong>↑→NPV↑（减少漏诊）；<strong>特异度</strong>↑→PPV↑（减少误诊）。<br>⑤ 记忆口诀："阳性看特异，阴性看灵敏；<strong>患病率</strong>越高，阳性越可信。"<br>⑥ 临床意义：预测值是临床医生最关心的"这个阳性结果到底是不是病"。</p></div>
+    <div class="kp-e"><b>易错点</b>PPV 的分母是"所有试验阳性者"，不是"所有病人"；同一试验在不同<strong>患病率</strong>人群的 PPV 完全不同。</div>
+    <div class="kp-x"><b>考法示例</b>计算：a=80,b=20,c=10,d=90 → PPV=<strong>80%</strong>，NPV=<strong>90%</strong>。若<strong>患病率</strong>降至 <strong>1%</strong>，PPV 会大幅下降。</div>
     
   </div>
 </details>
@@ -2323,11 +2359,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>提高筛检效率的常用办法：选高危人群（患病率高→PPV高、成本低）；用并联提高灵敏度、用串联提高特异度；选灵敏度高的试验。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>①选高危人群：患病率↑→阳性预测值↑、成本↓；②联合试验：并联↑灵敏度、串联↑特异度；③选灵敏度高的试验。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>提高筛检效率的方法：<br>① 选择患病率高的人群（高危人群）：患病率↑→PPV↑、每发现 1 例成本↓；如老年人群、职业暴露人群、有家族史者。<br>② 采用联合试验：<br>   - 并联（平行）试验：几个试验中任一阳性即判阳性 → 灵敏度↑、特异度↓，适合初筛/排除（减少漏诊）；<br>   - 串联（系列）试验：全部试验阳性才判阳性 → 特异度↑、灵敏度↓，适合确诊（减少误诊）。<br>③ 选择灵敏度高的筛检试验（初筛阶段），阳性者再做特异度高的确诊试验。<br>④ 优化界值、提高依从性、加强质量控制。<br>联合试验计算：<br>并联灵敏度＝1−∏(1−Sen_i)；串联灵敏度＝∏Sen_i；特异度同理（并联特异度＝∏Spe_i；串联特异度＝1−∏(1−Spe_i)）。</p></div>
-    <div class="kp-e"><b>易错点</b>并联"提高灵敏度"（宁可错杀）；串联"提高特异度"（宁可放过）。口诀：并联=平行=任一阳性=宽进；串联=系列=全部阳性=严出。</div>
-    <div class="kp-x"><b>考法示例</b>计算：两试验 Sen 各 80%、Spe 各 90%，并联 Sen=96%、Spe=81%；串联 Sen=64%、Spe=99%。</div>
+    <div class="kp-plain"><b>白话解释</b><p>提高筛检效率的常用办法：选高危人群（<strong>患病率</strong>高→PPV高、成本低）；用<strong>并联</strong>提高<strong>灵敏度</strong>、用<strong>串联</strong>提高<strong>特异度</strong>；选<strong>灵敏度</strong>高的试验。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>①选高危人群：<strong>患病率</strong>↑→<strong>阳性预测值</strong>↑、成本↓；②联合试验：<strong>并联</strong>↑<strong>灵敏度</strong>、<strong>串联</strong>↑<strong>特异度</strong>；③选<strong>灵敏度</strong>高的试验。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>提高筛检效率的方法：<br>① 选择<strong>患病率</strong>高的人群（高危人群）：<strong>患病率</strong>↑→PPV↑、每发现 1 例成本↓；如老年人群、职业暴露人群、有家族史者。<br>② 采用联合试验：<br>   - <strong>并联</strong>（平行）试验：几个试验中任一阳性即判阳性 → <strong>灵敏度</strong>↑、<strong>特异度</strong>↓，适合初筛/排除（减少漏诊）；<br>   - <strong>串联</strong>（系列）试验：全部试验阳性才判阳性 → <strong>特异度</strong>↑、<strong>灵敏度</strong>↓，适合确诊（减少误诊）。<br>③ 选择<strong>灵敏度</strong>高的筛检试验（初筛阶段），阳性者再做<strong>特异度</strong>高的确诊试验。<br>④ 优化界值、提高依从性、加强质量控制。<br>联合试验计算：<br><strong>并联</strong><strong>灵敏度</strong>＝1−∏(1−Sen_i)；<strong>串联</strong><strong>灵敏度</strong>＝∏Sen_i；<strong>特异度</strong>同理（<strong>并联</strong><strong>特异度</strong>＝∏Spe_i；<strong>串联</strong><strong>特异度</strong>＝1−∏(1−Spe_i)）。</p></div>
+    <div class="kp-e"><b>易错点</b><strong>并联</strong>"提高<strong>灵敏度</strong>"（宁可错杀）；<strong>串联</strong>"提高<strong>特异度</strong>"（宁可放过）。口诀：<strong>并联</strong>=平行=任一阳性=宽进；<strong>串联</strong>=系列=全部阳性=严出。</div>
+    <div class="kp-x"><b>考法示例</b>计算：两试验 Sen 各 <strong>80%</strong>、Spe 各 <strong>90%</strong>，<strong>并联</strong> Sen=<strong>96%</strong>、Spe=<strong>81%</strong>；<strong>串联</strong> Sen=<strong>64%</strong>、Spe=<strong>99%</strong>。</div>
     
   </div>
 </details>
@@ -2350,11 +2386,11 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>联合试验有两种：并联（几个试验任一阳性就算阳性）→灵敏度高、适合初筛；串联（全部阳性才算阳性）→特异度高、适合确诊。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>并联（平行）＝任一阳性即阳性：灵敏度↑、特异度↓，用于初筛；串联（系列）＝全部阳性才阳性：特异度↑、灵敏度↓，用于确诊。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>联合试验（并联 vs 串联）：<br>并联（parallel test）：<br>- 定义：同时做多个试验，任一阳性即判阳性；<br>- 效应：灵敏度升高（漏诊减少），特异度降低（误诊增加）；<br>- 用途：初筛、排除疾病、急诊。<br>串联（serial test）：<br>- 定义：依次做多个试验，全部阳性才判阳性（前一试验阳性者才做下一试验）；<br>- 效应：特异度升高（误诊减少），灵敏度降低（漏诊增加）；<br>- 用途：确诊、减少不必要的进一步检查。<br>计算（两试验独立）：<br>并联：Sen=1−(1−Sen1)(1−Sen2)；Spe=Spe1×Spe2。<br>串联：Sen=Sen1×Sen2；Spe=1−(1−Spe1)(1−Spe2)。<br>选择原则：以漏诊代价大为主→并联；以误诊代价大为主→串联。</p></div>
-    <div class="kp-e"><b>易错点</b>并联是"或"逻辑，串联是"与"逻辑；很多题把两者灵敏度变化说反。</div>
-    <div class="kp-x"><b>考法示例</b>计算题必考：给出两个试验的 Sen/Spe，求并联/串联后的 Sen/Spe。</div>
+    <div class="kp-plain"><b>白话解释</b><p>联合试验有两种：<strong>并联</strong>（几个试验任一阳性就算阳性）→<strong>灵敏度</strong>高、适合初筛；<strong>串联</strong>（全部阳性才算阳性）→<strong>特异度</strong>高、适合确诊。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span><strong>并联</strong>（平行）＝任一阳性即阳性：<strong>灵敏度</strong>↑、<strong>特异度</strong>↓，用于初筛；<strong>串联</strong>（系列）＝全部阳性才阳性：<strong>特异度</strong>↑、<strong>灵敏度</strong>↓，用于确诊。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>联合试验（<strong>并联</strong> vs <strong>串联</strong>）：<br><strong>并联</strong>（parallel test）：<br>- 定义：同时做多个试验，任一阳性即判阳性；<br>- 效应：<strong>灵敏度</strong>升高（漏诊减少），<strong>特异度</strong>降低（误诊增加）；<br>- 用途：初筛、排除疾病、急诊。<br><strong>串联</strong>（serial test）：<br>- 定义：依次做多个试验，全部阳性才判阳性（前一试验阳性者才做下一试验）；<br>- 效应：<strong>特异度</strong>升高（误诊减少），<strong>灵敏度</strong>降低（漏诊增加）；<br>- 用途：确诊、减少不必要的进一步检查。<br>计算（两试验独立）：<br><strong>并联</strong>：Sen=1−(1−Sen1)(1−Sen2)；Spe=Spe1×Spe2。<br><strong>串联</strong>：Sen=Sen1×Sen2；Spe=1−(1−Spe1)(1−Spe2)。<br>选择原则：以漏诊代价大为主→<strong>并联</strong>；以误诊代价大为主→<strong>串联</strong>。</p></div>
+    <div class="kp-e"><b>易错点</b><strong>并联</strong>是"或"逻辑，<strong>串联</strong>是"与"逻辑；很多题把两者<strong>灵敏度</strong>变化说反。</div>
+    <div class="kp-x"><b>考法示例</b>计算题必考：给出两个试验的 Sen/Spe，求<strong>并联</strong>/<strong>串联</strong>后的 Sen/Spe。</div>
     
   </div>
 </details>
@@ -2374,8 +2410,8 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>筛检常见偏倚：领先时间偏倚（提前诊断看起来活得更久，其实只是更早发现）、病程长短偏倚（筛检容易查出进展慢的病）、过度诊断（查出不会造成危害的病）、志愿者偏倚。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>领先时间偏倚（筛检提前诊断，似延长生存）；病程长短偏倚（筛检易查出进展慢者）；过度诊断；志愿者偏倚。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>筛检效果评价中常见偏倚：<br>① 领先时间偏倚（lead-time bias）：筛检使诊断提前，从诊断到死亡的时间"看似延长"，实际生存期未变。<br>② 病程长短偏倚（length bias）：筛检更容易发现进展慢、病程长的病例，预后较好，导致筛检"效果虚高"。<br>③ 过度诊断偏倚（overdiagnosis bias）：检出永不引起症状/死亡的病变（如惰性肿瘤），人为增加患病率、夸大生存率。<br>④ 志愿者偏倚：参加筛检者本身健康意识强、预后好。<br>⑤ 参考试验偏倚：金标准判读不独立。<br>⑥ 永恒时间偏倚（immortal time bias）：分组或暴露定义中包含一段不可能发生结局的时间，使暴露组生存被人为延长、效应被夸大。<br>控制：以死亡率（而非生存率）评价筛检效果、随机对照试验、校正领先时间。</p></div>
-    <div class="kp-e"><b>易错点</b>评价筛检是否真正有效，金标准是"人群死亡率下降"，不是"5 年生存率提高"（后者易受领先时间与过度诊断影响）。</div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>筛检效果评价中常见偏倚：<br>① 领先时间偏倚（lead-time bias）：筛检使诊断提前，从诊断到死亡的时间"看似延长"，实际生存期未变。<br>② 病程长短偏倚（length bias）：筛检更容易发现进展慢、病程长的病例，预后较好，导致筛检"效果虚高"。<br>③ 过度诊断偏倚（overdiagnosis bias）：检出永不引起症状/死亡的病变（如惰性肿瘤），人为增加<strong>患病率</strong>、夸大生存率。<br>④ 志愿者偏倚：参加筛检者本身健康意识强、预后好。<br>⑤ 参考试验偏倚：金标准判读不独立。<br>⑥ 永恒时间偏倚（immortal time bias）：分组或暴露定义中包含一段不可能发生结局的时间，使暴露组生存被人为延长、效应被夸大。<br>控制：以<strong>死亡率</strong>（而非生存率）评价筛检效果、随机对照试验、校正领先时间。</p></div>
+    <div class="kp-e"><b>易错点</b>评价筛检是否真正有效，金标准是"人群<strong>死亡率</strong>下降"，不是"5 年生存率提高"（后者易受领先时间与过度诊断影响）。</div>
     <div class="kp-x"><b>考法示例</b>简答：筛检效果评价中的偏倚及控制。</div>
     
   </div>
@@ -2496,9 +2532,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>预后研究常见偏倚：零点偏倚（起点不统一，病人处于病程不同阶段）、集合偏倚（只纳入存活者）、失访偏倚、信息偏倚。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>零点偏倚（起点不统一，病人处于病程不同阶段）；集合偏倚（存活队列偏倚，只纳入存活者）；失访偏倚；信息偏倚。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>预后研究常见偏倚：<br>① 零点偏倚（zero-time bias）：研究对象进入研究的时间（零点）不统一，病人处于病程不同阶段，导致结局差异。控制：统一以首次诊断/治疗日为起点。<br>② 集合偏倚（assembly bias）：收集的病例组因来源/纳入方式不同而不具代表性（如只选存活者）。<br>③ 存活队列偏倚（survival cohort bias）：只研究存活到某时点的病人，排除了早期死亡者，高估生存。<br>④ 失访偏倚：失访者预后可能与未失访者不同。<br>⑤ 信息偏倚：结局测量标准不一致、回忆偏倚。<br>⑥ 领先时间偏倚：早诊断使生存期"假性延长"。<br>控制：统一零点、完整随访、随机抽样、多中心、盲法判定结局。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>预后研究常见偏倚：零点偏倚（起点不统一，病人处于病程不同阶段）、集合偏倚（只纳入存活者）、<strong>失访偏倚</strong>、<strong>信息偏倚</strong>。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>零点偏倚（起点不统一，病人处于病程不同阶段）；集合偏倚（存活队列偏倚，只纳入存活者）；<strong>失访偏倚</strong>；<strong>信息偏倚</strong>。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>预后研究常见偏倚：<br>① 零点偏倚（zero-time bias）：研究对象进入研究的时间（零点）不统一，病人处于病程不同阶段，导致结局差异。控制：统一以首次诊断/治疗日为起点。<br>② 集合偏倚（assembly bias）：收集的病例组因来源/纳入方式不同而不具代表性（如只选存活者）。<br>③ 存活队列偏倚（survival cohort bias）：只研究存活到某时点的病人，排除了早期死亡者，高估生存。<br>④ <strong>失访偏倚</strong>：失访者预后可能与未失访者不同。<br>⑤ <strong>信息偏倚</strong>：结局测量标准不一致、<strong>回忆偏倚</strong>。<br>⑥ 领先时间偏倚：早诊断使生存期"假性延长"。<br>控制：统一零点、完整随访、随机抽样、多中心、<strong>盲法</strong>判定结局。</p></div>
     <div class="kp-e"><b>易错点</b>零点偏倚与领先时间偏倚不同：零点偏倚是"起点不统一"，领先时间是"诊断提前"。</div>
     <div class="kp-x"><b>考法示例</b>简答：预后研究常见偏倚及控制。</div>
     
@@ -2519,9 +2555,9 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>结局事件发生率＝某种结局事件数÷随访人数。缓解率、治愈率、复发率、致残率、病死率都是不同结局，注意分母是随访人群而不是全人群。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>结局事件发生率＝某结局事件数/随访人数；缓解率、治愈率、复发率、致残率、病死率分别对应不同结局，注意分母是随访人群而非全人群。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>结局事件发生率（五种结局率）：<br>① 缓解率＝缓解人数/接受治疗人数×100%（缓解=症状/体征消失）；<br>② 治愈率＝治愈人数/治疗人数×100%；<br>③ 复发率＝复发人数/随访人数×100%；<br>④ 致残率＝致残人数/随访人数×100%；<br>⑤ 病死率＝死亡人数/患病（随访）人数×100%。<br>⑥ 病情变化指标：缓解、好转、恶化、复发、转移、并发症等，用发生频率与时间描述病情的动态变化。<br>注意：分母是随访人群（同病、同期），不是全人群；不同结局需明确定义与观察期。<br>此外：生存率、生存曲线、中位生存时间用于生存分析。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>结局事件发生率＝某种结局事件数÷随访人数。缓解率、治愈率、复发率、致残率、<strong>病死率</strong>都是不同结局，注意分母是随访人群而不是全人群。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>结局事件发生率＝某结局事件数/随访人数；缓解率、治愈率、复发率、致残率、<strong>病死率</strong>分别对应不同结局，注意分母是随访人群而非全人群。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>结局事件发生率（五种结局率）：<br>① 缓解率＝缓解人数/接受治疗人数×<strong>100%</strong>（缓解=症状/体征消失）；<br>② 治愈率＝治愈人数/治疗人数×<strong>100%</strong>；<br>③ 复发率＝复发人数/随访人数×<strong>100%</strong>；<br>④ 致残率＝致残人数/随访人数×<strong>100%</strong>；<br>⑤ <strong>病死率</strong>＝死亡人数/患病（随访）人数×<strong>100%</strong>。<br>⑥ 病情变化指标：缓解、好转、恶化、复发、转移、并发症等，用发生频率与时间描述病情的动态变化。<br>注意：分母是随访人群（同病、同期），不是全人群；不同结局需明确定义与观察期。<br>此外：生存率、生存曲线、中位生存时间用于生存分析。</p></div>
     <div class="kp-e"><b>易错点</b>缓解≠治愈：缓解是暂时控制，治愈是根治；复发率的分母是"随访人数"（含已治愈者）。</div>
     <div class="kp-x"><b>考法示例</b>简答：预后结局评价常用指标有哪些？</div>
     
@@ -2544,10 +2580,10 @@ RCT 为什么是金标准：随机化均衡混杂、盲法减少偏倚、对照�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>常用指标：结局事件发生率、生存率、中位生存时间。分析：寿命表法（大样本分组）、Kaplan-Meier（小样本逐个算生存曲线）、Log-rank（比较组间生存曲线）、Cox回归（多因素，得HR）。截尾数据是失访或到随访结束仍未发生结局。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>指标：结局事件发生率、生存率、中位生存时间。分析：寿命表法（大样本分组）、Kaplan-Meier（小样本逐个）、Log-rank 比较组间、Cox 回归多因素（HR）。截尾数据＝失访或未发生结局。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>生存分析（survival analysis）：<br>1. 基本概念：生存时间（从起点到结局事件的时间）；终点事件（死亡、复发等）；截尾（censored，随访结束时未发生结局或失访）。<br>2. 生存率：观察对象活过 t 时刻的概率 S(t)。<br>3. 生存曲线：以时间为横轴、生存率为纵轴。<br>4. 分析方法：<br>① 寿命表法（life table）：大样本、按时间区间分组计算（如逐年）；<br>② Kaplan-Meier 法（K-M）：小样本、逐个事件计算，可绘制阶梯曲线，最常用；<br>③ Log-rank 检验：比较两组或多组生存曲线是否有差异（非参数）；<br>④ Cox 比例风险模型：多因素分析，输出风险比 HR（hazard ratio），可校正混杂；要求比例风险假设（PH 假设）。<br>5. 指标：中位生存时间（生存率降至 50% 的时间）、期望（平均）生存时间、5 年生存率。<br>6. 注意：比较生存率前需校正年龄/病期等；截尾数据不能简单删除。</p></div>
-    <div class="kp-e"><b>易错点</b>Log-rank 只做单因素组间比较；Cox 可多因素。HR 与 RR 含义不同：HR 是瞬时风险比。</div>
+    <div class="kp-plain"><b>白话解释</b><p>常用指标：结局事件发生率、生存率、中位生存时间。分析：寿命表法（大样本分组）、Kaplan-Meier（小样本逐个算生存曲线）、Log-rank（比较组间生存曲线）、Cox回归（多因素，得<strong>HR</strong>）。截尾数据是失访或到随访结束仍未发生结局。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>指标：结局事件发生率、生存率、中位生存时间。分析：寿命表法（大样本分组）、Kaplan-Meier（小样本逐个）、Log-rank 比较组间、Cox 回归多因素（<strong>HR</strong>）。截尾数据＝失访或未发生结局。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>生存分析（survival analysis）：<br>1. 基本概念：生存时间（从起点到结局事件的时间）；终点事件（死亡、复发等）；截尾（censored，随访结束时未发生结局或失访）。<br>2. 生存率：观察对象活过 t 时刻的概率 S(t)。<br>3. 生存曲线：以时间为横轴、生存率为纵轴。<br>4. 分析方法：<br>① 寿命表法（life table）：大样本、按时间区间分组计算（如逐年）；<br>② Kaplan-Meier 法（K-M）：小样本、逐个事件计算，可绘制阶梯曲线，最常用；<br>③ Log-rank 检验：比较两组或多组生存曲线是否有差异（非参数）；<br>④ Cox 比例风险模型：多因素分析，输出风险比 <strong>HR</strong>（hazard ratio），可校正<strong>混杂</strong>；要求比例风险假设（PH 假设）。<br>5. 指标：中位生存时间（生存率降至 <strong>50%</strong> 的时间）、期望（平均）生存时间、5 年生存率。<br>6. 注意：比较生存率前需校正年龄/病期等；截尾数据不能简单删除。</p></div>
+    <div class="kp-e"><b>易错点</b>Log-rank 只做单因素组间比较；Cox 可多因素。<strong>HR</strong> 与 <strong>RR</strong> 含义不同：<strong>HR</strong> 是瞬时风险比。</div>
     <div class="kp-x"><b>考法示例</b>简答：Kaplan-Meier 法与寿命表法的区别；Cox 回归的用途与前提。</div>
     
   </div>
@@ -2716,7 +2752,7 @@ PICOS：在 PICO 基础上加 S（study design）研究设计。
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>证据强度从高到低一般是：系统评价/Meta＞随机对照试验＞队列＞病例对照＞横断面＞病例报告＞专家意见。评价证据看内部真实性、外部真实性、临床适用性。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>证据强度：系统评价/Meta＞随机对照试验＞队列＞病例对照＞横断面＞病例报告＞专家意见。评价三方面：内部真实性、外部真实性、临床适用性。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>证据分级与评价：<br>1. 证据等级（常用）：<br>① 系统评价/Meta 分析（最高）；<br>② 随机对照试验（RCT）；<br>③ 队列研究；<br>④ 病例对照研究；<br>⑤ 横断面研究；<br>⑥ 病例报告/专家意见（最低）。<br>2. 分级体系：OCEBM（牛津证据分级）、GRADE（推荐分级的评估、制定与评价）——GRADE 将证据质量分为高、中、低、极低，并给出推荐强度（强/弱）。<br>3. 证据评价三方面：<br>① 内部真实性（internal validity）：研究设计是否严谨、偏倚控制如何（随机、盲法、随访、分析）；<br>② 外部真实性（external validity/generalizability）：结果能否推广到其他人群/场景；<br>③ 临床适用性：对具体病人是否适用（利弊、成本、价值观）。<br>4. 评价工具：RCT 用 Cochrane 偏倚风险工具；系统评价用 AMSTAR；观察性研究用 Newcastle-Ottawa 量表。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>证据分级与评价：<br>1. 证据等级（常用）：<br>① 系统评价/Meta 分析（最高）；<br>② 随机对照试验（RCT）；<br>③ 队列研究；<br>④ 病例对照研究；<br>⑤ 横断面研究；<br>⑥ 病例报告/专家意见（最低）。<br>2. 分级体系：OCEBM（牛津证据分级）、GRADE（推荐分级的评估、制定与评价）——GRADE 将证据质量分为高、中、低、极低，并给出推荐强度（强/弱）。<br>3. 证据评价三方面：<br>① 内部真实性（internal validity）：研究设计是否严谨、偏倚控制如何（随机、<strong>盲法</strong>、随访、分析）；<br>② 外部真实性（external validity/generalizability）：结果能否推广到其他人群/场景；<br>③ 临床适用性：对具体病人是否适用（利弊、成本、价值观）。<br>4. 评价工具：RCT 用 Cochrane 偏倚风险工具；系统评价用 AMSTAR；观察性研究用 Newcastle-Ottawa 量表。</p></div>
     <div class="kp-e"><b>易错点</b>内部真实性=研究本身可靠；外部真实性=能否推广；两者不能互相替代。</div>
     <div class="kp-x"><b>考法示例</b>简答：如何评价一篇临床研究证据的质量？</div>
     
@@ -2767,7 +2803,7 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>系统评价是按预定方案全面检索、严格评价后合并；Meta分析是其中的定量合并部分。要做同质性检验（Q、I²），用森林图展示结果，用漏斗图查发表偏倚。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>系统评价＝按预设方案全面检索、严格评价后定量或定性合并；Cochrane 是国际协作网。Meta 分析要求同质性，用森林图、异质性 I²、漏斗图查发表偏倚。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>Meta 分析：<br>定义：用统计学方法对多个独立研究的结果进行定量合并，得出总体效应估计。<br>前提：研究间具有"同质性"（临床同质、方法同质、统计同质）。<br>关键指标：<br>① 效应量：二分类变量用 RR/OR/RD，连续变量用均数差（MD）/标准化均数差（SMD）；<br>② 异质性：Q 检验（P&lt;0.1 有异质性）、I² 统计量（I²&lt;25% 低、25%~50% 中、&gt;50% 高）；<br>③ 合并模型：固定效应模型（同质）、随机效应模型（异质）；<br>④ 森林图：展示各研究效应量、置信区间、合并效应、权重；<br>⑤ 发表偏倚：漏斗图（不对称提示偏倚）、Egger 检验、Begg 检验；<br>⑥ 敏感性分析：剔除低质量研究/改变模型后结果是否稳定；亚组分析：按特征分层。<br>注意：Meta 分析不能纠正原始研究的偏倚（"garbage in, garbage out"）。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>Meta 分析：<br>定义：用统计学方法对多个独立研究的结果进行定量合并，得出总体效应估计。<br>前提：研究间具有"同质性"（临床同质、方法同质、统计同质）。<br>关键指标：<br>① 效应量：二分类变量用 <strong>RR</strong>/<strong>OR</strong>/RD，连续变量用均数差（MD）/标准化均数差（SMD）；<br>② 异质性：Q 检验（P&lt;0.1 有异质性）、I² 统计量（I²&lt;<strong>25%</strong> 低、<strong>25%</strong>~<strong>50%</strong> 中、&gt;<strong>50%</strong> 高）；<br>③ 合并模型：固定效应模型（同质）、随机效应模型（异质）；<br>④ 森林图：展示各研究效应量、置信区间、合并效应、权重；<br>⑤ 发表偏倚：漏斗图（不对称提示偏倚）、Egger 检验、Begg 检验；<br>⑥ 敏感性分析：剔除低质量研究/改变模型后结果是否稳定；亚组分析：按特征分层。<br>注意：Meta 分析不能纠正原始研究的偏倚（"garbage in, garbage out"）。</p></div>
     <div class="kp-e"><b>易错点</b>异质性大时不能强行合并，应做亚组/敏感性分析或定性描述；I² 是比例不是检验。</div>
     <div class="kp-x"><b>考法示例</b>简答：Meta 分析的步骤与异质性处理；名解：发表偏倚、森林图。</div>
     
@@ -2836,7 +2872,7 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>遗传流行病学研究人群中疾病与遗传因素、环境因素及它们的交互作用，探索遗传基础和防制策略。核心观点：疾病有遗传基础，但常受环境修饰。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>研究人群中疾病与遗传因素的分布、遗传—环境交互及其防制。核心假说：疾病有遗传基础且受环境修饰。应用：遗传咨询、再发风险估计、风险预测。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>遗传流行病学（genetic epidemiology）：<br>定义：研究人群中疾病与遗传因素、环境因素及其交互作用的分布规律，以及遗传性疾病的防制策略。<br>研究对象：人群（家系、双生子、特定人群）。<br>研究内容：① 疾病在人群/家系中的分布；② 遗传因素的作用（遗传度）；③ 环境因素的作用；④ 基因-环境交互；⑤ 遗传咨询与再发风险估计。<br>核心假说：疾病由遗传易感性与环境因素共同决定；遗传变异影响个体对疾病的易感性。<br>特有研究方法：家系研究、双生子研究、领养研究、分离分析、连锁分析、关联研究（候选基因/GWAS）、孟德尔随机化。<br>应用：遗传咨询、再发风险估计、风险预测、药物基因组学。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>遗传流行病学（genetic epidemiology）：<br>定义：研究人群中疾病与遗传因素、环境因素及其交互作用的分布规律，以及遗传性疾病的防制策略。<br>研究对象：人群（家系、双生子、特定人群）。<br>研究内容：① 疾病在人群/家系中的分布；② 遗传因素的作用（<strong>遗传度</strong>）；③ 环境因素的作用；④ 基因-环境交互；⑤ 遗传咨询与再发风险估计。<br>核心假说：疾病由遗传易感性与环境因素共同决定；遗传变异影响个体对疾病的易感性。<br>特有研究方法：家系研究、双生子研究、领养研究、分离分析、连锁分析、关联研究（候选基因/GWAS）、孟德尔<strong>随机化</strong>。<br>应用：遗传咨询、再发风险估计、风险预测、药物基因组学。</p></div>
     <div class="kp-e"><b>易错点</b>遗传流行病学的研究单位可以是人群、家系、双生子，不限于"基因"。</div>
     <div class="kp-x"><b>考法示例</b>名解：遗传流行病学；简答：遗传流行病学的研究内容与方法。</div>
     
@@ -2880,10 +2916,10 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>遗传流行病学的工具：家系研究（看家族聚集）、双生子研究（估计遗传度）、领养研究、分离分析（是否符合单基因遗传）、连锁分析、关联研究/GWAS、孟德尔随机化。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>家系研究（家族聚集）、双生子（遗传度）、领养研究、分离分析、连锁分析、关联研究/GWAS、孟德尔随机化。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>遗传流行病学特有研究方法（各解决什么问题）：<br>① 家系研究（family study）：研究患者亲属的患病率是否高于一般人群——判断家族聚集性；<br>② 双生子研究（twin study）：比较同卵（MZ）与异卵（DZ）双生子的同病率（一致率）——估计遗传度；MZ 一致率显著高于 DZ 提示遗传作用；<br>③ 领养研究（adoption study）：比较被领养者与亲生父母/养父母的相似性——区分遗传与环境；<br>④ 分离分析（segregation analysis）：判断是否符合单基因遗传模式；<br>⑤ 连锁分析（linkage analysis）：定位致病基因（家系中标记与疾病共分离）；<br>⑥ 关联研究（association study）：候选基因/全基因组关联（GWAS）比较病例与对照的等位基因频率；<br>⑦ 孟德尔随机化（MR）：用基因变异作为工具变量推断暴露与结局的因果。<br>记忆：家系看聚集、双生看遗传度、领养分环境、分离定模式、连锁定位、关联找基因、MR 推因果。</p></div>
-    <div class="kp-e"><b>易错点</b>双生子研究估计遗传度：遗传度 h²=2(r_MZ−r_DZ)（同病率相关）；MZ 一致率=100% 不一定是纯遗传（共享环境）。</div>
+    <div class="kp-plain"><b>白话解释</b><p>遗传流行病学的工具：家系研究（看家族聚集）、双生子研究（估计<strong>遗传度</strong>）、领养研究、分离分析（是否符合单基因遗传）、连锁分析、关联研究/GWAS、孟德尔<strong>随机化</strong>。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>家系研究（家族聚集）、双生子（<strong>遗传度</strong>）、领养研究、分离分析、连锁分析、关联研究/GWAS、孟德尔<strong>随机化</strong>。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>遗传流行病学特有研究方法（各解决什么问题）：<br>① 家系研究（family study）：研究患者亲属的<strong>患病率</strong>是否高于一般人群——判断家族聚集性；<br>② 双生子研究（twin study）：比较同卵（MZ）与异卵（DZ）双生子的同病率（一致率）——估计<strong>遗传度</strong>；MZ 一致率显著高于 DZ 提示遗传作用；<br>③ 领养研究（adoption study）：比较被领养者与亲生父母/养父母的相似性——区分遗传与环境；<br>④ 分离分析（segregation analysis）：判断是否符合单基因遗传模式；<br>⑤ 连锁分析（linkage analysis）：定位致病基因（家系中标记与疾病共分离）；<br>⑥ 关联研究（association study）：候选基因/全基因组关联（GWAS）比较病例与对照的等位基因频率；<br>⑦ 孟德尔<strong>随机化</strong>（MR）：用基因变异作为工具变量推断暴露与结局的因果。<br>记忆：家系看聚集、双生看<strong>遗传度</strong>、领养分环境、分离定模式、连锁定位、关联找基因、MR 推因果。</p></div>
+    <div class="kp-e"><b>易错点</b>双生子研究估计<strong>遗传度</strong>：<strong>遗传度</strong> h²=2(r_MZ−r_DZ)（同病率相关）；MZ 一致率=<strong>100%</strong> 不一定是纯遗传（共享环境）。</div>
     <div class="kp-x"><b>考法示例</b>简答：遗传流行病学的研究方法及其作用。</div>
     
   </div>
@@ -2946,7 +2982,7 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>表型是可观察到的性状，基因型是遗传组成。外显率＝携带致病基因的人中真正表现出疾病的比例（有没有病）；表现度＝患病后表现轻重程度（病得重不重）。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>表型＝可观察性状；基因型＝遗传组成。外显率＝携带致病基因者中表现型者的比例（有无表达）；表现度＝表达程度轻重。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>表型、基因型、外显率、表现度：<br>① 表型（phenotype）：个体可观察到的性状（形态、生理、生化、行为）。<br>② 基因型（genotype）：个体所携带的等位基因组合（如 AA、Aa、aa）。<br>③ 外显率（penetrance）：携带致病基因的个体中，实际表现出相应表型的比例（"有没有表现"）。完全外显=100%，不完全外显&lt;100%。<br>④ 表现度（expressivity）：表现型个体中，症状的严重程度/表现形式（"表现得重不重"）。<br>关系：外显率是"质"（是否发病），表现度是"量"（轻重）。<br>例：某显性致病基因携带者 80% 出现症状→外显率 80%；出现症状者中有的轻有的重→表现度不同。<br>临床意义：不完全外显使家系分析复杂，可表现为"隔代遗传"。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>表型、基因型、外显率、表现度：<br>① 表型（phenotype）：个体可观察到的性状（形态、生理、生化、行为）。<br>② 基因型（genotype）：个体所携带的等位基因组合（如 AA、Aa、aa）。<br>③ 外显率（penetrance）：携带致病基因的个体中，实际表现出相应表型的比例（"有没有表现"）。完全外显=<strong>100%</strong>，不完全外显&lt;<strong>100%</strong>。<br>④ 表现度（expressivity）：表现型个体中，症状的严重程度/表现形式（"表现得重不重"）。<br>关系：外显率是"质"（是否发病），表现度是"量"（轻重）。<br>例：某显性致病基因携带者 <strong>80%</strong> 出现症状→外显率 <strong>80%</strong>；出现症状者中有的轻有的重→表现度不同。<br>临床意义：不完全外显使家系分析复杂，可表现为"隔代遗传"。</p></div>
     <div class="kp-e"><b>易错点</b>外显率与表现度：外显率=发不发病的比例；表现度=发病者的严重程度。</div>
     <div class="kp-x"><b>考法示例</b>名解：外显率、表现度；简答：两者区别。</div>
     
@@ -2968,7 +3004,7 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
     <div class="kp-plain"><b>白话解释</b><p>显性、隐性、共显性描述等位基因如何表现；单基因病遵循分离和自由组合定律；多基因性状常呈连续分布。常染色体病如PKU；伴性遗传如X连锁：男多于女、无男传男。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>显性、隐性、共显性；剂量依赖的加性作用。单一位点遵循分离与自由组合定律；多位点/多基因呈连续分布（数量性状）。常染色体病（如 PKU）与伴性遗传（X 连锁：男多于女、无男传男）。</p>
     <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>显隐性、孟德尔式遗传与染色体病：<br>① 显性（dominant）：杂合子即表现性状（Aa 发病）；隐性（recessive）：只有纯合子才表现（aa 发病）；共显性（codominant）：杂合子同时表现两种等位基因产物（如 AB 血型）。<br>② 单一位点孟德尔遗传：常染色体显性（AD）、常染色体隐性（AR）、X 连锁显性（XD）、X 连锁隐性（XR）、Y 连锁。<br>③ 多位点/多基因遗传：多个基因累加，呈连续分布（身高、血压），见 10.8。<br>④ 常染色体疾病：AD 如亨廷顿舞蹈病、家族性高胆固醇血症；AR 如 PKU、白化病、囊性纤维化。<br>⑤ 伴性遗传：X 连锁隐性（血友病、红绿色盲）——男多于女、无男传男、交叉遗传；X 连锁显性（抗维生素 D 佝偻病）——女多于男、父病女必病。<br>⑥ 系谱分析（pedigree analysis）：绘制家系图，判断遗传方式。</p></div>
-    <div class="kp-e"><b>易错点</b>常染色体显性"代代相传、男女均等"；常染色体隐性"隔代、近亲婚配多见"；X 隐性"男多女少、母传子"。</div>
+    <div class="kp-e"><b>易错点</b>常染色体显性"代代相传、男女均等"；常染色体隐性"隔代、<strong>近亲婚配</strong>多见"；X 隐性"男多女少、母传子"。</div>
     <div class="kp-x"><b>考法示例</b>简答：如何通过系谱判断遗传方式？</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：系谱图与三种遗传方式"><img class="zoomable" loading="lazy" src="assets/ppt/t09_pedigree.jpg" data-src="assets/ppt/t09_pedigree.jpg" data-cap="系谱图与三种遗传方式" alt="系谱图与三种遗传方式"></button><figcaption><b>FIG. 01</b>系谱图与三种遗传方式</figcaption></figure></div>
   </div>
@@ -2986,11 +3022,11 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
     <span class="badge often">常考</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>多基因遗传是多个基因加环境共同作用，性状常呈连续（正态）分布；亲属越远患病率越低；阈值模型：易患性超过阈值就发病。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>多基因＋环境→连续分布（正态）；亲属患病率随亲缘越远而下降；阈值模型：易患性超过阈值即发病。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>多基因遗传（polygenic inheritance）：<br>① 由多个基因（微效基因）共同作用，每个基因效应微小、可累加；<br>② 加上环境因素，性状呈连续分布（正态/近似正态）——数量性状；<br>③ 亲属患病率随亲缘系数下降而下降：一级亲属（父母、子女、同胞）＞二级亲属（祖父母、叔伯、姑舅）＞三级亲属（表兄妹）；<br>④ 阈值模型（threshold model）：个体"易患性"由遗传+环境决定，超过阈值即发病；阈值固定时，群体患病率决定个体风险；<br>⑤ 再发风险特点：患者一级亲属再发风险≈群体患病率的平方根（Edwards 公式，适用于常见多基因病）；病情越重、亲属越多、再发风险越高。<br>⑥ 与单基因病区别：无明确孟德尔分离比、家族聚集但非代代相传、近亲婚配增加风险但不如 AR 明显。</p></div>
-    <div class="kp-e"><b>易错点</b>多基因病一级亲属再发风险约等于"一般人群患病率的平方根"（如人群 1%，一级亲属约 10%）。</div>
-    <div class="kp-x"><b>考法示例</b>简答：多基因遗传的特点；计算：人群患病率 1/10000，一级亲属再发风险约 1/100。</div>
+    <div class="kp-plain"><b>白话解释</b><p>多基因遗传是多个基因加环境共同作用，性状常呈连续（正态）分布；亲属越远<strong>患病率</strong>越低；阈值模型：易患性超过阈值就发病。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>多基因＋环境→连续分布（正态）；亲属<strong>患病率</strong>随亲缘越远而下降；阈值模型：易患性超过阈值即发病。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>多基因遗传（polygenic inheritance）：<br>① 由多个基因（微效基因）共同作用，每个基因效应微小、可累加；<br>② 加上环境因素，性状呈连续分布（正态/近似正态）——数量性状；<br>③ 亲属<strong>患病率</strong>随亲缘系数下降而下降：一级亲属（父母、子女、同胞）＞二级亲属（祖父母、叔伯、姑舅）＞三级亲属（表兄妹）；<br>④ 阈值模型（threshold model）：个体"易患性"由遗传+环境决定，超过阈值即发病；阈值固定时，群体<strong>患病率</strong>决定个体风险；<br>⑤ 再发风险特点：患者一级亲属再发风险≈群体<strong>患病率</strong>的平方根（Edwards 公式，适用于常见多基因病）；病情越重、亲属越多、再发风险越高。<br>⑥ 与单基因病区别：无明确孟德尔分离比、家族聚集但非代代相传、<strong>近亲婚配</strong>增加风险但不如 AR 明显。</p></div>
+    <div class="kp-e"><b>易错点</b>多基因病一级亲属再发风险约等于"一般人群<strong>患病率</strong>的平方根"（如人群 <strong>1%</strong>，一级亲属约 <strong>10%</strong>）。</div>
+    <div class="kp-x"><b>考法示例</b>简答：多基因遗传的特点；计算：人群<strong>患病率</strong> 1/10000，一级亲属再发风险约 1/100。</div>
     
   </div>
 </details>
@@ -3005,9 +3041,9 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>常染色体显性：代代相传、男女都可得病、患者至少有一个患病父母；常染色体隐性：隔代遗传、近亲婚配多见、同胞发病风险1/4。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>常染色体显性：代代相传、男女均等、患者至少一个患病亲代；常染色体隐性：隔代遗传、近亲婚配多见、同胞 1/4 发病。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>常染色体疾病：<br>① 常染色体显性（AD）：致病基因在常染色体上、显性——患者双亲至少一人患病（除非新发突变）、代代相传、男女患病机会均等、患者与正常人婚配子代 1/2 发病。例：亨廷顿病、马凡综合征、家族性高胆固醇血症。<br>② 常染色体隐性（AR）：致病基因纯合才发病——患者双亲通常表型正常但均为携带者、隔代遗传、男女均等、近亲婚配发病风险显著升高、同胞 1/4 发病。例：PKU、白化病、囊性纤维化、镰状细胞贫血。<br>③ 常染色体病与性染色体病：21 三体（唐氏）、18 三体、13 三体；性染色体异常（Turner 45,X；Klinefelter 47,XXY）。<br>④ 遗传咨询：AD 患者子代风险 1/2；AR 携带者夫妇子代风险 1/4；近亲婚配风险计算。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>常染色体显性：代代相传、男女都可得病、患者至少有一个患病父母；常染色体隐性：隔代遗传、<strong>近亲婚配</strong>多见、同胞发病风险1/4。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>常染色体显性：代代相传、男女均等、患者至少一个患病亲代；常染色体隐性：隔代遗传、<strong>近亲婚配</strong>多见、同胞 1/4 发病。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>常染色体疾病：<br>① 常染色体显性（AD）：致病基因在常染色体上、显性——患者双亲至少一人患病（除非新发突变）、代代相传、男女患病机会均等、患者与正常人婚配子代 1/2 发病。例：亨廷顿病、马凡综合征、家族性高胆固醇血症。<br>② 常染色体隐性（AR）：致病基因纯合才发病——患者双亲通常表型正常但均为携带者、隔代遗传、男女均等、<strong>近亲婚配</strong>发病风险显著升高、同胞 1/4 发病。例：PKU、白化病、囊性纤维化、镰状细胞贫血。<br>③ 常染色体病与性染色体病：21 三体（唐氏）、18 三体、13 三体；性染色体异常（Turner 45,X；Klinefelter 47,XXY）。<br>④ 遗传咨询：AD 患者子代风险 1/2；AR 携带者夫妇子代风险 1/4；<strong>近亲婚配</strong>风险计算。</p></div>
     <div class="kp-e"><b>易错点</b>AR 患者双亲"表型正常"但都是携带者；AD 患者双亲至少一人患病（新发突变除外）。</div>
     <div class="kp-x"><b>考法示例</b>计算：AR 病携带者夫妇（Aa×Aa）子代发病概率 1/4。</div>
     
@@ -3057,8 +3093,8 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>在一个理想群体里，如果群体很大、随机交配、没有突变、没有选择、没有迁移，那么基因频率和基因型频率代代不变。这就是Hardy-Weinberg平衡，公式p²+2pq+q²=1。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>群体大、随机交配、无突变、无选择、无迁移（无基因流），则基因频率与基因型频率代代不变。p+q＝1，p²+2pq+q²＝1。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>Hardy-Weinberg 平衡（H-W equilibrium）：<br>概念：在理想群体中，基因频率与基因型频率代代保持不变（遗传平衡）。<br>条件（5 条，多选必背）：<br>① 群体很大（无遗传漂变）；<br>② 随机交配（无近亲婚配/选型交配）；<br>③ 无突变；<br>④ 无选择（所有基因型适合度相同）；<br>⑤ 无迁移（无基因流）。<br>公式：一对等位基因 A（频率 p）、a（频率 q），p+q=1；<br>基因型频率：AA=p²、Aa=2pq、aa=q²；p²+2pq+q²=1。<br>应用：判断群体是否处于平衡；估计基因频率/携带者频率；遗传咨询。<br>破坏平衡的因素：近亲婚配（增加纯合子）、突变、选择、漂变、迁移、非随机交配。</p></div>
-    <div class="kp-e"><b>易错点</b>H-W 平衡是"理想条件"下的理论状态，实际人群常偏离；近亲婚配只改变基因型频率、不改变基因频率。</div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>Hardy-Weinberg 平衡（H-W equilibrium）：<br>概念：在理想群体中，基因频率与基因型频率代代保持不变（遗传平衡）。<br>条件（5 条，多选必背）：<br>① 群体很大（无遗传漂变）；<br>② 随机交配（无<strong>近亲婚配</strong>/选型交配）；<br>③ 无突变；<br>④ 无选择（所有基因型适合度相同）；<br>⑤ 无迁移（无基因流）。<br>公式：一对等位基因 A（频率 p）、a（频率 q），p+q=1；<br>基因型频率：AA=p²、Aa=2pq、aa=q²；p²+2pq+q²=1。<br>应用：判断群体是否处于平衡；估计基因频率/携带者频率；遗传咨询。<br>破坏平衡的因素：<strong>近亲婚配</strong>（增加纯合子）、突变、选择、漂变、迁移、非随机交配。</p></div>
+    <div class="kp-e"><b>易错点</b>H-W 平衡是"理想条件"下的理论状态，实际人群常偏离；<strong>近亲婚配</strong>只改变基因型频率、不改变基因频率。</div>
     <div class="kp-x"><b>考法示例</b>多选：维持 H-W 平衡的条件包括（群体大、随机交配、无突变、无选择、无迁移）。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：基因与等位基因：DNA → 基因 → 等位基因"><img class="zoomable" loading="lazy" src="assets/ppt/t01_gene_concept.jpg" data-src="assets/ppt/t01_gene_concept.jpg" data-cap="基因与等位基因：DNA → 基因 → 等位基因" alt="基因与等位基因：DNA → 基因 → 等位基因"></button><figcaption><b>FIG. 01</b>基因与等位基因：DNA → 基因 → 等位基因</figcaption></figure><figure class="fig"><button type="button" aria-label="放大查看：Hardy-Weinberg 平衡：基因型频率与等位基因频率"><img class="zoomable" loading="lazy" src="assets/ppt/t03_hw.jpg" data-src="assets/ppt/t03_hw.jpg" data-cap="Hardy-Weinberg 平衡：基因型频率与等位基因频率" alt="Hardy-Weinberg 平衡：基因型频率与等位基因频率"></button><figcaption><b>FIG. 02</b>Hardy-Weinberg 平衡：基因型频率与等位基因频率</figcaption></figure></div>
   </div>
@@ -3079,11 +3115,11 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>如果群体处于H-W平衡，知道了发病率就能推出基因频率：隐性病发病率＝q²，开方得q，p=1−q；携带者频率＝2pq，q很小时≈2q。常用于估计基因频率、携带者频率和再发风险。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>由发病率开方得 q，p＝1−q；携带者频率＝2pq（≈2q）；用于估计基因频率、携带者频率与再发风险。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>H-W 定律的应用（计算必考）：<br>1. 由隐性病发病率估计基因频率：AR 病发病率=q²→q=√发病率；p=1−q。<br>2. 携带者频率=2pq；当 q 很小时，2pq≈2q。<br>3. 再发风险估计：<br>   - 患者与正常人婚配（aa×AA）→子代均为携带者；<br>   - 携带者×携带者（Aa×Aa）→子代 1/4 发病；<br>   - 群体中随机个体为携带者的概率用 2pq 估计。<br>例：某 AR 病发病率 1/10000→q=0.01，p=0.99，携带者频率=2×0.99×0.01≈0.0198（约 1/50）。<br>4. 判断群体是否平衡：比较实际基因型频率与 p²、2pq、q² 的期望值，卡方检验。<br>5. 注意：性连锁基因的频率计算不同（男性发病率=q）。</p></div>
-    <div class="kp-e"><b>易错点</b>发病率开方得的是"q"（隐性基因频率），不是携带者频率；携带者频率是 2pq。</div>
-    <div class="kp-x"><b>考法示例</b>计算：AR 病发病率 1/2500→q=1/50，携带者频率≈1/25。</div>
+    <div class="kp-plain"><b>白话解释</b><p>如果群体处于H-W平衡，知道了<strong>发病率</strong>就能推出基因频率：隐性病<strong>发病率</strong>＝q²，开方得q，p=1−q；携带者频率＝2pq，q很小时≈2q。常用于估计基因频率、携带者频率和再发风险。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>由<strong>发病率</strong>开方得 q，p＝1−q；携带者频率＝2pq（≈2q）；用于估计基因频率、携带者频率与再发风险。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>H-W 定律的应用（计算必考）：<br>1. 由隐性病<strong>发病率</strong>估计基因频率：AR 病<strong>发病率</strong>=q²→q=√<strong>发病率</strong>；p=1−q。<br>2. 携带者频率=2pq；当 q 很小时，2pq≈2q。<br>3. 再发风险估计：<br>   - 患者与正常人婚配（aa×AA）→子代均为携带者；<br>   - 携带者×携带者（Aa×Aa）→子代 1/4 发病；<br>   - 群体中随机个体为携带者的概率用 2pq 估计。<br>例：某 AR 病<strong>发病率</strong> 1/10000→q=0.01，p=0.99，携带者频率=2×0.99×0.01≈0.0198（约 1/50）。<br>4. 判断群体是否平衡：比较实际基因型频率与 p²、2pq、q² 的期望值，卡方检验。<br>5. 注意：性连锁基因的频率计算不同（男性<strong>发病率</strong>=q）。</p></div>
+    <div class="kp-e"><b>易错点</b><strong>发病率</strong>开方得的是"q"（隐性基因频率），不是携带者频率；携带者频率是 2pq。</div>
+    <div class="kp-x"><b>考法示例</b>计算：AR 病<strong>发病率</strong> 1/2500→q=1/50，携带者频率≈1/25。</div>
     
   </div>
 </details>
@@ -3101,11 +3137,11 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>连锁不平衡是群体中两个位点的等位基因不随机组合（实际单倍型频率≠期望频率）。D′、r²用来衡量强度；距离越远，LD衰减越快。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p><strong>连锁不平衡</strong>是群体中两个位点的等位基因不随机组合（实际单倍型频率≠期望频率）。D′、r²用来衡量强度；距离越远，LD衰减越快。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>实际单倍型频率≠随机组合期望频率，即等位基因非随机关联。D′、r² 度量强度；随距离增大而衰减。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>连锁不平衡（linkage disequilibrium，LD）：<br>概念：两个基因座上的等位基因在群体中非随机地组合（实际单倍型频率≠按基因频率乘积计算的期望频率）。<br>度量：<br>① D（连锁不平衡系数）=实际单倍型频率−期望频率；<br>② D′=|D/Dmax|（0~1，1 为完全连锁不平衡）；<br>③ r²（相关系数平方，0~1，反映统计相关，GWAS 常用）。<br>特点：① LD 随物理距离增加而衰减（重组打破）；② 可用于基因定位（关联信号定位致病基因）；③ 群体历史（瓶颈、混合）影响 LD 水平。<br>与连锁（linkage）区别：连锁是物理位置相邻导致共同遗传；LD 是群体水平的等位基因非随机关联，可发生在不连锁的位点之间。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p><strong>连锁不平衡</strong>（linkage disequilibrium，LD）：<br>概念：两个基因座上的等位基因在群体中非随机地组合（实际单倍型频率≠按基因频率乘积计算的期望频率）。<br>度量：<br>① D（<strong>连锁不平衡</strong>系数）=实际单倍型频率−期望频率；<br>② D′=|D/Dmax|（0~1，1 为完全<strong>连锁不平衡</strong>）；<br>③ r²（相关系数平方，0~1，反映统计相关，GWAS 常用）。<br>特点：① LD 随物理距离增加而衰减（重组打破）；② 可用于基因定位（关联信号定位致病基因）；③ 群体历史（瓶颈、混合）影响 LD 水平。<br>与连锁（linkage）区别：连锁是物理位置相邻导致共同遗传；LD 是群体水平的等位基因非随机关联，可发生在不连锁的位点之间。</p></div>
     <div class="kp-e"><b>易错点</b>LD≠连锁：连锁讲"物理相邻、共同传递"，LD 讲"群体中频率的非随机关联"。</div>
-    <div class="kp-x"><b>考法示例</b>名解：连锁不平衡；简答：D′ 与 r² 的含义。</div>
+    <div class="kp-x"><b>考法示例</b>名解：<strong>连锁不平衡</strong>；简答：D′ 与 r² 的含义。</div>
     <div class="kp-figs"><figure class="fig"><button type="button" aria-label="放大查看：连锁与连锁不平衡：D′ 与 r²"><img class="zoomable" loading="lazy" src="assets/ppt/t12_ld.jpg" data-src="assets/ppt/t12_ld.jpg" data-cap="连锁与连锁不平衡：D′ 与 r²" alt="连锁与连锁不平衡：D′ 与 r²"></button><figcaption><b>FIG. 01</b>连锁与连锁不平衡：D′ 与 r²</figcaption></figure></div>
   </div>
 </details>
@@ -3126,9 +3162,9 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
     <span class="badge must">必背</span>
   </summary>
   <div class="kp-body">
-    <div class="kp-plain"><b>白话解释</b><p>亲缘系数r＝两个亲属共享同一基因的概率：父子/同胞1/2，表兄妹1/8。近婚系数F＝近亲婚配孩子某个基因纯合的概率：同胞兄妹1/4，表兄妹1/16。</p></div>
-    <p class="kp-t"><span class="kp-t-label">一句话</span>亲缘系数 r＝亲属间共享该基因的概率（父子/同胞 1/2，表兄妹 1/8）。近婚系数 F＝近亲婚配子代某基因纯合的概率（表兄妹婚配 F＝1/16）。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>亲缘系数与近婚系数：<br>① 亲缘系数（coefficient of relationship，r）：两个亲属之间共享某一基因的概率（相对于随机个体）。<br>   一级亲属（父母与子女、同胞之间）r=1/2；<br>   二级亲属（祖孙、叔侄、半同胞）r=1/4；<br>   三级亲属（表兄妹、堂兄妹）r=1/8。<br>② 近婚系数（inbreeding coefficient，F）：近亲婚配的子代，两个等位基因来自共同祖先同一基因（同源纯合）的概率。<br>   表兄妹（三级亲属）婚配：F=1/16；<br>   同胞兄妹婚配：F=1/4；<br>   二级亲属婚配：F=1/32；一级亲属（父女/母子）F=1/4（极端）。<br>③ 关系：近亲婚配使子代纯合子比例增加 F，隐性病发病风险增加。<br>④ 遗传咨询应用：计算近亲婚配子代再发风险（如 AR 病携带者频率 × 亲缘系数）。</p></div>
+    <div class="kp-plain"><b>白话解释</b><p>亲缘系数r＝两个亲属共享同一基因的概率：父子/同胞1/2，表兄妹1/8。近婚系数F＝<strong>近亲婚配</strong>孩子某个基因纯合的概率：同胞兄妹1/4，表兄妹1/16。</p></div>
+    <p class="kp-t"><span class="kp-t-label">一句话</span>亲缘系数 r＝亲属间共享该基因的概率（父子/同胞 1/2，表兄妹 1/8）。近婚系数 F＝<strong>近亲婚配</strong>子代某基因纯合的概率（表兄妹婚配 F＝1/16）。</p>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>亲缘系数与近婚系数：<br>① 亲缘系数（coefficient of relationship，r）：两个亲属之间共享某一基因的概率（相对于随机个体）。<br>   一级亲属（父母与子女、同胞之间）r=1/2；<br>   二级亲属（祖孙、叔侄、半同胞）r=1/4；<br>   三级亲属（表兄妹、堂兄妹）r=1/8。<br>② 近婚系数（inbreeding coefficient，F）：<strong>近亲婚配</strong>的子代，两个等位基因来自共同祖先同一基因（同源纯合）的概率。<br>   表兄妹（三级亲属）婚配：F=1/16；<br>   同胞兄妹婚配：F=1/4；<br>   二级亲属婚配：F=1/32；一级亲属（父女/母子）F=1/4（极端）。<br>③ 关系：<strong>近亲婚配</strong>使子代纯合子比例增加 F，隐性病发病风险增加。<br>④ 遗传咨询应用：计算<strong>近亲婚配</strong>子代再发风险（如 AR 病携带者频率 × 亲缘系数）。</p></div>
     <div class="kp-e"><b>易错点</b>亲缘系数 r 与近婚系数 F 不同：r 是"共享基因概率"，F 是"子代同源纯合概率"；表兄妹 r=1/8、F=1/16（差一倍）。</div>
     <div class="kp-x"><b>考法示例</b>计算：表兄妹婚配所生子女患 AR 病的风险约为随机婚配的多少倍（需结合携带者频率）。</div>
     
@@ -3170,7 +3206,7 @@ Cochrane 系统评价：国际 Cochrane 协作网生产，质量高、格式规�
   <div class="kp-body">
     <div class="kp-plain"><b>白话解释</b><p>候选基因关联研究根据生物学假设选基因，比较病例和对照的基因型/等位基因频率。局限是依赖假设、容易假阳性，常需大样本和GWAS验证。</p></div>
     <p class="kp-t"><span class="kp-t-label">一句话</span>候选基因关联研究：按生物学假设选基因，比较病例与对照的等位基因/基因型频率。局限：假设依赖强、易假阳性、多需大样本与 GWAS 验证。</p>
-    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>候选基因关联研究与分子流行病学：<br>① 候选基因关联研究（candidate gene association study）：根据生物学假设选择候选基因，比较病例组与对照组某等位基因/基因型频率差异（OR 估计关联强度）。<br>② 局限：依赖候选基因选择的正确性；人群分层（population stratification）导致假阳性；多重比较；样本量不足；结果难重复。<br>③ 全基因组关联研究（GWAS）：无假设地检测全基因组数十万~数百万 SNP 与疾病的关联，需大样本、严格质控、多重校正、独立人群验证。<br>④ 分子流行病学：用分子生物学技术（PCR、测序、生物标志物）研究暴露、遗传易感性与疾病的关联，增加暴露/结局测量的客观性。<br>⑤ 应用：风险预测、药物基因组学、精准预防。</p></div>
+    <div class="kp-sec"><h4>展开理解 / EXAM NOTES</h4><p>候选基因关联研究与分子流行病学：<br>① 候选基因关联研究（candidate gene association study）：根据生物学假设选择候选基因，比较病例组与对照组某等位基因/基因型频率差异（<strong>OR</strong> 估计<strong>关联强度</strong>）。<br>② 局限：依赖候选基因选择的正确性；人群分层（population stratification）导致假阳性；多重比较；样本量不足；结果难重复。<br>③ 全基因组关联研究（GWAS）：无假设地检测全基因组数十万~数百万 SNP 与疾病的关联，需大样本、严格质控、多重校正、独立人群验证。<br>④ 分子流行病学：用分子生物学技术（PCR、测序、生物标志物）研究暴露、遗传易感性与疾病的关联，增加暴露/结局测量的客观性。<br>⑤ 应用：风险预测、药物基因组学、精准预防。</p></div>
     <div class="kp-e"><b>易错点</b>候选基因研究假阳性两大原因：人群分层与多重比较；GWAS 结果必须独立验证。</div>
     <div class="kp-x"><b>考法示例</b>简答：候选基因关联研究的原理与局限。</div>
     
